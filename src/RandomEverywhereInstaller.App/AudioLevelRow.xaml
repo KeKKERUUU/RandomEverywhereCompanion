@@ -1,0 +1,12 @@
+<UserControl x:Class="RandomEverywhereInstaller.App.AudioLevelRow"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+ <Grid x:Name="LevelLayout" Margin="0,0,0,10">
+  <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+  <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="52"/></Grid.ColumnDefinitions>
+  <TextBlock Grid.ColumnSpan="2" Text="{Binding Label, RelativeSource={RelativeSource AncestorType=UserControl}}" FontSize="14" TextWrapping="Wrap" Margin="0,0,0,4"/>
+  <Slider x:Name="LevelSlider" Grid.Row="1" Minimum="0" Maximum="100" Value="{Binding Value, RelativeSource={RelativeSource AncestorType=UserControl}, Mode=TwoWay}" VerticalAlignment="Center"
+   AutomationProperties.Name="{Binding Label, RelativeSource={RelativeSource AncestorType=UserControl}}"/>
+  <TextBlock x:Name="LevelValue" Grid.Row="1" Grid.Column="1" Text="{Binding Value, RelativeSource={RelativeSource AncestorType=UserControl}, StringFormat={}{0:0}%}" FontSize="14" TextAlignment="Right" VerticalAlignment="Center"/>
+ </Grid>
+</UserControl>

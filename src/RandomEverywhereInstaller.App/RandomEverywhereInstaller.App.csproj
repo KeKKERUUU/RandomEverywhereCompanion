@@ -1,0 +1,106 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Version>1.0.0</Version>
+    <!-- Public builds follow stable releases by default. -->
+    <CompanionUpdateChannel Condition="'$(CompanionUpdateChannel)' == ''">stable</CompanionUpdateChannel>
+    <CompanionTestUpdateBaseUrl Condition="'$(CompanionTestUpdateBaseUrl)' == ''">https://pub-a388c1ca8fc14efd972f00e5d4b1ebe4.r2.dev</CompanionTestUpdateBaseUrl>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <!-- The application is localised in five languages through its own JSON files; the .NET satellite folders of other languages are dead weight. -->
+    <SatelliteResourceLanguages>en;it;de;fr;es</SatelliteResourceLanguages>
+    <ApplicationIcon>Assets\App\app.ico</ApplicationIcon>
+    <AssemblyName>RandomAndEverywhereCompanion</AssemblyName>
+    <Product>Random &amp; Everywhere Companion</Product>
+    <Authors>Cicers;Andrea Daviero</Authors>
+    <Company>Cicers and Andrea Daviero / davierosoft</Company>
+    <Copyright>Copyright © 2026 Cicers and Andrea Daviero.</Copyright>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <RootNamespace>RandomEverywhereInstaller.App</RootNamespace>
+    <!-- The framework worker is a process payload, never a referenced .NET assembly. -->
+    <NoWarn>$(NoWarn);NU1702</NoWarn>
+    <ValidateExecutableReferencesMatchSelfContained>false</ValidateExecutableReferencesMatchSelfContained>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="$(CompanionReleaseNotesFile)" LogicalName="InstalledReleaseNotes.json" Condition="'$(CompanionReleaseNotesFile)' != ''" />
+    <AssemblyMetadata Include="CompanionUpdateChannel" Value="$(CompanionUpdateChannel)" />
+    <AssemblyMetadata Include="CompanionTestUpdateBaseUrl" Value="$(CompanionTestUpdateBaseUrl)" />
+  </ItemGroup>
+  <Target Name="ValidateCompanionUpdateChannel" BeforeTargets="CoreCompile">
+    <Error Condition="'$(CompanionUpdateChannel)' != 'test' And '$(CompanionUpdateChannel)' != 'stable'" Text="CompanionUpdateChannel must be test or stable." />
+    <Error Condition="'$(CompanionTestUpdateBaseUrl)' != '' And !$([System.Text.RegularExpressions.Regex]::IsMatch('$(CompanionTestUpdateBaseUrl)', '^https://[A-Za-z0-9](?:[A-Za-z0-9.-]*[A-Za-z0-9])?(?::443)?(?:/(?!\.{1,2}(?:/|$))[A-Za-z0-9._-]+)*/?$'))" Text="CompanionTestUpdateBaseUrl must be a public HTTPS URL without credentials, query or fragment; use standard HTTPS and plain path segments." />
+  </Target>
+  <Target Name="ValidateCompanionTestPublishConfiguration" BeforeTargets="PrepareForPublish">
+    <Error Condition="'$(CompanionTestUpdateBaseUrl)' == ''" Text="Publishing requires CompanionTestUpdateBaseUrl, the public HTTPS R2 download base URL. Do not pass credentials." />
+  </Target>
+  <ItemGroup>
+    <!-- Windows Forms is only for the notification-area icon (TrayIconService); its namespaces must not leak into the WPF code. -->
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="../RandomEverywhereInstaller.CompanionRuntime/VersionCompatibility.cs" Link="VersionCompatibility.cs" />
+    <EmbeddedResource Include="../RandomEverywhereInstaller.CompanionRuntime/speech-contract.json" LogicalName="speech-contract.json" Link="speech-contract.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="RandomEverywhereInstaller.App.Tests" />
+    <ProjectReference Include="..\RandomEverywhereInstaller.CompanionRuntime\RandomEverywhereInstaller.CompanionRuntime.csproj" ReferenceOutputAssembly="false" GlobalPropertiesToRemove="SelfContained;PublishSingleFile;PublishReadyToRun;EnableCompressionInSingleFile;PublishTrimmed;PublishProfile" />
+    <ProjectReference Include="..\RandomEverywhereInstaller.Core\RandomEverywhereInstaller.Core.csproj" />
+    <ProjectReference Include="..\RandomEverywhereInstaller.Infrastructure\RandomEverywhereInstaller.Infrastructure.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Localization\*.json" />
+    <EmbeddedResource Include="mission-settings.json" LogicalName="mission-settings.json" />
+    <EmbeddedResource Include="../RandomEverywhereInstaller.CompanionRuntime/UPSTREAM-LICENSE.txt" LogicalName="CompanionPayload.UPSTREAM-LICENSE.txt" />
+    <EmbeddedResource Include="../../THIRD-PARTY-NOTICES.md" LogicalName="CompanionPayload.THIRD-PARTY-NOTICES.md" />
+    <EmbeddedResource Include="../RandomEverywhereInstaller.CompanionRuntime/Native/NOTICE.md" LogicalName="CompanionPayload.SIMCONNECT-NOTICE.md" />
+    <!-- Screen-language files of the mission (issue 65): read from the program folder by MissionTextService. -->
+    <EmbeddedResource Include="Assets\Guides\*.gif" LogicalName="Guides.%(Filename)%(Extension)" />
+    <Content Include="uitexts\*.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Resource Include="Assets\Icons\*.png" />
+    <Resource Include="Assets\Flags\*.png" />
+    <Resource Include="Assets\Header\*.jpeg" />
+    <Resource Include="Assets\App\*.ico" />
+    <Resource Include="Assets\WindowControls\*.png" />
+  </ItemGroup>
+  <Target Name="SetCompanionBuildIdentity" BeforeTargets="GetAssemblyAttributes" DependsOnTargets="GetAssemblyVersion;InitializeSourceControlInformation">
+    <PropertyGroup Condition="$([System.Text.RegularExpressions.Regex]::IsMatch('$(SourceRevisionId)', '^[0-9a-fA-F]{40}$'))">
+      <CompanionBuildId>$(SourceRevisionId.Substring(0, 10).ToLowerInvariant())</CompanionBuildId>
+      <InformationalVersion>$(Version)+$(CompanionBuildId)</InformationalVersion>
+    </PropertyGroup>
+    <!-- Progressive build number shown on the home page (commit count): readable, unlike the hexadecimal build id kept for update identity and reports. -->
+    <Exec Command="git rev-list --count HEAD" ConsoleToMSBuild="true" IgnoreExitCode="true" StandardOutputImportance="low" StandardErrorImportance="low" ContinueOnError="true" WorkingDirectory="$(MSBuildProjectDirectory)">
+      <Output TaskParameter="ConsoleOutput" PropertyName="CompanionBuildNumber" />
+    </Exec>
+    <!-- The first public release starts the build counter at 512. -->
+    <PropertyGroup Condition="$([System.Text.RegularExpressions.Regex]::IsMatch('$(CompanionBuildNumber)', '^[0-9]{1,7}$'))">
+      <CompanionBuildNumber>$([MSBuild]::Add($(CompanionBuildNumber), 511))</CompanionBuildNumber>
+    </PropertyGroup>
+    <ItemGroup Condition="$([System.Text.RegularExpressions.Regex]::IsMatch('$(CompanionBuildNumber)', '^[0-9]{1,7}$'))">
+      <AssemblyMetadata Include="CompanionBuildNumber" Value="$(CompanionBuildNumber)" />
+    </ItemGroup>
+  </Target>
+  <Target Name="EmbedCompanionRuntime" AfterTargets="ResolveReferences" BeforeTargets="PrepareResources">
+    <ItemGroup>
+      <_CompanionPayload Include="../RandomEverywhereInstaller.CompanionRuntime/bin/$(Configuration)/net48/*.exe;../RandomEverywhereInstaller.CompanionRuntime/bin/$(Configuration)/net48/*.dll;../RandomEverywhereInstaller.CompanionRuntime/bin/$(Configuration)/net48/*.exe.config" />
+      <EmbeddedResource Condition="'$(CompanionPayloadLayout)' != 'Installed'" Include="@(_CompanionPayload)" LogicalName="CompanionPayload.%(_CompanionPayload.Filename)%(_CompanionPayload.Extension)" />
+    </ItemGroup>
+    <GetFileHash Condition="'$(CompanionPayloadLayout)' == 'Installed'" Files="@(_CompanionPayload)" Algorithm="SHA256">
+      <Output TaskParameter="Items" ItemName="_HashedCompanionPayload" />
+    </GetFileHash>
+    <WriteLinesToFile Condition="'$(CompanionPayloadLayout)' == 'Installed'" File="$(IntermediateOutputPath)installed-runtime.sha256" Lines="@(_HashedCompanionPayload->'%(Filename)%(Extension)|%(FileHash)')" Overwrite="true" WriteOnlyWhenDifferent="true" />
+    <ItemGroup Condition="'$(CompanionPayloadLayout)' == 'Installed'">
+      <EmbeddedResource Include="$(IntermediateOutputPath)installed-runtime.sha256" LogicalName="InstalledCompanionPayload.sha256" />
+    </ItemGroup>
+  </Target>
+  <Target Name="PublishInstalledCompanionRuntime" AfterTargets="Publish" Condition="'$(CompanionPayloadLayout)' == 'Installed'">
+    <!-- the runtime project brings the per-platform Whisper natives along; the installed runtime keeps only the flat win-x64 files below -->
+    <RemoveDir Directories="$(PublishDir)runtimes" />
+    <Delete Files="$(PublishDir)ggml-metal.metal" />
+    <Copy SourceFiles="@(_CompanionPayload)" DestinationFolder="$(PublishDir)Runtime" />
+    <Copy SourceFiles="../RandomEverywhereInstaller.CompanionRuntime/UPSTREAM-LICENSE.txt" DestinationFiles="$(PublishDir)Runtime/UPSTREAM-LICENSE.txt" />
+    <Copy SourceFiles="../RandomEverywhereInstaller.CompanionRuntime/Native/NOTICE.md" DestinationFiles="$(PublishDir)Runtime/SIMCONNECT-NOTICE.md" />
+  </Target>
+</Project>

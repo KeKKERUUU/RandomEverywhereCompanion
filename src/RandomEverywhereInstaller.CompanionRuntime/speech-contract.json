@@ -1,0 +1,1894 @@
+{
+  "schema": 1,
+  "contractCode": 1,
+  "contractVar": "L:HMC_SPEECH_CONTRACT",
+  "sessionVar": "L:HMC_SPEECH_SESSION",
+  "readyVar": "L:HMC_SPEECH_READY",
+  "requestSessionVar": "L:HMC_SPEECH_REQ_SESSION",
+  "requestCommandVar": "L:HMC_SPEECH_REQ_CMD",
+  "requestSequenceVar": "L:HMC_SPEECH_REQ_SEQ",
+  "ackSequenceVar": "L:HMC_SPEECH_ACK_SEQ",
+  "ackResultVar": "L:HMC_SPEECH_ACK_RESULT",
+  "setting": "SPEECH_COMMANDS",
+  "actions": [
+    {
+      "id": "begin_hoisting",
+      "code": 101,
+      "availableVar": "L:HMC_SPEECH_OK_BEGIN_HOISTING",
+      "userActions": [
+        "begin_hoisting"
+      ],
+      "phases": [
+        "approach_landing",
+        "hoist"
+      ],
+      "description": "Start the hoist operations at the scene",
+      "phrases": {
+        "EN": [
+          "begin hoisting",
+          "start hoisting",
+          "hoist operations now",
+          "hoist"
+        ],
+        "DE": [
+          "Winde starten",
+          "Windenbetrieb beginnen",
+          "Winde"
+        ],
+        "IT": [
+          "inizia verricello",
+          "avvia verricello",
+          "verricello"
+        ],
+        "FR": [
+          "commencer le treuillage",
+          "début treuillage",
+          "treuil"
+        ],
+        "ES": [
+          "iniciar el cabrestante",
+          "empezar el cabrestante",
+          "cabrestante"
+        ]
+      }
+    },
+    {
+      "id": "begin_hoist_up",
+      "code": 102,
+      "availableVar": "L:HMC_SPEECH_OK_BEGIN_HOIST_UP",
+      "userActions": [
+        "begin_hoist_up"
+      ],
+      "phases": [
+        "hoist"
+      ],
+      "description": "Hoist up: recover the rescuer or the patient",
+      "phrases": {
+        "EN": [
+          "hoist up",
+          "begin hoist up",
+          "recover the rescuer",
+          "up"
+        ],
+        "DE": [
+          "Winde hoch",
+          "Retter aufnehmen",
+          "hoch"
+        ],
+        "IT": [
+          "verricello su",
+          "recupera il soccorritore"
+        ],
+        "FR": [
+          "treuil montée",
+          "monter le secouriste",
+          "monter"
+        ],
+        "ES": [
+          "cabrestante arriba",
+          "recuperar al rescatador",
+          "subir"
+        ]
+      }
+    },
+    {
+      "id": "begin_hoist_dwn",
+      "code": 103,
+      "availableVar": "L:HMC_SPEECH_OK_BEGIN_HOIST_DWN",
+      "userActions": [
+        "begin_hoist_dwn"
+      ],
+      "phases": [
+        "hoist"
+      ],
+      "description": "Hoist down: lower the rescuer",
+      "phrases": {
+        "EN": [
+          "hoist down",
+          "begin hoist down",
+          "lower the rescuer",
+          "down"
+        ],
+        "DE": [
+          "Winde runter",
+          "Retter absetzen",
+          "runter"
+        ],
+        "IT": [
+          "verricello giù",
+          "cala il soccorritore"
+        ],
+        "FR": [
+          "treuil descente",
+          "descendre le secouriste",
+          "descendre"
+        ],
+        "ES": [
+          "cabrestante abajo",
+          "bajar al rescatador",
+          "bajar"
+        ]
+      }
+    },
+    {
+      "id": "begin_gnd_loading",
+      "code": 104,
+      "availableVar": "L:HMC_SPEECH_OK_BEGIN_GND_LOADING",
+      "userActions": [
+        "begin_gnd_loading"
+      ],
+      "phases": [
+        "ground_operations"
+      ],
+      "description": "Start the ground loading of the patient",
+      "phrases": {
+        "EN": [
+          "ground loading",
+          "begin ground loading",
+          "load on the ground",
+          "ground",
+          "loading"
+        ],
+        "DE": [
+          "Bodenverladung",
+          "Beladung am Boden beginnen",
+          "Boden"
+        ],
+        "IT": [
+          "carico a terra",
+          "inizia carico a terra",
+          "terra"
+        ],
+        "FR": [
+          "chargement au sol",
+          "commencer le chargement au sol",
+          "sol"
+        ],
+        "ES": [
+          "carga en tierra",
+          "empezar carga en tierra",
+          "tierra"
+        ]
+      }
+    },
+    {
+      "id": "skid_landing",
+      "code": 105,
+      "availableVar": "L:HMC_SPEECH_OK_SKID_LANDING",
+      "userActions": [
+        "skid_landing"
+      ],
+      "phases": [
+        "approach_landing"
+      ],
+      "description": "Land on the skids at the scene",
+      "phrases": {
+        "EN": [
+          "skid landing",
+          "begin skid landing",
+          "skid operations",
+          "skid"
+        ],
+        "DE": [
+          "Kufenlandung",
+          "Kufenbetrieb beginnen",
+          "Kufe"
+        ],
+        "IT": [
+          "atterraggio sui pattini",
+          "inizia operazioni sui pattini",
+          "pattini"
+        ],
+        "FR": [
+          "atterrissage sur patins",
+          "opérations sur patins",
+          "patins"
+        ],
+        "ES": [
+          "aterrizaje en patines",
+          "operaciones en patines",
+          "patines"
+        ]
+      }
+    },
+    {
+      "id": "deciditi",
+      "code": 106,
+      "availableVar": "L:HMC_SPEECH_OK_DECIDITI",
+      "userActions": [
+        "deciditi"
+      ],
+      "phases": [
+        "approach_landing"
+      ],
+      "description": "Take off and continue with the hoist operations",
+      "phrases": {
+        "EN": [
+          "takeoff for hoist",
+          "takeoff hoist operations",
+          "hoist after takeoff",
+          "takeoff"
+        ],
+        "DE": [
+          "Start für Windenbetrieb",
+          "Winde nach dem Start",
+          "Start"
+        ],
+        "IT": [
+          "decollo per verricello",
+          "verricello dopo il decollo",
+          "decollo"
+        ],
+        "FR": [
+          "décollage pour treuillage",
+          "treuil après décollage",
+          "décollage"
+        ],
+        "ES": [
+          "despegue para cabrestante",
+          "cabrestante tras el despegue",
+          "despegue"
+        ]
+      }
+    },
+    {
+      "id": "deciditi2",
+      "code": 107,
+      "availableVar": "L:HMC_SPEECH_OK_DECIDITI2",
+      "userActions": [
+        "deciditi2"
+      ],
+      "phases": [
+        "approach_landing"
+      ],
+      "description": "Stay here and continue with ground operations",
+      "phrases": {
+        "EN": [
+          "ground operations",
+          "stay here",
+          "ground operations here",
+          "stay"
+        ],
+        "DE": [
+          "hier bleiben",
+          "Bodenbetrieb hier",
+          "bleiben"
+        ],
+        "IT": [
+          "restiamo qui",
+          "operazioni a terra",
+          "restiamo"
+        ],
+        "FR": [
+          "on reste ici",
+          "opérations au sol",
+          "rester"
+        ],
+        "ES": [
+          "nos quedamos aquí",
+          "operaciones en tierra",
+          "quedarse"
+        ]
+      }
+    },
+    {
+      "id": "ambuloadlock",
+      "code": 108,
+      "availableVar": "L:HMC_SPEECH_OK_AMBULOADLOCK",
+      "userActions": [
+        "ambuloadlock"
+      ],
+      "phases": [
+        "ground_operations",
+        "hoist"
+      ],
+      "description": "Load the patient on the helicopter",
+      "phrases": {
+        "EN": [
+          "load the patient",
+          "patient on the helicopter",
+          "we take the patient",
+          "load"
+        ],
+        "DE": [
+          "Patient laden",
+          "Patient an Bord",
+          "wir nehmen den Patienten",
+          "laden"
+        ],
+        "IT": [
+          "carica il paziente",
+          "paziente a bordo",
+          "carica"
+        ],
+        "FR": [
+          "charger le patient",
+          "patient à bord",
+          "charger"
+        ],
+        "ES": [
+          "cargar al paciente",
+          "paciente a bordo",
+          "cargar"
+        ]
+      }
+    },
+    {
+      "id": "hoist_out",
+      "code": 109,
+      "availableVar": "L:HMC_SPEECH_OK_HOIST_OUT",
+      "userActions": [
+        "hoist_out"
+      ],
+      "phases": [
+        "hoist"
+      ],
+      "description": "Keep the patient outside the cabin",
+      "phrases": {
+        "EN": [
+          "keep patient out",
+          "patient stays out",
+          "keep"
+        ],
+        "DE": [
+          "Patient draußen lassen",
+          "lassen"
+        ],
+        "IT": [
+          "tieni il paziente fuori",
+          "paziente fuori",
+          "tieni"
+        ],
+        "FR": [
+          "garder le patient dehors",
+          "patient dehors",
+          "garder"
+        ],
+        "ES": [
+          "dejar al paciente fuera",
+          "paciente fuera",
+          "dejar"
+        ]
+      }
+    },
+    {
+      "id": "hoist_in",
+      "code": 110,
+      "availableVar": "L:HMC_SPEECH_OK_HOIST_IN",
+      "userActions": [
+        "hoist_in"
+      ],
+      "phases": [
+        "hoist"
+      ],
+      "description": "Bring the patient inside the cabin",
+      "phrases": {
+        "EN": [
+          "patient in",
+          "load patient in",
+          "load"
+        ],
+        "DE": [
+          "Patient einladen",
+          "Patient rein"
+        ],
+        "IT": [
+          "paziente dentro",
+          "carica il paziente dentro"
+        ],
+        "FR": [
+          "faire entrer le patient",
+          "patient dedans"
+        ],
+        "ES": [
+          "paciente dentro",
+          "cargar al paciente dentro"
+        ]
+      }
+    },
+    {
+      "id": "heli_rescue_here",
+      "code": 111,
+      "availableVar": "L:HMC_SPEECH_OK_HELI_RESCUE_HERE",
+      "userActions": [
+        "heli_rescue_here"
+      ],
+      "phases": [
+        "approach_landing",
+        "ground_operations"
+      ],
+      "description": "Drop the heli rescuer here",
+      "phrases": {
+        "EN": [
+          "drop rescuer here",
+          "drop the heli rescuer here",
+          "drop"
+        ],
+        "DE": [
+          "Retter hier absetzen",
+          "absetzen"
+        ],
+        "IT": [
+          "lascia il soccorritore qui",
+          "scarica soccorritore qui",
+          "lascia"
+        ],
+        "FR": [
+          "déposer le secouriste ici",
+          "laisser le secouriste ici",
+          "déposer"
+        ],
+        "ES": [
+          "dejar al rescatador aquí",
+          "soltar rescatador aquí",
+          "dejar"
+        ]
+      }
+    },
+    {
+      "id": "heli_rescue_back",
+      "code": 112,
+      "availableVar": "L:HMC_SPEECH_OK_HELI_RESCUE_BACK",
+      "userActions": [
+        "heli_rescue_back"
+      ],
+      "phases": [
+        "ground_operations"
+      ],
+      "description": "Heli rescuer back to the meeting point",
+      "phrases": {
+        "EN": [
+          "back to meeting point",
+          "go back to the meeting point",
+          "back"
+        ],
+        "DE": [
+          "zurück zum Treffpunkt",
+          "zurück"
+        ],
+        "IT": [
+          "torna al punto d'incontro",
+          "torna"
+        ],
+        "FR": [
+          "retour au point de rendez-vous",
+          "retour"
+        ],
+        "ES": [
+          "volver al punto de encuentro",
+          "volver"
+        ]
+      }
+    },
+    {
+      "id": "ambulance_second",
+      "code": 113,
+      "availableVar": "L:HMC_SPEECH_OK_AMBULANCE_SECOND",
+      "userActions": [
+        "ambulance_second"
+      ],
+      "phases": [
+        "ground_operations"
+      ],
+      "description": "Load the patient from the ambulance",
+      "phrases": {
+        "EN": [
+          "load from ambulance",
+          "take from ambulance",
+          "ambulance",
+          "load"
+        ],
+        "DE": [
+          "vom Rettungswagen laden",
+          "Patient vom RTW übernehmen"
+        ],
+        "IT": [
+          "carica dall'ambulanza",
+          "prendi dall'ambulanza"
+        ],
+        "FR": [
+          "charger depuis l'ambulance",
+          "prendre de l'ambulance"
+        ],
+        "ES": [
+          "cargar desde la ambulancia",
+          "tomar de la ambulancia"
+        ]
+      }
+    },
+    {
+      "id": "ambulance_unload",
+      "code": 114,
+      "availableVar": "L:HMC_SPEECH_OK_AMBULANCE_UNLOAD",
+      "userActions": [
+        "ambulance_prime",
+        "crew_ambulance_prime"
+      ],
+      "phases": [
+        "transport",
+        "ground_operations"
+      ],
+      "description": "Hand over the patient to the ambulance",
+      "phrases": {
+        "EN": [
+          "unload to ambulance",
+          "hand over to ambulance",
+          "unload",
+          "ambulance"
+        ],
+        "DE": [
+          "an Rettungswagen übergeben",
+          "zum Rettungswagen entladen",
+          "übergeben"
+        ],
+        "IT": [
+          "consegna all'ambulanza",
+          "scarica sull'ambulanza",
+          "consegna"
+        ],
+        "FR": [
+          "remettre à l'ambulance",
+          "décharger vers l'ambulance",
+          "remettre"
+        ],
+        "ES": [
+          "entregar a la ambulancia",
+          "descargar a la ambulancia",
+          "entregar"
+        ]
+      }
+    },
+    {
+      "id": "skip",
+      "code": 115,
+      "availableVar": "L:HMC_SPEECH_OK_SKIP",
+      "userActions": [
+        "skip"
+      ],
+      "phases": [
+        "before_mission",
+        "ground_operations"
+      ],
+      "description": "Skip the boarding wait",
+      "phrases": {
+        "EN": [
+          "skip boarding",
+          "crew aboard now",
+          "skip"
+        ],
+        "DE": [
+          "Einsteigen überspringen",
+          "Besatzung ist an Bord"
+        ],
+        "IT": [
+          "salta imbarco",
+          "equipaggio a bordo"
+        ],
+        "FR": [
+          "passer l'embarquement",
+          "équipage à bord"
+        ],
+        "ES": [
+          "saltar embarque",
+          "tripulación a bordo"
+        ]
+      }
+    },
+    {
+      "id": "skippa",
+      "code": 116,
+      "availableVar": "L:HMC_SPEECH_OK_SKIPPA",
+      "userActions": [
+        "skippa"
+      ],
+      "phases": [
+        "ground_operations"
+      ],
+      "description": "Skip the ambulance travel time",
+      "phrases": {
+        "EN": [
+          "skip travel",
+          "skip the ambulance travel"
+        ],
+        "DE": [
+          "Anfahrt überspringen",
+          "Anfahrt des Rettungswagens überspringen"
+        ],
+        "IT": [
+          "salta il viaggio",
+          "salta il viaggio dell'ambulanza"
+        ],
+        "FR": [
+          "passer le trajet",
+          "passer le trajet de l'ambulance"
+        ],
+        "ES": [
+          "saltar el viaje",
+          "saltar el viaje de la ambulancia"
+        ]
+      }
+    },
+    {
+      "id": "skippb",
+      "code": 117,
+      "availableVar": "L:HMC_SPEECH_OK_SKIPPB",
+      "userActions": [
+        "skippb"
+      ],
+      "phases": [
+        "ground_operations"
+      ],
+      "description": "Skip the paperwork",
+      "phrases": {
+        "EN": [
+          "skip paperwork",
+          "skip the paperwork"
+        ],
+        "DE": [
+          "Papierkram überspringen",
+          "Formalitäten überspringen"
+        ],
+        "IT": [
+          "salta le pratiche",
+          "salta la burocrazia"
+        ],
+        "FR": [
+          "passer la paperasse",
+          "passer les formalités"
+        ],
+        "ES": [
+          "saltar el papeleo",
+          "saltar los trámites"
+        ]
+      }
+    },
+    {
+      "id": "skippc",
+      "code": 118,
+      "availableVar": "L:HMC_SPEECH_OK_SKIPPC",
+      "userActions": [
+        "skippc"
+      ],
+      "phases": [
+        "ground_operations"
+      ],
+      "description": "Skip the loading paperwork",
+      "phrases": {
+        "EN": [
+          "skip loading paperwork",
+          "skip the loading paperwork"
+        ],
+        "DE": [
+          "Ladepapiere überspringen",
+          "Verladepapiere überspringen"
+        ],
+        "IT": [
+          "salta le pratiche di carico",
+          "salta le carte del carico"
+        ],
+        "FR": [
+          "passer les papiers de chargement",
+          "passer les formalités de chargement"
+        ],
+        "ES": [
+          "saltar el papeleo de carga",
+          "saltar los trámites de carga"
+        ]
+      }
+    },
+    {
+      "id": "reposition_sarah",
+      "code": 119,
+      "availableVar": "L:HMC_SPEECH_OK_REPOSITION_SARAH",
+      "userActions": [
+        "reposition_sarah"
+      ],
+      "phases": [
+        "approach_landing"
+      ],
+      "description": "Tell the technician that the helicopter arrived",
+      "phrases": {
+        "EN": [
+          "technician arrived",
+          "tell the technician we arrived"
+        ],
+        "DE": [
+          "Techniker ist da",
+          "Techniker Ankunft melden"
+        ],
+        "IT": [
+          "tecnico arrivato",
+          "avvisa il tecnico dell'arrivo"
+        ],
+        "FR": [
+          "technicien arrivé",
+          "prévenir le technicien de notre arrivée"
+        ],
+        "ES": [
+          "técnico llegado",
+          "avisar al técnico de la llegada"
+        ]
+      }
+    },
+    {
+      "id": "request_ambulance",
+      "code": 120,
+      "availableVar": "L:HMC_SPEECH_OK_REQUEST_AMBULANCE",
+      "userActions": [],
+      "phases": [
+        "flight_to_scene",
+        "approach_landing",
+        "ground_operations"
+      ],
+      "description": "Request an ambulance (the dispatcher accepts)",
+      "phrases": {
+        "EN": [
+          "request ambulance",
+          "request an ambulance",
+          "ambulance request"
+        ],
+        "DE": [
+          "Rettungswagen anfordern",
+          "RTW anfordern"
+        ],
+        "IT": [
+          "richiedi ambulanza",
+          "richiesta ambulanza"
+        ],
+        "FR": [
+          "demander une ambulance",
+          "demande d'ambulance"
+        ],
+        "ES": [
+          "solicitar ambulancia",
+          "pedir una ambulancia"
+        ]
+      }
+    },
+    {
+      "id": "request_fire_engine",
+      "code": 121,
+      "availableVar": "L:HMC_SPEECH_OK_REQUEST_FIRE_ENGINE",
+      "userActions": [],
+      "phases": [
+        "flight_to_scene",
+        "approach_landing",
+        "ground_operations"
+      ],
+      "description": "Request a fire engine (the dispatcher accepts)",
+      "phrases": {
+        "EN": [
+          "request fire engine",
+          "request the fire brigade",
+          "fire engine request"
+        ],
+        "DE": [
+          "Feuerwehr anfordern",
+          "Löschfahrzeug anfordern"
+        ],
+        "IT": [
+          "richiedi vigili del fuoco",
+          "richiesta autopompa"
+        ],
+        "FR": [
+          "demander les pompiers",
+          "demande de camion de pompiers"
+        ],
+        "ES": [
+          "solicitar bomberos",
+          "pedir autobomba"
+        ]
+      }
+    },
+    {
+      "id": "request_police",
+      "code": 122,
+      "availableVar": "L:HMC_SPEECH_OK_REQUEST_POLICE",
+      "userActions": [],
+      "phases": [
+        "flight_to_scene",
+        "approach_landing",
+        "ground_operations"
+      ],
+      "description": "Request the police (the dispatcher accepts)",
+      "phrases": {
+        "EN": [
+          "request police",
+          "request the police",
+          "police request"
+        ],
+        "DE": [
+          "Polizei anfordern",
+          "Polizei rufen"
+        ],
+        "IT": [
+          "richiedi polizia",
+          "richiesta polizia"
+        ],
+        "FR": [
+          "demander la police",
+          "demande de police"
+        ],
+        "ES": [
+          "solicitar policía",
+          "pedir la policía"
+        ]
+      }
+    },
+    {
+      "id": "show_dispatch",
+      "code": 123,
+      "availableVar": "L:HMC_SPEECH_OK_SHOW_DISPATCH",
+      "userActions": [],
+      "phases": [
+        "before_mission",
+        "flight_to_scene",
+        "approach_landing",
+        "ground_operations",
+        "hoist",
+        "transport",
+        "hospital",
+        "return"
+      ],
+      "description": "Show the dispatch page of the tablet",
+      "phrases": {
+        "EN": [
+          "show dispatch",
+          "open dispatch",
+          "show the dispatch page"
+        ],
+        "DE": [
+          "Einsatz anzeigen",
+          "Einsatzseite öffnen"
+        ],
+        "IT": [
+          "mostra dispatch",
+          "apri il dispatch"
+        ],
+        "FR": [
+          "afficher la dépêche",
+          "ouvrir la dépêche"
+        ],
+        "ES": [
+          "mostrar despacho",
+          "abrir el despacho"
+        ]
+      }
+    },
+    {
+      "id": "hide_dispatch",
+      "code": 124,
+      "availableVar": "L:HMC_SPEECH_OK_HIDE_DISPATCH",
+      "userActions": [],
+      "phases": [
+        "before_mission",
+        "flight_to_scene",
+        "approach_landing",
+        "ground_operations",
+        "hoist",
+        "transport",
+        "hospital",
+        "return"
+      ],
+      "description": "Hide the dispatch page of the tablet",
+      "phrases": {
+        "EN": [
+          "hide dispatch",
+          "close dispatch",
+          "hide the dispatch page"
+        ],
+        "DE": [
+          "Einsatz ausblenden",
+          "Einsatzseite schließen"
+        ],
+        "IT": [
+          "nascondi dispatch",
+          "chiudi il dispatch"
+        ],
+        "FR": [
+          "masquer la dépêche",
+          "fermer la dépêche"
+        ],
+        "ES": [
+          "ocultar despacho",
+          "cerrar el despacho"
+        ]
+      }
+    },
+    {
+      "id": "show_briefing",
+      "code": 125,
+      "availableVar": "L:HMC_SPEECH_OK_SHOW_BRIEFING",
+      "userActions": [],
+      "phases": [
+        "before_mission",
+        "flight_to_scene",
+        "approach_landing",
+        "ground_operations",
+        "hoist",
+        "transport",
+        "hospital",
+        "return"
+      ],
+      "description": "Show the briefing page of the tablet",
+      "phrases": {
+        "EN": [
+          "show briefing",
+          "open briefing",
+          "show the briefing page"
+        ],
+        "DE": [
+          "Briefing anzeigen",
+          "Briefing öffnen"
+        ],
+        "IT": [
+          "mostra briefing",
+          "apri il briefing"
+        ],
+        "FR": [
+          "afficher le briefing",
+          "ouvrir le briefing"
+        ],
+        "ES": [
+          "mostrar briefing",
+          "abrir el briefing"
+        ]
+      }
+    },
+    {
+      "id": "hide_briefing",
+      "code": 126,
+      "availableVar": "L:HMC_SPEECH_OK_HIDE_BRIEFING",
+      "userActions": [],
+      "phases": [
+        "before_mission",
+        "flight_to_scene",
+        "approach_landing",
+        "ground_operations",
+        "hoist",
+        "transport",
+        "hospital",
+        "return"
+      ],
+      "description": "Hide the briefing page of the tablet",
+      "phrases": {
+        "EN": [
+          "hide briefing",
+          "close briefing",
+          "hide the briefing page"
+        ],
+        "DE": [
+          "Briefing ausblenden",
+          "Briefing schließen"
+        ],
+        "IT": [
+          "nascondi briefing",
+          "chiudi il briefing"
+        ],
+        "FR": [
+          "masquer le briefing",
+          "fermer le briefing"
+        ],
+        "ES": [
+          "ocultar briefing",
+          "cerrar el briefing"
+        ]
+      }
+    },
+    {
+      "id": "accept_dispatch",
+      "code": 127,
+      "availableVar": "L:HMC_SPEECH_OK_ACCEPT_DISPATCH",
+      "userActions": [],
+      "phases": [
+        "before_mission",
+        "return"
+      ],
+      "description": "Accept the proposed dispatch",
+      "phrases": {
+        "EN": [
+          "accept dispatch",
+          "accept the dispatch",
+          "accept"
+        ],
+        "DE": [
+          "Einsatz annehmen",
+          "Einsatz akzeptieren",
+          "annehmen"
+        ],
+        "IT": [
+          "accetta dispatch",
+          "accetta il dispatch",
+          "accetta"
+        ],
+        "FR": [
+          "accepter la dépêche",
+          "accepter l'intervention",
+          "accepter"
+        ],
+        "ES": [
+          "aceptar despacho",
+          "aceptar el despacho",
+          "aceptar"
+        ]
+      }
+    },
+    {
+      "id": "repeat_dispatch",
+      "code": 129,
+      "availableVar": "L:HMC_SPEECH_OK_REPEAT_DISPATCH",
+      "userActions": [],
+      "phases": [
+        "before_mission",
+        "flight_to_scene",
+        "return"
+      ],
+      "description": "The dispatcher reads the dispatch again",
+      "phrases": {
+        "EN": [
+          "repeat dispatch",
+          "say the dispatch again"
+        ],
+        "DE": [
+          "Einsatz wiederholen",
+          "Einsatz noch einmal"
+        ],
+        "IT": [
+          "ripeti il dispatch",
+          "ripeti dispatch"
+        ],
+        "FR": [
+          "répéter la dépêche",
+          "répète la dépêche"
+        ],
+        "ES": [
+          "repetir despacho",
+          "repite el despacho"
+        ]
+      }
+    },
+    {
+      "id": "read_briefing",
+      "code": 130,
+      "availableVar": "L:HMC_SPEECH_OK_READ_BRIEFING",
+      "userActions": [],
+      "phases": [
+        "before_mission",
+        "flight_to_scene",
+        "approach_landing"
+      ],
+      "description": "The copilot or the doctor reads the briefing",
+      "phrases": {
+        "EN": [
+          "read briefing",
+          "read the briefing"
+        ],
+        "DE": [
+          "Briefing vorlesen",
+          "Briefing lesen"
+        ],
+        "IT": [
+          "leggi il briefing",
+          "leggi briefing"
+        ],
+        "FR": [
+          "lire le briefing",
+          "lis le briefing"
+        ],
+        "ES": [
+          "leer briefing",
+          "lee el briefing"
+        ]
+      }
+    },
+    {
+      "id": "patient_status",
+      "code": 131,
+      "availableVar": "L:HMC_SPEECH_OK_PATIENT_STATUS",
+      "userActions": [],
+      "phases": [
+        "approach_landing",
+        "ground_operations",
+        "hoist",
+        "transport"
+      ],
+      "description": "Patient status: the doctor in flight, the ground team on the polycon during ground operations",
+      "phrases": {
+        "EN": [
+          "patient status",
+          "how is the patient"
+        ],
+        "DE": [
+          "Patientenstatus",
+          "wie geht es dem Patienten"
+        ],
+        "IT": [
+          "stato paziente",
+          "come sta il paziente"
+        ],
+        "FR": [
+          "état du patient",
+          "comment va le patient"
+        ],
+        "ES": [
+          "estado del paciente",
+          "cómo está el paciente"
+        ]
+      }
+    },
+    {
+      "id": "distance_destination",
+      "code": 132,
+      "availableVar": "L:HMC_SPEECH_OK_DISTANCE_DESTINATION",
+      "userActions": [],
+      "phases": [
+        "flight_to_scene",
+        "transport",
+        "return"
+      ],
+      "description": "Distance to the destination of the phase",
+      "phrases": {
+        "EN": [
+          "distance to destination",
+          "how far to destination"
+        ],
+        "DE": [
+          "Entfernung zum Ziel",
+          "wie weit zum Ziel"
+        ],
+        "IT": [
+          "distanza dalla destinazione",
+          "quanto manca alla destinazione"
+        ],
+        "FR": [
+          "distance à la destination",
+          "quelle distance jusqu'à la destination"
+        ],
+        "ES": [
+          "distancia al destino",
+          "cuánto falta al destino"
+        ]
+      }
+    },
+    {
+      "id": "time_destination",
+      "code": 133,
+      "availableVar": "L:HMC_SPEECH_OK_TIME_DESTINATION",
+      "userActions": [],
+      "phases": [
+        "flight_to_scene",
+        "transport",
+        "return"
+      ],
+      "description": "Time to the destination of the phase",
+      "phrases": {
+        "EN": [
+          "time to destination",
+          "how long to destination"
+        ],
+        "DE": [
+          "Zeit zum Ziel",
+          "wie lange bis zum Ziel"
+        ],
+        "IT": [
+          "tempo alla destinazione",
+          "quanto tempo alla destinazione"
+        ],
+        "FR": [
+          "temps jusqu'à la destination",
+          "combien de temps jusqu'à la destination"
+        ],
+        "ES": [
+          "tiempo al destino",
+          "cuánto tiempo al destino"
+        ]
+      }
+    },
+    {
+      "id": "patient_page_1",
+      "code": 134,
+      "availableVar": "L:HMC_SPEECH_OK_PATIENT_PAGE_1",
+      "userActions": [],
+      "phases": [
+        "ground_operations",
+        "hoist",
+        "transport",
+        "hospital"
+      ],
+      "description": "Open the medical page of patient 1",
+      "phrases": {
+        "EN": [
+          "patient one",
+          "first patient",
+          "page one",
+          "one"
+        ],
+        "DE": [
+          "Patient eins",
+          "erster Patient",
+          "eins"
+        ],
+        "IT": [
+          "paziente uno",
+          "primo paziente",
+          "uno"
+        ],
+        "FR": [
+          "patient un",
+          "premier patient"
+        ],
+        "ES": [
+          "paciente uno",
+          "primer paciente",
+          "uno"
+        ]
+      }
+    },
+    {
+      "id": "patient_page_2",
+      "code": 135,
+      "availableVar": "L:HMC_SPEECH_OK_PATIENT_PAGE_2",
+      "userActions": [],
+      "phases": [
+        "ground_operations",
+        "hoist",
+        "transport",
+        "hospital"
+      ],
+      "description": "Open the medical page of patient 2",
+      "phrases": {
+        "EN": [
+          "patient two",
+          "second patient",
+          "page two",
+          "two"
+        ],
+        "DE": [
+          "Patient zwei",
+          "zweiter Patient",
+          "zwei"
+        ],
+        "IT": [
+          "paziente due",
+          "secondo paziente",
+          "due"
+        ],
+        "FR": [
+          "patient deux",
+          "deuxième patient",
+          "deux"
+        ],
+        "ES": [
+          "paciente dos",
+          "segundo paciente",
+          "dos"
+        ]
+      }
+    },
+    {
+      "id": "patient_page_3",
+      "code": 136,
+      "availableVar": "L:HMC_SPEECH_OK_PATIENT_PAGE_3",
+      "userActions": [],
+      "phases": [
+        "ground_operations",
+        "hoist",
+        "transport",
+        "hospital"
+      ],
+      "description": "Open the medical page of patient 3",
+      "phrases": {
+        "EN": [
+          "patient three",
+          "third patient",
+          "page three",
+          "three"
+        ],
+        "DE": [
+          "Patient drei",
+          "dritter Patient",
+          "drei"
+        ],
+        "IT": [
+          "paziente tre",
+          "terzo paziente",
+          "tre"
+        ],
+        "FR": [
+          "patient trois",
+          "troisième patient",
+          "trois"
+        ],
+        "ES": [
+          "paciente tres",
+          "tercer paciente",
+          "tres"
+        ]
+      }
+    },
+    {
+      "id": "teleport_arm",
+      "code": 137,
+      "availableVar": "L:HMC_SPEECH_OK_TELEPORT_ARM",
+      "userActions": [],
+      "phases": [
+        "flight_to_scene",
+        "transport",
+        "return"
+      ],
+      "description": "Teleport close to the destination (arms it, then say confirm)",
+      "phrases": {
+        "EN": [
+          "teleport",
+          "teleport to destination",
+          "teleport close"
+        ],
+        "DE": [
+          "teleportieren",
+          "Teleport zum Ziel",
+          "teleport"
+        ],
+        "IT": [
+          "teletrasporto",
+          "teletrasportati vicino",
+          "teletrasporta"
+        ],
+        "FR": [
+          "téléportation",
+          "téléporter près de la destination",
+          "téléporter"
+        ],
+        "ES": [
+          "teletransporte",
+          "teletransportar cerca",
+          "teletransportar"
+        ]
+      }
+    },
+    {
+      "id": "teleport_confirm",
+      "code": 138,
+      "availableVar": "L:HMC_SPEECH_OK_TELEPORT_CONFIRM",
+      "userActions": [],
+      "phases": [
+        "flight_to_scene",
+        "transport",
+        "return"
+      ],
+      "description": "Confirm the teleport armed in the last 15 seconds",
+      "phrases": {
+        "EN": [
+          "confirm teleport",
+          "teleport confirmed",
+          "confirm"
+        ],
+        "DE": [
+          "Teleport bestätigen",
+          "bestätigen"
+        ],
+        "IT": [
+          "conferma teletrasporto",
+          "conferma"
+        ],
+        "FR": [
+          "confirmer la téléportation",
+          "confirmer"
+        ],
+        "ES": [
+          "confirmar teletransporte",
+          "confirmar"
+        ]
+      }
+    },
+    {
+      "id": "next_dispatch",
+      "code": 128,
+      "availableVar": "L:HMC_SPEECH_OK_NEXT_DISPATCH",
+      "userActions": [],
+      "phases": [
+        "before_mission",
+        "return"
+      ],
+      "description": "Ask for the next dispatch",
+      "phrases": {
+        "EN": [
+          "next dispatch",
+          "new dispatch",
+          "next"
+        ],
+        "DE": [
+          "nächster Einsatz",
+          "neuer Einsatz",
+          "nächster"
+        ],
+        "IT": [
+          "prossimo dispatch",
+          "nuovo dispatch",
+          "prossimo"
+        ],
+        "FR": [
+          "dépêche suivante",
+          "nouvelle dépêche",
+          "suivante"
+        ],
+        "ES": [
+          "siguiente despacho",
+          "nuevo despacho",
+          "siguiente"
+        ]
+      }
+    },
+    {
+      "id": "repeat_briefing",
+      "code": 139,
+      "availableVar": "L:HMC_SPEECH_OK_REPEAT_BRIEFING",
+      "userActions": [],
+      "phases": [
+        "before_mission",
+        "flight_to_scene",
+        "approach_landing"
+      ],
+      "description": "The crew repeats the briefing of the phase",
+      "phrases": {
+        "EN": [
+          "repeat briefing",
+          "say the briefing again"
+        ],
+        "DE": [
+          "Briefing wiederholen",
+          "Briefing noch einmal"
+        ],
+        "IT": [
+          "ripeti il briefing",
+          "ripeti briefing"
+        ],
+        "FR": [
+          "répéter le briefing",
+          "répète le briefing"
+        ],
+        "ES": [
+          "repetir briefing",
+          "repite el briefing"
+        ]
+      }
+    },
+    {
+      "id": "destination_menu",
+      "code": 140,
+      "availableVar": "L:HMC_SPEECH_OK_DESTINATION_MENU",
+      "userActions": [],
+      "phases": [
+        "transport",
+        "ground_operations",
+        "hospital",
+        "return",
+        "flight_to_scene",
+        "approach_landing",
+        "before_mission"
+      ],
+      "description": "Open the destination confirmation menu",
+      "phrases": {
+        "EN": [
+          "destination menu",
+          "open the destination menu"
+        ],
+        "DE": [
+          "Zielmenü",
+          "Zielmenü öffnen"
+        ],
+        "IT": [
+          "menu destinazione",
+          "apri il menu destinazione"
+        ],
+        "FR": [
+          "menu de destination",
+          "ouvre le menu de destination"
+        ],
+        "ES": [
+          "menú de destino",
+          "abre el menú de destino"
+        ]
+      }
+    },
+    {
+      "id": "destination_confirm",
+      "code": 141,
+      "availableVar": "L:HMC_SPEECH_OK_DESTINATION_CONFIRM",
+      "userActions": [],
+      "phases": [
+        "transport",
+        "ground_operations",
+        "hospital",
+        "return",
+        "flight_to_scene",
+        "approach_landing",
+        "before_mission"
+      ],
+      "description": "Confirm the selected destination",
+      "phrases": {
+        "EN": [
+          "confirm destination",
+          "confirm the hospital",
+          "destination confirmed"
+        ],
+        "DE": [
+          "Ziel bestätigen",
+          "Krankenhaus bestätigen"
+        ],
+        "IT": [
+          "conferma destinazione",
+          "conferma l'ospedale"
+        ],
+        "FR": [
+          "confirmer la destination",
+          "confirme l'hôpital"
+        ],
+        "ES": [
+          "confirmar destino",
+          "confirma el hospital"
+        ]
+      }
+    },
+    {
+      "id": "destination_unload",
+      "code": 142,
+      "availableVar": "L:HMC_SPEECH_OK_DESTINATION_UNLOAD",
+      "userActions": [],
+      "phases": [
+        "transport",
+        "ground_operations",
+        "hospital",
+        "return",
+        "flight_to_scene",
+        "approach_landing",
+        "before_mission"
+      ],
+      "description": "Unload the patient here",
+      "phrases": {
+        "EN": [
+          "unload patient here",
+          "unload the patient here"
+        ],
+        "DE": [
+          "Patient hier abladen",
+          "Patient hier entladen"
+        ],
+        "IT": [
+          "scarica il paziente qui",
+          "paziente qui"
+        ],
+        "FR": [
+          "décharger le patient ici",
+          "dépose le patient ici"
+        ],
+        "ES": [
+          "descargar paciente aquí",
+          "deja al paciente aquí"
+        ]
+      }
+    },
+    {
+      "id": "destination_unload_ambulance",
+      "code": 143,
+      "availableVar": "L:HMC_SPEECH_OK_DESTINATION_UNLOAD_AMBULANCE",
+      "userActions": [],
+      "phases": [
+        "transport",
+        "ground_operations",
+        "hospital",
+        "return",
+        "flight_to_scene",
+        "approach_landing",
+        "before_mission"
+      ],
+      "description": "Unload the patient to the closest ambulance",
+      "phrases": {
+        "EN": [
+          "unload to closest ambulance",
+          "hand over to closest ambulance"
+        ],
+        "DE": [
+          "zum nächsten Rettungswagen entladen",
+          "an nächsten RTW übergeben"
+        ],
+        "IT": [
+          "scarica all'ambulanza vicina",
+          "consegna all'ambulanza più vicina"
+        ],
+        "FR": [
+          "décharger vers l'ambulance proche",
+          "remets à l'ambulance la plus proche"
+        ],
+        "ES": [
+          "descargar a la ambulancia cercana",
+          "entrega a la ambulancia más cercana"
+        ]
+      }
+    },
+    {
+      "id": "destination_unload_far_ambulance",
+      "code": 144,
+      "availableVar": "L:HMC_SPEECH_OK_DESTINATION_UNLOAD_FAR_AMBULANCE",
+      "userActions": [],
+      "phases": [
+        "transport",
+        "ground_operations",
+        "hospital",
+        "return",
+        "flight_to_scene",
+        "approach_landing",
+        "before_mission"
+      ],
+      "description": "Unload the patient to the far ambulance",
+      "phrases": {
+        "EN": [
+          "unload to far ambulance",
+          "hand over to far ambulance"
+        ],
+        "DE": [
+          "zum fernen Rettungswagen entladen",
+          "an fernen RTW übergeben"
+        ],
+        "IT": [
+          "scarica all'ambulanza lontana",
+          "consegna all'ambulanza lontana"
+        ],
+        "FR": [
+          "décharger vers l'ambulance éloignée",
+          "remets à l'ambulance éloignée"
+        ],
+        "ES": [
+          "descargar a la ambulancia lejana",
+          "entrega a la ambulancia lejana"
+        ]
+      }
+    },
+    {
+      "id": "destination_pickup_doctor",
+      "code": 145,
+      "availableVar": "L:HMC_SPEECH_OK_DESTINATION_PICKUP_DOCTOR",
+      "userActions": [],
+      "phases": [
+        "transport",
+        "ground_operations",
+        "hospital",
+        "return",
+        "flight_to_scene",
+        "approach_landing",
+        "before_mission"
+      ],
+      "description": "Pick up the doctor here",
+      "phrases": {
+        "EN": [
+          "pick up doctor here",
+          "pick up the doctor here"
+        ],
+        "DE": [
+          "Arzt hier aufnehmen",
+          "Notarzt hier abholen"
+        ],
+        "IT": [
+          "prendi il medico qui",
+          "carica il medico qui"
+        ],
+        "FR": [
+          "prendre le médecin ici",
+          "récupère le médecin ici"
+        ],
+        "ES": [
+          "recoger al médico aquí",
+          "recoge al médico aquí"
+        ]
+      }
+    },
+    {
+      "id": "destination_drop_organ",
+      "code": 146,
+      "availableVar": "L:HMC_SPEECH_OK_DESTINATION_DROP_ORGAN",
+      "userActions": [],
+      "phases": [
+        "transport",
+        "ground_operations",
+        "hospital",
+        "return",
+        "flight_to_scene",
+        "approach_landing",
+        "before_mission"
+      ],
+      "description": "Drop the organ box here",
+      "phrases": {
+        "EN": [
+          "drop organ box here",
+          "drop the organ box here"
+        ],
+        "DE": [
+          "Organbox hier abliefern",
+          "Organbox hier abgeben"
+        ],
+        "IT": [
+          "lascia il box organi qui",
+          "consegna il box organi qui"
+        ],
+        "FR": [
+          "déposer la boîte d'organes ici",
+          "dépose la boîte d'organes ici"
+        ],
+        "ES": [
+          "dejar la caja de órganos aquí",
+          "deja la caja de órganos aquí"
+        ]
+      }
+    },
+    {
+      "id": "destination_cambu_yes",
+      "code": 148,
+      "availableVar": "L:HMC_SPEECH_OK_DESTINATION_CAMBU_YES",
+      "userActions": [],
+      "phases": [
+        "transport",
+        "ground_operations",
+        "hospital",
+        "return",
+        "flight_to_scene",
+        "approach_landing",
+        "before_mission"
+      ],
+      "description": "Answer yes: meet the ambulance that is still on the way",
+      "phrases": {
+        "EN": [
+          "yes",
+          "yes meet the ambulance",
+          "affirmative"
+        ],
+        "DE": [
+          "ja",
+          "ja, Rettungswagen treffen"
+        ],
+        "IT": [
+          "sì",
+          "sì, incontra l'ambulanza"
+        ],
+        "FR": [
+          "oui",
+          "oui, rejoindre l'ambulance"
+        ],
+        "ES": [
+          "sí",
+          "sí, encuentra la ambulancia"
+        ]
+      }
+    },
+    {
+      "id": "destination_cambu_no",
+      "code": 149,
+      "availableVar": "L:HMC_SPEECH_OK_DESTINATION_CAMBU_NO",
+      "userActions": [],
+      "phases": [
+        "transport",
+        "ground_operations",
+        "hospital",
+        "return",
+        "flight_to_scene",
+        "approach_landing",
+        "before_mission"
+      ],
+      "description": "Answer no: back to the destination menu",
+      "phrases": {
+        "EN": [
+          "no",
+          "no back to the menu",
+          "negative"
+        ],
+        "DE": [
+          "nein",
+          "nein, zurück zum Menü"
+        ],
+        "IT": [
+          "no, torna al menu",
+          "negativo"
+        ],
+        "FR": [
+          "non",
+          "non, retour au menu"
+        ],
+        "ES": [
+          "no, vuelve al menú",
+          "negativo"
+        ]
+      }
+    },
+    {
+      "id": "hoist_power",
+      "code": 201,
+      "availableVar": "L:HMC_SPEECH_OK_HOIST_POWER",
+      "userActions": [],
+      "phases": [
+        "approach_landing",
+        "hoist"
+      ],
+      "description": "Set the hoist switch on when the crew asks for it",
+      "phrases": {
+        "EN": [
+          "hoist on",
+          "switch on the hoist",
+          "hoist switch on"
+        ],
+        "DE": [
+          "Winde ein",
+          "Winde einschalten"
+        ],
+        "IT": [
+          "verricello acceso",
+          "accendi il verricello",
+          "verricello on"
+        ],
+        "FR": [
+          "treuil allumé",
+          "allumer le treuil"
+        ],
+        "ES": [
+          "cabrestante encendido",
+          "enciende el cabrestante"
+        ]
+      }
+    },
+    {
+      "id": "destination_cancel",
+      "code": 147,
+      "availableVar": "L:HMC_SPEECH_OK_DESTINATION_CANCEL",
+      "userActions": [],
+      "phases": [
+        "transport",
+        "ground_operations",
+        "hospital",
+        "return",
+        "flight_to_scene",
+        "approach_landing",
+        "before_mission"
+      ],
+      "description": "Cancel the destination selection in progress",
+      "phrases": {
+        "EN": [
+          "cancel selection",
+          "cancel destination selection"
+        ],
+        "DE": [
+          "Auswahl abbrechen",
+          "Zielauswahl abbrechen"
+        ],
+        "IT": [
+          "annulla selezione",
+          "annulla la selezione destinazione"
+        ],
+        "FR": [
+          "annuler la sélection",
+          "annule la sélection de destination"
+        ],
+        "ES": [
+          "cancelar selección",
+          "cancela la selección de destino"
+        ]
+      }
+    }
+  ]
+}

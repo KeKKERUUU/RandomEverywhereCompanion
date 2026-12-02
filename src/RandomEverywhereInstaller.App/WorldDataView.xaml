@@ -1,0 +1,224 @@
+<UserControl x:Class="RandomEverywhereInstaller.App.WorldDataView"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Background="{StaticResource Brush.Window}" Foreground="{StaticResource Brush.Text}">
+ <UserControl.Resources>
+  <SolidColorBrush x:Key="TechnicianBrush" Color="{StaticResource Color.Warning}"/>
+  <SolidColorBrush x:Key="MarshallerBrush" Color="{StaticResource Color.Success}"/>
+  <SolidColorBrush x:Key="StaffBrush" Color="{StaticResource Color.Error}"/>
+  <!-- A numbered point of the walk; the number is the one of the field of the same number. -->
+  <DataTemplate x:Key="DiagramPoint"><Grid Width="22" Height="22"><Ellipse Fill="{StaticResource Brush.Well}" Stroke="{StaticResource Brush.InfoLight}" StrokeThickness="2"/><TextBlock Text="{Binding}" FontSize="12" FontWeight="Bold" Foreground="{StaticResource Brush.InfoLight}" HorizontalAlignment="Center" VerticalAlignment="Center"/></Grid></DataTemplate>
+  <!-- A point that may be left out: a different colour from the required ones. -->
+  <DataTemplate x:Key="DiagramPointOptional"><Grid Width="22" Height="22"><Ellipse Fill="{StaticResource Brush.Well}" Stroke="{StaticResource Brush.Optional}" StrokeThickness="2"/><TextBlock Text="{Binding}" FontSize="12" FontWeight="Bold" Foreground="{StaticResource Brush.Optional}" HorizontalAlignment="Center" VerticalAlignment="Center"/></Grid></DataTemplate>
+  <!-- The H145 seen from above, nose pointing up; 120 x 120 with the rotor centre in the middle. -->
+  <DataTemplate x:Key="HelicopterTop"><Canvas Width="120" Height="120" RenderTransformOrigin="0.5,0.5"><Canvas.RenderTransform><ScaleTransform ScaleY="-1"/></Canvas.RenderTransform>
+   <Ellipse Canvas.Left="8" Canvas.Top="8" Width="104" Height="104" Stroke="{StaticResource Brush.Accent}" StrokeThickness="1" StrokeDashArray="2 3" Opacity="0.7"/>
+   <Line X1="46" Y1="38" X2="46" Y2="84" Stroke="#6B8798" StrokeThickness="2"/>
+   <Line X1="74" Y1="38" X2="74" Y2="84" Stroke="#6B8798" StrokeThickness="2"/>
+   <Rectangle Canvas.Left="57" Canvas.Top="10" Width="6" Height="34" Fill="#6B8798"/>
+   <Ellipse Canvas.Left="52" Canvas.Top="6" Width="16" Height="16" Fill="#3C5A6E" Stroke="#9FB8C7" StrokeThickness="1.5"/>
+   <Ellipse Canvas.Left="46" Canvas.Top="36" Width="28" Height="52" Fill="#4F7388" Stroke="#9FB8C7" StrokeThickness="1.5"/>
+   <Ellipse Canvas.Left="50" Canvas.Top="68" Width="20" Height="16" Fill="#1B2D39" Opacity="0.9"/>
+   <Line X1="22" Y1="22" X2="98" Y2="98" Stroke="#C9D6DE" StrokeThickness="3" Opacity="0.75"/>
+   <Line X1="98" Y1="22" X2="22" Y2="98" Stroke="#C9D6DE" StrokeThickness="3" Opacity="0.75"/>
+   <Ellipse Canvas.Left="55" Canvas.Top="55" Width="10" Height="10" Fill="{StaticResource Brush.Well}" Stroke="#C9D6DE" StrokeThickness="2"/>
+  </Canvas></DataTemplate>
+  <!-- A stretcher seen from the side: patient, bed, legs and wheels -->
+  <DataTemplate x:Key="Stretcher"><Canvas Width="50" Height="30">
+   <Ellipse Canvas.Left="10" Canvas.Top="0" Width="30" Height="8" Fill="#66F46D75"/>
+   <Rectangle Canvas.Top="6" Width="50" Height="5" RadiusX="2" RadiusY="2" Fill="{StaticResource Brush.Error}"/>
+   <Line X1="9" Y1="11" X2="9" Y2="23" Stroke="{StaticResource Brush.Error}" StrokeThickness="2"/>
+   <Line X1="41" Y1="11" X2="41" Y2="23" Stroke="{StaticResource Brush.Error}" StrokeThickness="2"/>
+   <Ellipse Canvas.Left="5" Canvas.Top="23" Width="8" Height="8" Stroke="{StaticResource Brush.Error}" StrokeThickness="2" Fill="{StaticResource Brush.Well}"/>
+   <Ellipse Canvas.Left="37" Canvas.Top="23" Width="8" Height="8" Stroke="{StaticResource Brush.Error}" StrokeThickness="2" Fill="{StaticResource Brush.Well}"/>
+  </Canvas></DataTemplate>
+  <!-- A person seen from the side: the content is the brush that tells who he is. -->
+  <DataTemplate x:Key="Person"><Canvas Width="22" Height="40">
+   <Ellipse Canvas.Left="6" Canvas.Top="0" Width="10" Height="10" Fill="{Binding}"/>
+   <Line X1="11" Y1="10" X2="11" Y2="27" Stroke="{Binding}" StrokeThickness="4"/>
+   <Line X1="11" Y1="14" X2="19" Y2="24" Stroke="{Binding}" StrokeThickness="3"/>
+   <Line X1="11" Y1="27" X2="6" Y2="40" Stroke="{Binding}" StrokeThickness="3"/>
+   <Line X1="11" Y1="27" X2="17" Y2="40" Stroke="{Binding}" StrokeThickness="3"/>
+  </Canvas></DataTemplate>
+ </UserControl.Resources>
+ <Grid>
+  <Grid.RowDefinitions><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+  <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Padding="0,0,8,0">
+   <StackPanel>
+    <DockPanel Margin="0,0,0,10">
+     <TextBlock Text="{Binding L[C.World.Intro]}" FontSize="15" TextWrapping="Wrap" Foreground="{StaticResource Brush.TextMuted}"/>
+    </DockPanel>
+    <Border Background="#33F3BF5B" BorderBrush="{StaticResource Brush.Warning}" BorderThickness="1" CornerRadius="3" Padding="10,6" Margin="0,0,0,10" Visibility="{Binding WorldWorkFolderMissing, Converter={StaticResource BoolVisibility}}">
+     <DockPanel>
+      <Button DockPanel.Dock="Right" Content="{Binding L[C.Work.Change]}" ToolTip="{Binding WorkFolderDisplay}" Command="{Binding BrowseWorkCommand}" Style="{StaticResource SecondaryButton}" Margin="12,0,0,0"/>
+      <TextBlock Text="{Binding L[C.World.NoWorkFolder]}" TextWrapping="Wrap" Foreground="{StaticResource Brush.Warning}" VerticalAlignment="Center"/>
+     </DockPanel>
+    </Border>
+    <!-- Same look as the Updates page: a card, the tab strip, the form in the box under it -->
+    <Border Style="{StaticResource Card}" Padding="18" Margin="0,0,0,10">
+    <StackPanel>
+    <!-- Issue 88 C01: Cancel sits on the line of the tabs, always in view, and takes no height of its own. -->
+    <DockPanel>
+    <Button x:Name="WorldCancelButton" DockPanel.Dock="Right" Content="{Binding L[Chrome.Cancel]}" Command="{Binding CancelWorldCommand}" Style="{StaticResource GhostButton}" VerticalAlignment="Top" Margin="12,0,0,0"/>
+    <TabControl x:Name="KindTabs" ItemContainerStyle="{StaticResource CompactTabItem}" Background="{StaticResource Brush.Panel}" BorderBrush="Transparent" BorderThickness="0" Padding="0" Margin="0,0,0,-2" IsEnabled="{Binding CanEditAudio}" SelectionChanged="KindTabsChanged" AutomationProperties.Name="{Binding L[C.World.Type]}">
+     <TabItem Tag="hangar_wps" Header="{Binding L[C.World.Tab.hangar_wps]}"/>
+     <TabItem Tag="hospitals_wps" Header="{Binding L[C.World.Tab.hospitals_wps]}"/>
+     <TabItem Tag="H_hospital" Header="{Binding L[C.World.Tab.H_hospital]}"/>
+     <TabItem Tag="airport" Header="{Binding L[C.World.Tab.airport]}"/>
+     <TabItem Tag="airport-nocode" Header="{Binding L[C.World.Tab.airport-nocode]}"/>
+     <TabItem Tag="airport-mil" Header="{Binding L[C.World.Tab.airport-mil]}"/>
+     <TabItem Tag="apron" Header="{Binding L[C.World.Tab.apron]}"/>
+     <TabItem Tag="H_civil" Header="{Binding L[C.World.Tab.H_civil]}"/>
+     <TabItem Tag="runway" Header="{Binding L[C.World.Tab.runway]}"/>
+    </TabControl>
+    </DockPanel>
+    <Border Style="{StaticResource TabPanel}">
+    <Grid>
+     <Grid.ColumnDefinitions><ColumnDefinition Width="3*"/><ColumnDefinition Width="2*"/></Grid.ColumnDefinitions>
+     <!-- The form: details, then save -->
+     <Border Style="{StaticResource Card}" Margin="0,0,10,0" Padding="16" IsEnabled="{Binding CanEditAudio}">
+      <StackPanel>
+       <TextBlock Text="{Binding L[C.World.Step2]}" Style="{StaticResource SectionTitle}"/>
+       <CheckBox IsChecked="{Binding WorldRemoval}" Content="{Binding L[C.World.RemoveOnTab]}" Margin="0,0,0,10" Visibility="{Binding WorldCanRemove, Converter={StaticResource BoolVisibility}}"/>
+       <ItemsControl ItemsSource="{Binding WorldTextFields}">
+        <ItemsControl.ItemsPanel><ItemsPanelTemplate><UniformGrid Columns="2"/></ItemsPanelTemplate></ItemsControl.ItemsPanel>
+        <ItemsControl.ItemTemplate><DataTemplate><StackPanel Margin="0,0,10,10" ToolTip="{Binding Hint}" ToolTipService.ShowDuration="20000">
+         <TextBlock Style="{StaticResource FieldLabel}" Margin="0,0,0,4"><Run Text="{Binding Label, Mode=OneWay}"/><Run Text="  "/><Run Text="{Binding TagText, Mode=OneWay}" FontSize="12" FontWeight="Normal" Foreground="{Binding TagBrush, Mode=OneWay}"/></TextBlock>
+         <TextBox Text="{Binding Value, UpdateSourceTrigger=PropertyChanged}" Padding="5,3" Height="30" MaxLength="600" AutomationProperties.Name="{Binding Label}"/>
+        </StackPanel></DataTemplate></ItemsControl.ItemTemplate>
+       </ItemsControl>
+       <!-- Who is there: yes or no, each with its own line -->
+       <ItemsControl ItemsSource="{Binding WorldFlagFields}">
+        <ItemsControl.ItemTemplate><DataTemplate><StackPanel Margin="0,0,0,8">
+         <CheckBox Content="{Binding Label}" IsChecked="{Binding Checked}" ToolTip="{Binding Hint}" ToolTipService.ShowDuration="20000"/>
+        </StackPanel></DataTemplate></ItemsControl.ItemTemplate>
+       </ItemsControl>
+       <Grid Margin="0,0,0,10" Visibility="{Binding HasWorldMarshal, Converter={StaticResource BoolVisibility}}">
+        <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+        <StackPanel DataContext="{Binding WorldMarshalFlag}" Margin="0,0,10,0">
+         <CheckBox Content="{Binding Label}" IsChecked="{Binding Checked}" ToolTip="{Binding Hint}" ToolTipService.ShowDuration="20000"/>
+        </StackPanel>
+        <StackPanel Grid.Column="1" DataContext="{Binding WorldMarshalPosition}" ToolTip="{Binding Hint}" ToolTipService.ShowDuration="20000">
+         <TextBlock Style="{StaticResource FieldLabel}"><Run Text="{Binding Label, Mode=OneWay}"/><Run Text="  "/><Run Text="{Binding TagText, Mode=OneWay}" FontSize="12" FontWeight="Normal" Foreground="{Binding TagBrush, Mode=OneWay}"/></TextBlock>
+         <TextBox Text="{Binding Value, UpdateSourceTrigger=PropertyChanged}" IsEnabled="{Binding Enabled}" Padding="5,3" Height="30" Margin="0,3,0,0" MaxLength="600" AutomationProperties.Name="{Binding Label}"/>
+        </StackPanel>
+       </Grid>
+       <Grid Margin="0,0,0,10" Visibility="{Binding HasWorldAmbulance, Converter={StaticResource BoolVisibility}}">
+        <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+        <StackPanel DataContext="{Binding WorldAmbulanceFlag}" Margin="0,0,10,0">
+         <CheckBox Content="{Binding Label}" IsChecked="{Binding Checked}" ToolTip="{Binding Hint}" ToolTipService.ShowDuration="20000"/>
+        </StackPanel>
+        <StackPanel Grid.Column="1" DataContext="{Binding WorldAmbulancePosition}" ToolTip="{Binding Hint}" ToolTipService.ShowDuration="20000">
+         <TextBlock Style="{StaticResource FieldLabel}"><Run Text="{Binding Label, Mode=OneWay}"/><Run Text="  "/><Run Text="{Binding TagText, Mode=OneWay}" FontSize="12" FontWeight="Normal" Foreground="{Binding TagBrush, Mode=OneWay}"/></TextBlock>
+         <TextBox Text="{Binding Value, UpdateSourceTrigger=PropertyChanged}" IsEnabled="{Binding Enabled}" Padding="5,3" Height="30" Margin="0,3,0,0" MaxLength="600" AutomationProperties.Name="{Binding Label}"/>
+        </StackPanel>
+       </Grid>
+       <TextBlock Text="{Binding L[C.World.Step3]}" Style="{StaticResource SectionTitle}" Margin="0,8,0,6"/>
+       <TextBlock Text="{Binding L[C.World.Step3Text]}" Style="{StaticResource QuietText}" Margin="0,0,0,8"/>
+       <TextBlock Text="{Binding WorldMissingText}" Style="{StaticResource SmallText}" Foreground="{StaticResource Brush.Warning}" Margin="0,0,0,8" Visibility="{Binding HasWorldMissing, Converter={StaticResource BoolVisibility}}"/>
+       <TextBlock Text="{Binding WorldReport}" Style="{StaticResource SmallText}" Margin="0,0,0,8" Foreground="{StaticResource Brush.InfoLight}"/>
+       <StackPanel>
+        <StackPanel Orientation="Horizontal">
+         <Button ContentTemplate="{StaticResource ActionLabel}" Content="{Binding L[C.World.New]}" Command="{Binding NewWorldCommand}" Style="{StaticResource GhostButton}" Margin="0,0,8,0"/>
+         <Button ContentTemplate="{StaticResource ActionLabel}" Content="{Binding L[C.World.Save]}" Command="{Binding SaveWorldCommand}" Style="{StaticResource SecondaryButton}"/>
+        </StackPanel>
+        <Button ContentTemplate="{StaticResource ActionLabel}" Content="{Binding L[C.World.SaveUpdate]}" Command="{Binding SaveAndUpdateWorldCommand}" Style="{StaticResource SuccessButton}" MinHeight="44" Margin="0,8,0,0"/>
+       </StackPanel>
+      </StackPanel>
+     </Border>
+     <!-- The picture of what the fields mean, and the places already saved -->
+     <StackPanel Grid.Column="1">
+      <Border Style="{StaticResource Card}" Visibility="{Binding WorldShowDiagram, Converter={StaticResource BoolVisibility}}">
+       <StackPanel>
+        <TextBlock Text="{Binding L[C.World.DiagramTitle]}" Style="{StaticResource SectionTitle}"/>
+        <Viewbox Stretch="Uniform" MaxHeight="360">
+         <Canvas Width="440" Height="360" Background="{StaticResource Brush.Well}" ClipToBounds="True">
+          <!-- hangar (left) and helipad (right) are joined by a road at 45 degrees; the helicopter points up. The dashed circle is drawn over the buildings so the part near the door is visible: it must contain the Porta point. -->
+          <Canvas Visibility="{Binding WorldIsHangar, Converter={StaticResource BoolVisibility}}">
+           <Rectangle Canvas.Left="10" Canvas.Top="90" Width="180" Height="260" Stroke="{StaticResource Brush.Accent}" StrokeThickness="2" Fill="#173040"/>
+           <Rectangle Canvas.Left="186" Canvas.Top="262" Width="8" Height="36" Fill="{StaticResource Brush.Well}"/>
+           <Rectangle Canvas.Left="245" Canvas.Top="40" Width="170" Height="200" Stroke="#43515D" StrokeThickness="2" Fill="#162631"/>
+           <Line X1="194" Y1="276" X2="330" Y2="140" Stroke="#2A3A46" StrokeThickness="14"/>
+           <Line X1="194" Y1="276" X2="330" Y2="140" Stroke="#5B6F7C" StrokeThickness="1" StrokeDashArray="4 4"/>
+           <TextBlock Canvas.Left="296" Canvas.Top="170" Text="H" FontSize="64" FontWeight="Bold" Foreground="#2E4452"/>
+           <Ellipse Canvas.Left="105" Canvas.Top="-85" Width="450" Height="450" Stroke="{StaticResource Brush.Gold}" StrokeThickness="2" StrokeDashArray="6 4"/>
+           <ContentPresenter Canvas.Left="270" Canvas.Top="80" Content="x" ContentTemplate="{StaticResource HelicopterTop}"/>
+           <Polyline Points="208,262 262,208 283,93" Stroke="{StaticResource Brush.InfoLight}" StrokeThickness="1.5" StrokeDashArray="3 3"/>
+           <Ellipse Canvas.Left="169" Canvas.Top="273" Width="14" Height="14" Fill="{StaticResource Brush.Gold}"/>
+           <ContentPresenter Canvas.Left="144" Canvas.Top="261" Content="{StaticResource TechnicianBrush}" ContentTemplate="{StaticResource Person}"/>
+           <ContentPresenter Canvas.Left="349" Canvas.Top="38" Content="{StaticResource MarshallerBrush}" ContentTemplate="{StaticResource Person}"/>
+           <ContentPresenter Canvas.Left="197" Canvas.Top="251" Content="1" ContentTemplate="{StaticResource DiagramPoint}"/>
+           <ContentPresenter Canvas.Left="251" Canvas.Top="197" Content="2" ContentTemplate="{StaticResource DiagramPointOptional}"/>
+           <ContentPresenter Canvas.Left="272" Canvas.Top="82" Content="3" ContentTemplate="{StaticResource DiagramPointOptional}"/>
+          </Canvas>
+          <!-- hospital: same buildings, pad and road; the medical team waits on the pad (point 1), points 2 and 3 follow the roads to the door -->
+          <Canvas Visibility="{Binding WorldIsHospital, Converter={StaticResource BoolVisibility}}">
+           <Rectangle Canvas.Left="10" Canvas.Top="90" Width="180" Height="260" Stroke="{StaticResource Brush.Accent}" StrokeThickness="2" Fill="#173040"/>
+           <Rectangle Canvas.Left="186" Canvas.Top="262" Width="8" Height="36" Fill="{StaticResource Brush.Well}"/>
+           <Rectangle Canvas.Left="245" Canvas.Top="40" Width="170" Height="200" Stroke="#43515D" StrokeThickness="2" Fill="#162631"/>
+           <Line X1="194" Y1="276" X2="330" Y2="140" Stroke="#2A3A46" StrokeThickness="14"/>
+           <Line X1="194" Y1="276" X2="330" Y2="140" Stroke="#5B6F7C" StrokeThickness="1" StrokeDashArray="4 4"/>
+           <TextBlock Canvas.Left="296" Canvas.Top="170" Text="H" FontSize="64" FontWeight="Bold" Foreground="#2E4452"/>
+           <ContentPresenter Canvas.Left="270" Canvas.Top="80" Content="x" ContentTemplate="{StaticResource HelicopterTop}"/>
+           <Polyline Points="264,64 240,230 205,265" Stroke="{StaticResource Brush.InfoLight}" StrokeThickness="1.5" StrokeDashArray="3 3"/>
+           <Ellipse Canvas.Left="169" Canvas.Top="273" Width="14" Height="14" Fill="{StaticResource Brush.Gold}"/>
+           <ContentPresenter Canvas.Left="246" Canvas.Top="86" Content="{StaticResource StaffBrush}" ContentTemplate="{StaticResource Person}"/>
+           <ContentPresenter Canvas.Left="280" Canvas.Top="56" Content="x" ContentTemplate="{StaticResource Stretcher}"/>
+           <ContentPresenter Canvas.Left="349" Canvas.Top="38" Content="{StaticResource MarshallerBrush}" ContentTemplate="{StaticResource Person}"/>
+           <ContentPresenter Canvas.Left="253" Canvas.Top="53" Content="1" ContentTemplate="{StaticResource DiagramPoint}"/>
+           <ContentPresenter Canvas.Left="229" Canvas.Top="219" Content="2" ContentTemplate="{StaticResource DiagramPointOptional}"/>
+           <ContentPresenter Canvas.Left="194" Canvas.Top="254" Content="3" ContentTemplate="{StaticResource DiagramPointOptional}"/>
+          </Canvas>
+         </Canvas>
+        </Viewbox>
+        <StackPanel Margin="0,8,0,0">
+         <DockPanel Margin="0,2" Visibility="{Binding WorldIsHangar, Converter={StaticResource BoolVisibility}}"><Ellipse DockPanel.Dock="Left" Width="12" Height="12" Fill="{StaticResource Brush.Gold}" Margin="0,2,8,0" VerticalAlignment="Top"/><TextBlock Text="{Binding L[C.World.Legend.Position]}" Style="{StaticResource SmallText}"/></DockPanel>
+         <DockPanel Margin="0,2" Visibility="{Binding WorldIsHospital, Converter={StaticResource BoolVisibility}}"><Ellipse DockPanel.Dock="Left" Width="12" Height="12" Fill="{StaticResource Brush.Gold}" Margin="0,2,8,0" VerticalAlignment="Top"/><TextBlock Text="{Binding L[C.World.Legend.HospitalDoor]}" Style="{StaticResource SmallText}"/></DockPanel>
+         <DockPanel Margin="0,2" Visibility="{Binding WorldIsHospital, Converter={StaticResource BoolVisibility}}"><Ellipse DockPanel.Dock="Left" Width="12" Height="12" Fill="{StaticResource StaffBrush}" Margin="0,2,8,0" VerticalAlignment="Top"/><TextBlock Text="{Binding L[C.World.Legend.Staff]}" Style="{StaticResource SmallText}"/></DockPanel>
+         <DockPanel Margin="0,2" Visibility="{Binding WorldIsHangar, Converter={StaticResource BoolVisibility}}"><Ellipse DockPanel.Dock="Left" Width="12" Height="12" Fill="{StaticResource TechnicianBrush}" Margin="0,2,8,0" VerticalAlignment="Top"/><TextBlock Text="{Binding L[C.World.Legend.Technician]}" Style="{StaticResource SmallText}"/></DockPanel>
+         <DockPanel Margin="0,2" Visibility="{Binding WorldIsHangar, Converter={StaticResource BoolVisibility}}"><TextBlock DockPanel.Dock="Left" Text="1" FontWeight="Bold" Foreground="{StaticResource Brush.InfoLight}" Margin="0,2,8,0" VerticalAlignment="Top" FontSize="13"/><TextBlock Text="{Binding L[C.World.Legend.Points]}" Style="{StaticResource SmallText}"/></DockPanel>
+         <DockPanel Margin="0,2" Visibility="{Binding WorldIsHospital, Converter={StaticResource BoolVisibility}}"><TextBlock DockPanel.Dock="Left" Text="1" FontWeight="Bold" Foreground="{StaticResource Brush.InfoLight}" Margin="0,2,8,0" VerticalAlignment="Top" FontSize="13"/><TextBlock Text="{Binding L[C.World.Legend.PointsHospital]}" Style="{StaticResource SmallText}"/></DockPanel>
+         <DockPanel Margin="0,2" Visibility="{Binding WorldIsHangar, Converter={StaticResource BoolVisibility}}"><TextBlock DockPanel.Dock="Left" Text="2 3" FontWeight="Bold" Foreground="{StaticResource Brush.Optional}" Margin="0,2,8,0" VerticalAlignment="Top" FontSize="13"/><TextBlock Text="{Binding L[C.World.Legend.PointsOptional]}" Style="{StaticResource SmallText}"/></DockPanel>
+         <DockPanel Margin="0,2" Visibility="{Binding WorldIsHospital, Converter={StaticResource BoolVisibility}}"><TextBlock DockPanel.Dock="Left" Text="2 3" FontWeight="Bold" Foreground="{StaticResource Brush.Optional}" Margin="0,2,8,0" VerticalAlignment="Top" FontSize="13"/><TextBlock Text="{Binding L[C.World.Legend.PointsOptionalHospital]}" Style="{StaticResource SmallText}"/></DockPanel>
+         <DockPanel Margin="0,2"><Ellipse DockPanel.Dock="Left" Width="12" Height="12" Fill="{StaticResource MarshallerBrush}" Margin="0,2,8,0" VerticalAlignment="Top"/><TextBlock Text="{Binding L[C.World.Legend.Marshal]}" Style="{StaticResource SmallText}"/></DockPanel>
+         <TextBlock Text="{Binding L[C.World.Legend.Range]}" Style="{StaticResource SmallText}" Foreground="{StaticResource Brush.Gold}" Margin="0,2" Visibility="{Binding WorldIsHangar, Converter={StaticResource BoolVisibility}}"/>
+        </StackPanel>
+       </StackPanel>
+      </Border>
+      <TextBlock Text="{Binding L[C.World.MyList]}" Style="{StaticResource SectionTitle}" Margin="0,14,0,6"/>
+      <ListBox ItemsSource="{Binding WorldEntries}" SelectedItem="{Binding WorldSelected}" MinHeight="90" MaxHeight="190" Background="{StaticResource Brush.Well}" Foreground="{StaticResource Brush.Text}" BorderBrush="{StaticResource Brush.Border}" HorizontalContentAlignment="Stretch" ScrollViewer.HorizontalScrollBarVisibility="Disabled" ScrollViewer.VerticalScrollBarVisibility="Auto" ScrollViewer.CanContentScroll="False" AutomationProperties.Name="{Binding L[C.World.MyList]}"><ListBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding Label}" TextWrapping="Wrap" Margin="4"/></DataTemplate></ListBox.ItemTemplate></ListBox>
+      <UniformGrid Columns="2" Margin="0,8,0,0">
+       <Button VerticalAlignment="Stretch" ContentTemplate="{StaticResource ActionLabel}" Content="{Binding L[C.World.Edit]}" Command="{Binding EditWorldCommand}" Style="{StaticResource SecondaryButton}" Margin="0,0,8,0"/>
+       <Button VerticalAlignment="Stretch" ContentTemplate="{StaticResource ActionLabel}" Content="{Binding L[C.World.Remove]}" Command="{Binding RemoveWorldCommand}" Style="{StaticResource SecondaryButton}"/>
+      </UniformGrid>
+     </StackPanel>
+    </Grid>
+    </Border>
+    </StackPanel>
+    </Border>
+    <!-- Everything else, out of the way -->
+    <Expander Header="{Binding L[C.World.Tools]}" Margin="0,14,0,8">
+     <StackPanel Margin="0,8,0,0">
+      <Grid>
+       <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+       <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+       <Button MinWidth="230" ContentTemplate="{StaticResource ActionLabel}" Content="{Binding L[C.World.Sync]}" Command="{Binding SyncWorldCommand}" Style="{StaticResource SecondaryButton}" Margin="0,0,12,8"/>
+       <TextBlock Grid.Column="1" Text="{Binding L[C.World.SyncHint]}" Style="{StaticResource SmallText}" Foreground="{StaticResource Brush.TextMuted}" VerticalAlignment="Center" Margin="0,0,0,8"/>
+       <Button Grid.Row="1" MinWidth="230" ContentTemplate="{StaticResource ActionLabel}" Content="{Binding L[C.World.Write]}" Command="{Binding WriteWorldCommand}" Style="{StaticResource SecondaryButton}" Margin="0,0,12,8"/>
+       <TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding L[C.World.WriteHint]}" Style="{StaticResource SmallText}" Foreground="{StaticResource Brush.TextMuted}" VerticalAlignment="Center" Margin="0,0,0,8"/>
+       <Button Grid.Row="2" MinWidth="230" ContentTemplate="{StaticResource ActionLabel}" Content="{Binding L[C.World.Apply]}" Command="{Binding ApplyWorldCommand}" Style="{StaticResource SecondaryButton}" Margin="0,0,12,8"/>
+       <TextBlock Grid.Row="2" Grid.Column="1" Text="{Binding L[C.World.ApplyHint]}" Style="{StaticResource SmallText}" Foreground="{StaticResource Brush.TextMuted}" VerticalAlignment="Center" Margin="0,0,0,8"/>
+       <Button Grid.Row="3" MinWidth="230" ContentTemplate="{StaticResource ActionLabel}" Content="{Binding L[C.World.Restore]}" Command="{Binding RestoreWorldCommand}" Style="{StaticResource SecondaryButton}" Margin="0,0,12,8"/>
+       <TextBlock Grid.Row="3" Grid.Column="1" Text="{Binding L[C.World.RestoreHint]}" Style="{StaticResource SmallText}" Foreground="{StaticResource Brush.TextMuted}" VerticalAlignment="Center" Margin="0,0,0,8"/>
+       <Button Grid.Row="4" MinWidth="230" ContentTemplate="{StaticResource ActionLabel}" Content="{Binding L[C.World.Share]}" Command="{Binding ShareWorldCommand}" Style="{StaticResource SecondaryButton}" Margin="0,0,12,0"/>
+       <TextBlock Grid.Row="4" Grid.Column="1" Text="{Binding L[C.World.ShareHint]}" Style="{StaticResource SmallText}" Foreground="{StaticResource Brush.TextMuted}" VerticalAlignment="Center"/>
+      </Grid>
+      <Separator Margin="0,12,0,12" Opacity="0.4"/>
+      <CheckBox Content="{Binding L[C.Adv.SharedSync]}" IsChecked="{Binding SharedAutoSync}" Margin="0,0,0,8"/>
+      <CheckBox Content="{Binding L[C.Adv.SharedDb]}" IsChecked="{Binding SharedDbPatch}" ToolTip="{Binding L[C.Adv.SharedDbHint]}"/>
+     </StackPanel>
+    </Expander>
+   </StackPanel>
+  </ScrollViewer>
+  <!-- Issue 88: the report is shown once, in the form (Step 3); the old line under the page and the status bar copy of a good result are gone. -->
+ </Grid>
+</UserControl>

@@ -1,0 +1,2198 @@
+[
+ {
+  "global": "MISSION_ACCIDENT_MAX_RADIUS",
+  "section": "MOST USED SETTINGS",
+  "kind": "number",
+  "label": "Accident maximum range",
+  "min": 2000,
+  "max": 120000,
+  "template": "Accident maximum range: {0}Km ({1}NM)",
+  "params": [
+   {
+    "global": "MISSION_ACCIDENT_MAX_RADIUS",
+    "factor": 0.001,
+    "digits": 2
+   },
+   {
+    "global": "MISSION_ACCIDENT_MAX_RADIUS",
+    "factor": 0.0005399568034557236,
+    "digits": 2
+   }
+  ],
+  "valueTemplate": "{0}Km ({1}NM)",
+  "labelKey": "C.MSet.Opt.MISSION_ACCIDENT_MAX_RADIUS",
+  "sectionKey": "C.MSet.Sec.1"
+ },
+ {
+  "global": "MISSION_ACCIDENT_MIN_RADIUS",
+  "section": "MOST USED SETTINGS",
+  "kind": "number",
+  "label": "Accident minimum range",
+  "min": 500,
+  "max": 60000,
+  "template": "Accident minimum range: {0}Km ({1}NM)",
+  "params": [
+   {
+    "global": "MISSION_ACCIDENT_MIN_RADIUS",
+    "factor": 0.001,
+    "digits": 2
+   },
+   {
+    "global": "MISSION_ACCIDENT_MIN_RADIUS",
+    "factor": 0.0005399568034557236,
+    "digits": 2
+   }
+  ],
+  "valueTemplate": "{0}Km ({1}NM)",
+  "labelKey": "C.MSet.Opt.MISSION_ACCIDENT_MIN_RADIUS",
+  "sectionKey": "C.MSet.Sec.1"
+ },
+ {
+  "global": "rangeautorandom",
+  "section": "MOST USED SETTINGS",
+  "kind": "choice",
+  "label": "Random range at startup",
+  "tooltip": "Is range randomly selected at startup? (YES:default)",
+  "choices": [
+   {
+    "title": "YES",
+    "value": "yes",
+    "key": "UI.0429"
+   },
+   {
+    "title": "NO",
+    "value": "no",
+    "key": "UI.0430"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.rangeautorandom",
+  "tooltipKey": "UI.0428",
+  "sectionKey": "C.MSet.Sec.1"
+ },
+ {
+  "global": "BOARDING_HOLD_GLOBAL",
+  "section": "MOST USED SETTINGS",
+  "kind": "choice",
+  "label": "Crew boarding mode",
+  "tooltip": "Crew members boarding mode: MANUAL Boarding is started by 'Start boarding procedure'. Custom compatible livery or home page will allow automatic boarding. AUTO allows boarding after home page or at mission start.",
+  "choices": [
+   {
+    "title": "MANUAL",
+    "value": 1,
+    "key": "UI.0435"
+   },
+   {
+    "title": "AUTO",
+    "value": 0,
+    "key": "UI.0436"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.BOARDING_HOLD_GLOBAL",
+  "tooltipKey": "UI.0434",
+  "sectionKey": "C.MSet.Sec.1"
+ },
+ {
+  "global": "GNDOPS_NR_THRESHOLD",
+  "section": "MOST USED SETTINGS",
+  "kind": "number",
+  "label": "Ground operations NR threshold",
+  "min": 79,
+  "max": 83,
+  "template": "Ground operations NR threshold: {0}%",
+  "params": [
+   {
+    "global": "GNDOPS_NR_THRESHOLD",
+    "factor": 1,
+    "digits": 1
+   }
+  ],
+  "valueTemplate": "{0}%",
+  "labelKey": "C.MSet.Opt.GNDOPS_NR_THRESHOLD",
+  "sectionKey": "C.MSet.Sec.1"
+ },
+ {
+  "global": "ENGINE_FAILURES_ENABLED",
+  "section": "FLIGHT ASSISTS",
+  "kind": "choice",
+  "label": "Helicopter failures",
+  "choices": [
+   {
+    "title": "ENABLED",
+    "value": "yes",
+    "key": "UI.0445"
+   },
+   {
+    "title": "DISABLED",
+    "value": "no",
+    "key": "UI.0446"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.ENGINE_FAILURES_ENABLED",
+  "sectionKey": "C.MSet.Sec.2"
+ },
+ {
+  "global": "ORANGE_TARGET_SMOKE",
+  "section": "FLIGHT ASSISTS",
+  "kind": "choice",
+  "label": "Orange smoke marker",
+  "choices": [
+   {
+    "title": "NEVER",
+    "value": "never",
+    "key": "UI.0450"
+   },
+   {
+    "title": "AUTO",
+    "value": "auto",
+    "key": "UI.0436"
+   },
+   {
+    "title": "REALISTIC",
+    "value": "realistic",
+    "key": "UI.0325"
+   },
+   {
+    "title": "ALWAYS",
+    "value": "always",
+    "key": "UI.0451"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.ORANGE_TARGET_SMOKE",
+  "sectionKey": "C.MSet.Sec.2"
+ },
+ {
+  "global": "TARGET_GUIDANCE_RANGE",
+  "section": "FLIGHT ASSISTS",
+  "kind": "choice",
+  "label": "Target position window",
+  "tooltip": "Target Position window on tablet (and resolution)",
+  "choices": [
+   {
+    "title": "NEAR",
+    "value": "near",
+    "key": "UI.0453"
+   },
+   {
+    "title": "WIDE",
+    "value": "wide",
+    "key": "UI.0454"
+   },
+   {
+    "title": "OFF",
+    "value": "off",
+    "key": "UI.0312"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.TARGET_GUIDANCE_RANGE",
+  "sectionKey": "C.MSet.Sec.2"
+ },
+ {
+  "global": "HOIST_SAFETY_MONITOR",
+  "section": "FLIGHT ASSISTS",
+  "kind": "choice",
+  "label": "Crew health simulation",
+  "choices": [
+   {
+    "title": "ACTIVE",
+    "value": "yes",
+    "key": "UI.0456"
+   },
+   {
+    "title": "DISABLED",
+    "value": "no",
+    "key": "UI.0446"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.HOIST_SAFETY_MONITOR",
+  "sectionKey": "C.MSet.Sec.2"
+ },
+ {
+  "global": "HOIST_CONTROL_PROFILE",
+  "section": "FLIGHT ASSISTS",
+  "kind": "choice",
+  "label": "Winch control mode",
+  "choices": [
+   {
+    "title": "AUTO",
+    "value": "auto",
+    "key": "UI.0436"
+   },
+   {
+    "title": "MANUAL",
+    "value": "manual",
+    "key": "UI.0435"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.HOIST_CONTROL_PROFILE",
+  "sectionKey": "C.MSet.Sec.2"
+ },
+ {
+  "global": "AUTO_FPL_NAV_SOURCE",
+  "section": "FLIGHT ASSISTS",
+  "kind": "choice",
+  "label": "GTN (TDS) navigation source",
+  "tooltip": "GTN(TDS) NAV SOURCE",
+  "choices": [
+   {
+    "title": "FORCE MSFS",
+    "value": "yes",
+    "key": "UI.0459"
+   },
+   {
+    "title": "KEEP CURRENT",
+    "value": "no",
+    "key": "UI.0460"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.AUTO_FPL_NAV_SOURCE",
+  "sectionKey": "C.MSet.Sec.2"
+ },
+ {
+  "global": "TELEPORT_ASSIST_ENABLED",
+  "section": "FLIGHT ASSISTS",
+  "kind": "choice",
+  "label": "Teleport assist",
+  "choices": [
+   {
+    "title": "ENABLED",
+    "value": "yes",
+    "key": "UI.0445"
+   },
+   {
+    "title": "DISABLED",
+    "value": "no",
+    "key": "UI.0446"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.TELEPORT_ASSIST_ENABLED",
+  "sectionKey": "C.MSet.Sec.2"
+ },
+ {
+  "global": "PILOT_ANIMATION",
+  "section": "GROUND/HOIST OPTIONS",
+  "kind": "choice",
+  "label": "Pilot boarding animations",
+  "tooltip": "Does the pilot boards with relative animations?(Yes: Default)",
+  "choices": [
+   {
+    "title": "YES",
+    "value": 1,
+    "key": "UI.0429"
+   },
+   {
+    "title": "NO ANIMATION",
+    "value": 0,
+    "key": "UI.0466"
+   },
+   {
+    "title": "NO PILOT",
+    "value": 2,
+    "key": "UI.0467"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.PILOT_ANIMATION",
+  "sectionKey": "UI.0464"
+ },
+ {
+  "global": "SECOND_HOIST",
+  "section": "GROUND/HOIST OPTIONS",
+  "kind": "choice",
+  "label": "Two hoisted crew members",
+  "tooltip": "Two hoisted crew members? (Doctor and 1 crew)",
+  "choices": [
+   {
+    "title": "YES",
+    "value": 1,
+    "key": "UI.0429"
+   },
+   {
+    "title": "NO",
+    "value": 0,
+    "key": "UI.0430"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.SECOND_HOIST",
+  "tooltipKey": "UI.0468",
+  "sectionKey": "UI.0464"
+ },
+ {
+  "global": "SECOND_HR",
+  "section": "GROUND/HOIST OPTIONS",
+  "kind": "choice",
+  "label": "Second heli rescuer (3 crew)",
+  "tooltip": "Is second Heli Rescuers loaded in 3 crew configuration? (default: YES)",
+  "choices": [
+   {
+    "title": "YES",
+    "value": "yes",
+    "key": "UI.0429"
+   },
+   {
+    "title": "NO",
+    "value": "no",
+    "key": "UI.0430"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.SECOND_HR",
+  "tooltipKey": "UI.0469",
+  "sectionKey": "UI.0464"
+ },
+ {
+  "global": "HOIST_ARMING",
+  "section": "GROUND/HOIST OPTIONS",
+  "kind": "choice",
+  "label": "Hoist arming",
+  "tooltip": "Hoist arming is automatic or needs user to switch hoist on/off? (default: AUTO)",
+  "choices": [
+   {
+    "title": "AUTO",
+    "value": "auto",
+    "key": "UI.0436"
+   },
+   {
+    "title": "MANUAL",
+    "value": "manual",
+    "key": "UI.0435"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.HOIST_ARMING",
+  "tooltipKey": "UI.0470",
+  "sectionKey": "UI.0464"
+ },
+ {
+  "global": "HOIST_SPEED",
+  "section": "GROUND/HOIST OPTIONS",
+  "kind": "number",
+  "label": "Hoist average speed",
+  "tooltip": "Hoist average speed (default mid slider)",
+  "min": 10,
+  "max": 100,
+  "labelKey": "C.MSet.Opt.HOIST_SPEED",
+  "tooltipKey": "UI.0471",
+  "sectionKey": "UI.0464"
+ },
+ {
+  "global": "PERF_SAMPLING",
+  "section": "PERFORMANCE",
+  "kind": "choice",
+  "label": "Impact monitor sampling",
+  "tooltip": "Impact monitor sampling (FAST: default)",
+  "choices": [
+   {
+    "title": "FAST",
+    "value": "fast",
+    "key": "UI.0476"
+   },
+   {
+    "title": "BALANCED",
+    "value": "balanced",
+    "key": "UI.0477"
+   },
+   {
+    "title": "LIGHT",
+    "value": "light",
+    "key": "UI.0478"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.PERF_SAMPLING",
+  "sectionKey": "C.MSet.Sec.3"
+ },
+ {
+  "global": "PERF_ALTITUDE_GATE",
+  "section": "PERFORMANCE",
+  "kind": "choice",
+  "label": "Impact monitor altitude gate",
+  "tooltip": "Impact monitor altitude gate (ON: default)",
+  "choices": [
+   {
+    "title": "ON",
+    "value": "yes",
+    "key": "UI.0311"
+   },
+   {
+    "title": "OFF",
+    "value": "no",
+    "key": "UI.0312"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.PERF_ALTITUDE_GATE",
+  "sectionKey": "C.MSet.Sec.3"
+ },
+ {
+  "global": "PERF_LOG_LEVEL",
+  "section": "PERFORMANCE",
+  "kind": "choice",
+  "label": "Log level",
+  "tooltip": "Log level (ADVANCED: default)",
+  "choices": [
+   {
+    "title": "ADVANCED",
+    "value": "advanced",
+    "key": "UI.0483"
+   },
+   {
+    "title": "BASIC",
+    "value": "basic",
+    "key": "UI.0484"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.PERF_LOG_LEVEL",
+  "sectionKey": "C.MSet.Sec.3"
+ },
+ {
+  "global": "SAR_MAX_RADIUS",
+  "section": "SAR OPTIONS",
+  "kind": "number",
+  "label": "SAR casualty maximum distance",
+  "tooltip": "Set the maximum casualty distance from last known position",
+  "min": 400,
+  "max": 8000,
+  "template": "Set the maximum casualty distance from last known position: {0}Km ({1}NM)",
+  "params": [
+   {
+    "global": "SAR_MAX_RADIUS",
+    "factor": 0.001,
+    "digits": 2
+   },
+   {
+    "global": "SAR_MAX_RADIUS",
+    "factor": 0.0005399568034557236,
+    "digits": 2
+   }
+  ],
+  "valueTemplate": "{0}Km ({1}NM)",
+  "labelKey": "C.MSet.Opt.SAR_MAX_RADIUS",
+  "sectionKey": "UI.0488"
+ },
+ {
+  "global": "SAR_RING",
+  "section": "SAR OPTIONS",
+  "kind": "choice",
+  "label": "Search area ring on map",
+  "tooltip": "Display maximum search area ring on map?",
+  "choices": [
+   {
+    "title": "YES",
+    "value": 1,
+    "key": "UI.0429"
+   },
+   {
+    "title": "NO",
+    "value": 0,
+    "key": "UI.0430"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.SAR_RING",
+  "tooltipKey": "UI.0490",
+  "sectionKey": "UI.0488"
+ },
+ {
+  "global": "SPOTTED_DISTANCE",
+  "section": "SAR OPTIONS",
+  "kind": "number",
+  "label": "Casualty spotting distance",
+  "tooltip": "How close, to the casualty, you have to be to let the crew spot him and show landing spot on map?",
+  "min": 10,
+  "max": 2000,
+  "template": "How close, to the casualty, you have to be to let the crew spot him and show landing spot on map?: {0}Km ({1}NM)",
+  "params": [
+   {
+    "global": "SPOTTED_DISTANCE",
+    "factor": 0.001,
+    "digits": 2
+   },
+   {
+    "global": "SPOTTED_DISTANCE",
+    "factor": 0.0005399568034557236,
+    "digits": 2
+   }
+  ],
+  "valueTemplate": "{0}Km ({1}NM)",
+  "labelKey": "C.MSet.Opt.SPOTTED_DISTANCE",
+  "sectionKey": "UI.0488"
+ },
+ {
+  "global": "SAR_HISTORY",
+  "section": "SAR OPTIONS",
+  "kind": "choice",
+  "label": "Helicopter path history on map",
+  "tooltip": "Display helicopter overflown path history on map?",
+  "choices": [
+   {
+    "title": "YES",
+    "value": 1,
+    "key": "UI.0429"
+   },
+   {
+    "title": "NO",
+    "value": 0,
+    "key": "UI.0430"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.SAR_HISTORY",
+  "tooltipKey": "UI.0492",
+  "sectionKey": "UI.0488"
+ },
+ {
+  "global": "DATAQUERYSERVICE",
+  "section": "DISPATCH OPTIONS",
+  "kind": "choice",
+  "label": "OpenStreetMap service",
+  "tooltip": "Chose the OpenStreetMap API service (default: AUTO-TOGGLE). Change it if mission doesn't find valid locations",
+  "choices": [
+   {
+    "title": "Overpass DE",
+    "value": 0,
+    "key": "UI.0009"
+   },
+   {
+    "title": "Mail.RU",
+    "value": 1,
+    "key": "UI.0010"
+   },
+   {
+    "title": "Kumi",
+    "value": 2,
+    "key": "UI.0011"
+   },
+   {
+    "title": "CICERS OSM",
+    "value": 3,
+    "key": "UI.0012",
+    "locked": true
+   },
+   {
+    "title": "RATUOM OFFLINE",
+    "value": 4,
+    "key": "UI.0497"
+   },
+   {
+    "title": "AUTO-TOGGLE",
+    "value": 10,
+    "key": "UI.0013"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.DATAQUERYSERVICE",
+  "tooltipKey": "UI.0496",
+  "sectionKey": "UI.0493"
+ },
+ {
+  "global": "CICERS_AUTO_ACTIVATION_BYPASS",
+  "section": "DISPATCH OPTIONS",
+  "kind": "choice",
+  "label": "Bypass CICERS OSM auto activation",
+  "choices": [
+   {
+    "title": "YES",
+    "value": "YES",
+    "key": "UI.0429"
+   },
+   {
+    "title": "NO",
+    "value": "NO",
+    "key": "UI.0430"
+   }
+  ],
+  "labelKey": "UI.0498",
+  "sectionKey": "UI.0493"
+ },
+ {
+  "global": "MOUNT_AUTO_RNG",
+  "section": "DISPATCH OPTIONS",
+  "kind": "choice",
+  "label": "Mountain accident range",
+  "tooltip": "Is mountain/special accident Max.Range randomly set or coupled to the normal Maximum Range value?",
+  "choices": [
+   {
+    "title": "RANDOM (default)",
+    "value": "yes",
+    "key": "UI.0501"
+   },
+   {
+    "title": "COUPLED TO.MAX.RNG",
+    "value": "no",
+    "key": "UI.0502"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.MOUNT_AUTO_RNG",
+  "tooltipKey": "UI.0500",
+  "sectionKey": "UI.0493"
+ },
+ {
+  "global": "location_ref",
+  "section": "DISPATCH OPTIONS",
+  "kind": "choice",
+  "label": "Dispatcher coverage centre",
+  "tooltip": "Dispatcher coverage area is centered on: (START LOCATION=Default)",
+  "choices": [
+   {
+    "title": "PRESENT POSITION(P)",
+    "value": "$USER",
+    "key": "UI.0504"
+   },
+   {
+    "title": "START LOCATION(P)",
+    "value": "mission_start_location",
+    "key": "UI.0505"
+   },
+   {
+    "title": "CUSTOM LOCATION",
+    "value": "custom_center_location",
+    "key": "UI.0154"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.location_ref",
+  "tooltipKey": "UI.2999",
+  "sectionKey": "UI.0493"
+ },
+ {
+  "global": "REALISTIC_DISPATCH",
+  "section": "DISPATCH OPTIONS",
+  "kind": "choice",
+  "label": "Delayed first dispatch",
+  "tooltip": "Is dispatch randomly delayed or immediately shown at mission startup?",
+  "choices": [
+   {
+    "title": "DELAYED (default)",
+    "value": 1,
+    "key": "UI.0507"
+   },
+   {
+    "title": "NOT DELAYED",
+    "value": 0,
+    "key": "UI.0508"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.REALISTIC_DISPATCH",
+  "tooltipKey": "UI.0506",
+  "sectionKey": "UI.0493"
+ },
+ {
+  "global": "COND_MISSIONS",
+  "section": "DISPATCH OPTIONS",
+  "kind": "choice",
+  "label": "Conditional missions",
+  "tooltip": "On conditions missions: the random missions that do not fit the local time, the month or the weather (a skier in August, a paraglider in a gale, a school at night) are not drawn. The calls for missing people are never filtered (OFF: default, every mission can be drawn; ON in the EXPERT PILOT and EXPERT HEMS profiles)",
+  "choices": [
+   {
+    "title": "OFF (DEFAULT)",
+    "value": "no",
+    "key": "UI.0510"
+   },
+   {
+    "title": "ON",
+    "value": "yes",
+    "key": "UI.0311"
+   }
+  ],
+  "default": "no",
+  "labelKey": "C.MSet.Opt.COND_MISSIONS",
+  "sectionKey": "UI.0493"
+ },
+ {
+  "global": "DISPATCH_TIME",
+  "section": "DISPATCH OPTIONS",
+  "kind": "number",
+  "label": "First dispatch maximum wait",
+  "tooltip": "If dispatch is delayed, adjust the maximum waiting time for first dispatch",
+  "min": 15,
+  "max": 7200,
+  "template": "If dispatch is delayed, adjust the maximum waiting time for first dispatch: {0:TIME} min.",
+  "params": [
+   {
+    "global": "DISPATCH_TIME",
+    "factor": 1,
+    "digits": 2
+   }
+  ],
+  "valueTemplate": "{0:TIME} min.",
+  "labelKey": "C.MSet.Opt.DISPATCH_TIME",
+  "sectionKey": "UI.0493"
+ },
+ {
+  "global": "TIME_SECOND_DISPATCH",
+  "section": "DISPATCH OPTIONS",
+  "kind": "number",
+  "label": "Next dispatch maximum wait",
+  "tooltip": "Adjust the maximum waiting time for next dispatches",
+  "min": 15,
+  "max": 7200,
+  "template": "Adjust the maximum waiting time for next dispatches: {0:TIME} min.",
+  "params": [
+   {
+    "global": "TIME_SECOND_DISPATCH",
+    "factor": 1,
+    "digits": 2
+   }
+  ],
+  "valueTemplate": "{0:TIME} min.",
+  "labelKey": "C.MSet.Opt.TIME_SECOND_DISPATCH",
+  "sectionKey": "UI.0493"
+ },
+ {
+  "global": "ULTRASHORT",
+  "section": "MEDICAL OPTIONS",
+  "kind": "choice",
+  "label": "Injured visit duration",
+  "tooltip": "Defines the average injured visit/rescue times (MEDIUM: default)",
+  "choices": [
+   {
+    "title": "ULTRAFAST",
+    "value": "yes",
+    "key": "UI.0517"
+   },
+   {
+    "title": "FAST",
+    "value": "no",
+    "key": "UI.0476"
+   },
+   {
+    "title": "MEDIUM",
+    "value": "no",
+    "key": "UI.0518"
+   },
+   {
+    "title": "SLOW (custom)",
+    "value": "no",
+    "key": "UI.0519"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.ULTRASHORT",
+  "tooltipKey": "UI.0516",
+  "sectionKey": "UI.0515"
+ },
+ {
+  "global": "CREW_SLOTH",
+  "section": "MEDICAL OPTIONS",
+  "kind": "number",
+  "label": "Maximum visit time",
+  "tooltip": "If visit time is custom, adjust the maximum visit time",
+  "min": 10,
+  "max": 3600,
+  "template": "If visit time is custom, adjust the maximum visit time: {0:TIME} min.",
+  "params": [
+   {
+    "global": "CREW_SLOTH",
+    "factor": 1,
+    "digits": 2
+   }
+  ],
+  "valueTemplate": "{0:TIME} min.",
+  "labelKey": "C.MSet.Opt.CREW_SLOTH",
+  "sectionKey": "UI.0515"
+ },
+ {
+  "global": "P1_MANUAL_MEDICAL_MODE",
+  "section": "MEDICAL OPTIONS",
+  "kind": "choice",
+  "label": "Patient treatment mode",
+  "tooltip": "Patient clinical treatment mode",
+  "choices": [
+   {
+    "title": "AUTOMATIC",
+    "value": "automatic",
+    "key": "UI.0523"
+   },
+   {
+    "title": "MANUAL",
+    "value": "manual",
+    "key": "UI.0435"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.P1_MANUAL_MEDICAL_MODE",
+  "sectionKey": "UI.0515"
+ },
+ {
+  "global": "MCPR_ONBOARD",
+  "section": "MEDICAL OPTIONS",
+  "kind": "choice",
+  "label": "Mechanical CPR on board",
+  "tooltip": "Mechanical CPR system carried on board (allows CPR while airborne)",
+  "choices": [
+   {
+    "title": "NOT INSTALLED (DEFAULT)",
+    "value": "no",
+    "key": "UI.0525"
+   },
+   {
+    "title": "INSTALLED",
+    "value": "yes",
+    "key": "UI.0526"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.MCPR_ONBOARD",
+  "sectionKey": "UI.0515"
+ },
+ {
+  "global": "LIFE_FREEZE_NEAR",
+  "section": "MEDICAL OPTIONS",
+  "kind": "choice",
+  "label": "Freeze LIFESCORE until near",
+  "tooltip": "Freeze the LIFESCORE of the patients until the helicopter is within 2 NM of the scene (OFF: default; the decay is already halved and never below 8 until the crew reaches the patient)",
+  "choices": [
+   {
+    "title": "OFF (DEFAULT)",
+    "value": "no",
+    "key": "UI.0510"
+   },
+   {
+    "title": "FREEZE UNTIL 2 NM",
+    "value": "yes",
+    "key": "UI.0528"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.LIFE_FREEZE_NEAR",
+  "sectionKey": "UI.0515"
+ },
+ {
+  "global": "LIFESCORE_THR_LO",
+  "section": "MEDICAL OPTIONS",
+  "kind": "number",
+  "label": "LIFESCORE helicopter threshold",
+  "tooltip": "Patients with a LIFESCORE at or below this value are transported by helicopter; above it by ambulance (default 40).",
+  "min": 0,
+  "max": 100,
+  "template": "LIFESCORE threshold for patient transportation. =<{0} By helicopter, >{1} by ambulance (default 40)",
+  "params": [
+   {
+    "global": "LIFESCORE_THR_LO",
+    "factor": 1,
+    "digits": 2
+   },
+   {
+    "global": "LIFESCORE_THR_LO",
+    "factor": 1,
+    "digits": 2
+   }
+  ],
+  "valueTemplate": "helicopter up to {0}, ambulance above {1}",
+  "labelKey": "C.MSet.Opt.LIFESCORE_THR_LO",
+  "sectionKey": "UI.0515"
+ },
+ {
+  "global": "LIFESCORE_THR_HI",
+  "section": "MEDICAL OPTIONS",
+  "kind": "number",
+  "label": "LIFESCORE ambulance threshold",
+  "tooltip": "Patients between the helicopter threshold and this value go by ambulance with our doctor on board; above it by ambulance alone (default 65).",
+  "min": 0,
+  "max": 100,
+  "template": "LIFESCORE threshold for patient ambulance transportation. {1}-{0} by ambulance + our doc, >{2} by ambulance (default 65)",
+  "params": [
+   {
+    "global": "LIFESCORE_THR_HI",
+    "factor": 1,
+    "digits": 2
+   },
+   {
+    "global": "LIFESCORE_THR_LO",
+    "factor": 1,
+    "digits": 2
+   },
+   {
+    "global": "LIFESCORE_THR_HI",
+    "factor": 1,
+    "digits": 2
+   }
+  ],
+  "valueTemplate": "ambulance + our doctor from {1} to {0}, ambulance alone above {2}",
+  "labelKey": "C.MSet.Opt.LIFESCORE_THR_HI",
+  "sectionKey": "UI.0515"
+ },
+ {
+  "global": "AMBULOCK",
+  "section": "MEDICAL OPTIONS",
+  "kind": "choice",
+  "label": "Patient transport quick setting",
+  "tooltip": "Quick setting that decides how patients are transported (helicopter or ambulance).",
+  "choices": [
+   {
+    "title": "MANAGED BY SLIDERS",
+    "value": 0,
+    "key": "UI.0534"
+   },
+   {
+    "title": "ALWAYS BY HELICOPTER ",
+    "value": 1,
+    "key": "UI.0535"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.AMBULOCK",
+  "sectionKey": "UI.0515"
+ },
+ {
+  "global": "CANCELTHRESHOLD",
+  "section": "MEDICAL OPTIONS",
+  "kind": "number",
+  "label": "Dispatch cancel threshold",
+  "tooltip": "Cancel HEMS dispatch when enough ground units are on scene and every casualty LifeScore is above(default 80)",
+  "min": 50,
+  "max": 100,
+  "template": "Cancel HEMS dispatch when enough ground units are on scene and every casualty LifeScore is above: {0} (default 80)",
+  "params": [
+   {
+    "global": "CANCELTHRESHOLD",
+    "factor": 1,
+    "digits": 0
+   }
+  ],
+  "valueTemplate": "{0}",
+  "labelKey": "C.MSet.Opt.CANCELTHRESHOLD",
+  "sectionKey": "UI.0515"
+ },
+ {
+  "global": "POLI_RNG_VISIBLE",
+  "section": "MEDICAL OPTIONS",
+  "kind": "choice",
+  "label": "Show police transport distance",
+  "tooltip": "Display the minimum distance for crew to be transported by police?;and for crew & patient transported by ambulance to the helicopter?",
+  "choices": [
+   {
+    "title": "YES",
+    "value": "yes",
+    "key": "UI.0429"
+   },
+   {
+    "title": "NO",
+    "value": "no",
+    "key": "UI.0430"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.POLI_RNG_VISIBLE",
+  "sectionKey": "UI.0515"
+ },
+ {
+  "global": "AMBU_RNG_VISIBLE",
+  "section": "MEDICAL OPTIONS",
+  "kind": "choice",
+  "label": "Show ambulance return distance",
+  "choices": [
+   {
+    "title": "YES",
+    "value": "yes",
+    "key": "UI.0429"
+   },
+   {
+    "title": "NO",
+    "value": "no",
+    "key": "UI.0430"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.AMBU_RNG_VISIBLE",
+  "sectionKey": "UI.0515"
+ },
+ {
+  "global": "police_bring_crew_min_dist",
+  "section": "MEDICAL OPTIONS",
+  "kind": "number",
+  "label": "Police transport minimum distance",
+  "tooltip": "Minimum distance,from helicopter to injured, to transport the crew via police car to the scene",
+  "min": 100,
+  "max": 1000,
+  "template": "Minimum distance,from helicopter to injured, to transport the crew via police car to the scene: {0} meters",
+  "params": [
+   {
+    "global": "police_bring_crew_min_dist",
+    "factor": 1,
+    "digits": 0
+   }
+  ],
+  "valueTemplate": "{0} m",
+  "labelKey": "C.MSet.Opt.police_bring_crew_min_dist",
+  "sectionKey": "UI.0515"
+ },
+ {
+  "global": "ambulance_return_crew_min_dist",
+  "section": "MEDICAL OPTIONS",
+  "kind": "number",
+  "label": "Ambulance return minimum distance",
+  "tooltip": "Minimum distance,from injured to helicopter, to transport back crew and injured, via ambulance, to the helicopter",
+  "min": 100,
+  "max": 1000,
+  "template": "Minimum distance,from injured to helicopter, to transport back crew and injured, via ambulance, to the helicopter: {0} meters",
+  "params": [
+   {
+    "global": "ambulance_return_crew_min_dist",
+    "factor": 1,
+    "digits": 0
+   }
+  ],
+  "valueTemplate": "{0} m",
+  "labelKey": "C.MSet.Opt.ambulance_return_crew_min_dist",
+  "sectionKey": "UI.0515"
+ },
+ {
+  "global": "HELOVICTIMS_CUSTOM",
+  "section": "SCENE/VEHICLES OPTIONS",
+  "kind": "choice",
+  "label": "Number of casualties",
+  "tooltip": "Number of casualties (value may be forced by mission if needed)",
+  "choices": [
+   {
+    "title": "RANDOM",
+    "value": 0,
+    "key": "UI.0546"
+   },
+   {
+    "title": "1",
+    "value": 1
+   },
+   {
+    "title": "2",
+    "value": 2
+   },
+   {
+    "title": "3",
+    "value": 3
+   }
+  ],
+  "also": [
+   "SCENE/VEHICLES OPTIONS"
+  ],
+  "labelKey": "C.MSet.Opt.HELOVICTIMS_CUSTOM",
+  "tooltipKey": "UI.0545",
+  "sectionKey": "UI.0544"
+ },
+ {
+  "global": "ambu_route_mode",
+  "section": "SCENE/VEHICLES OPTIONS",
+  "kind": "choice",
+  "label": "Rescue vehicles movement",
+  "tooltip": "How rescue vehicles move? NORMAL:By road, or LEGACY: straight line at fixed speed (used also with SKIP QUERY)",
+  "choices": [
+   {
+    "title": "NORMAL",
+    "value": "normal",
+    "key": "UI.0549"
+   },
+   {
+    "title": "LEGACY",
+    "value": "legacy",
+    "key": "UI.0550"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.ambu_route_mode",
+  "tooltipKey": "UI.0548",
+  "sectionKey": "UI.0544"
+ },
+ {
+  "global": "NATION_BYPASS",
+  "section": "SCENE/VEHICLES OPTIONS",
+  "kind": "choice",
+  "label": "Nationality bypass",
+  "tooltip": "Percentage of missions that use the nationality of the rescue vehicles chosen here instead of the local one.",
+  "choices": [
+   {
+    "title": "AUTO",
+    "value": 100,
+    "key": "UI.0436"
+   },
+   {
+    "title": "DEFAULT",
+    "value": 0,
+    "key": "UI.0401"
+   },
+   {
+    "title": "US",
+    "value": 1,
+    "key": "UI.0552"
+   },
+   {
+    "title": "UK",
+    "value": 2,
+    "key": "UI.0553"
+   },
+   {
+    "title": "FR",
+    "value": 3,
+    "key": "UI.0554"
+   },
+   {
+    "title": "DE",
+    "value": 4,
+    "key": "UI.0555"
+   },
+   {
+    "title": "NL",
+    "value": 5,
+    "key": "UI.0556"
+   },
+   {
+    "title": "IT",
+    "value": 6,
+    "key": "UI.0557"
+   },
+   {
+    "title": "PL",
+    "value": 7,
+    "key": "UI.0558"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.NATION_BYPASS",
+  "sectionKey": "UI.0544"
+ },
+ {
+  "global": "NATION_OTHERS",
+  "section": "SCENE/VEHICLES OPTIONS",
+  "kind": "choice",
+  "label": "Rescue vehicles nationality",
+  "tooltip": "Custom rescue vehicles nationality(countries not covered by custom packages)",
+  "choices": [
+   {
+    "title": "DEFAULT",
+    "value": 0,
+    "key": "UI.0401"
+   },
+   {
+    "title": "US",
+    "value": 1,
+    "key": "UI.0552"
+   },
+   {
+    "title": "UK",
+    "value": 2,
+    "key": "UI.0553"
+   },
+   {
+    "title": "FR",
+    "value": 3,
+    "key": "UI.0554"
+   },
+   {
+    "title": "DE",
+    "value": 4,
+    "key": "UI.0555"
+   },
+   {
+    "title": "NL",
+    "value": 5,
+    "key": "UI.0556"
+   },
+   {
+    "title": "IT",
+    "value": 6,
+    "key": "UI.0557"
+   },
+   {
+    "title": "PL",
+    "value": 7,
+    "key": "UI.0558"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.NATION_OTHERS",
+  "tooltipKey": "UI.0559",
+  "sectionKey": "UI.0544"
+ },
+ {
+  "global": "TRAFFIC_DISABLED",
+  "section": "SCENE/VEHICLES OPTIONS",
+  "kind": "choice",
+  "label": "Random traffic in RTC missions",
+  "tooltip": "Is random traffic generated during RTC missions? (default YES)",
+  "choices": [
+   {
+    "title": "YES (DEFAULT)",
+    "value": 0,
+    "key": "UI.0561"
+   },
+   {
+    "title": "NO TRAFFIC",
+    "value": 1,
+    "key": "UI.0562"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.TRAFFIC_DISABLED",
+  "tooltipKey": "UI.0560",
+  "sectionKey": "UI.0544"
+ },
+ {
+  "global": "closestambu",
+  "section": "SCENE/VEHICLES OPTIONS",
+  "kind": "choice",
+  "label": "Police and ambulance off-road",
+  "tooltip": "Are police and ambulance randomly present in offroad CUSTOM missions? Ambulance may be used to unload patient to it. (default DISABLED)",
+  "choices": [
+   {
+    "title": "DISABLED (DEFAULT)",
+    "value": "disabled",
+    "key": "UI.0564"
+   },
+   {
+    "title": "ENABLED",
+    "value": "enabled",
+    "key": "UI.0445"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.closestambu",
+  "tooltipKey": "UI.0563",
+  "sectionKey": "UI.0544"
+ },
+ {
+  "global": "HRTruck",
+  "section": "SCENE/VEHICLES OPTIONS",
+  "kind": "choice",
+  "label": "Heli rescuer team truck",
+  "tooltip": "Is the Helirescuer team truck present at helirescuer pick point? (default ALWAYS)",
+  "choices": [
+   {
+    "title": "ALWAYS (DEFAULT)",
+    "value": "yes",
+    "key": "UI.0566"
+   },
+   {
+    "title": "MANUAL CHOICE",
+    "value": "no",
+    "key": "UI.0567"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.HRTruck",
+  "tooltipKey": "UI.0565",
+  "sectionKey": "UI.0544"
+ },
+ {
+  "global": "randomdead",
+  "section": "SCENE/VEHICLES OPTIONS",
+  "kind": "choice",
+  "label": "Random fatalities",
+  "tooltip": "Can the mission insert, randomly, fatalities in the scene? (default NO)",
+  "choices": [
+   {
+    "title": "YES",
+    "value": "yes",
+    "key": "UI.0429"
+   },
+   {
+    "title": "NO  (DEFAULT)",
+    "value": "no",
+    "key": "UI.0569"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.randomdead",
+  "tooltipKey": "UI.0568",
+  "sectionKey": "UI.0544"
+ },
+ {
+  "global": "LANDING_SPOT_GND",
+  "section": "DESTINATION/LOCATION OPTIONS",
+  "kind": "number",
+  "label": "Landing spot radius (ground)",
+  "tooltip": "Radius of the landing spot(ground ops) (default 150)",
+  "min": 100,
+  "max": 500,
+  "template": "Radius of the landing spot(ground ops): {0}m (default 150)",
+  "params": [
+   {
+    "global": "LANDING_SPOT_GND",
+    "factor": 1,
+    "digits": 1
+   }
+  ],
+  "valueTemplate": "{0} m",
+  "labelKey": "C.MSet.Opt.LANDING_SPOT_GND",
+  "sectionKey": "UI.0572"
+ },
+ {
+  "global": "LANDING_SPOT_HOIST",
+  "section": "DESTINATION/LOCATION OPTIONS",
+  "kind": "number",
+  "label": "Landing spot radius (hoist)",
+  "tooltip": "Radius of the landing spot(hoist ops) (default 150)",
+  "min": 100,
+  "max": 400,
+  "template": "Radius of the landing spot(hoist ops): {0}m (default 150)",
+  "params": [
+   {
+    "global": "LANDING_SPOT_HOIST",
+    "factor": 1,
+    "digits": 1
+   }
+  ],
+  "valueTemplate": "{0} m",
+  "labelKey": "C.MSet.Opt.LANDING_SPOT_HOIST",
+  "sectionKey": "UI.0572"
+ },
+ {
+  "global": "DESTINATION_UNLOCKED",
+  "section": "DESTINATION/LOCATION OPTIONS",
+  "kind": "choice",
+  "label": "Limited destination selection",
+  "tooltip": "Is destination (hospital selection) limited?",
+  "choices": [
+   {
+    "title": "YES:VALID PLACES",
+    "value": 0,
+    "key": "UI.0579"
+   },
+   {
+    "title": "NO:ALL PLACES",
+    "value": 1,
+    "key": "UI.0580"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.DESTINATION_UNLOCKED",
+  "tooltipKey": "UI.0578",
+  "sectionKey": "UI.0572"
+ },
+ {
+  "global": "FORCE_AMBULANCE",
+  "section": "DESTINATION/LOCATION OPTIONS",
+  "kind": "choice",
+  "label": "Ambulance at unloading",
+  "tooltip": "Is the ambulance presence forced at patient unloading?",
+  "choices": [
+   {
+    "title": "YES",
+    "value": "yes",
+    "key": "UI.0429"
+   },
+   {
+    "title": "NO(default)",
+    "value": "no",
+    "key": "UI.0582"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.FORCE_AMBULANCE",
+  "tooltipKey": "UI.0581",
+  "sectionKey": "UI.0572"
+ },
+ {
+  "global": "DESTINATION_SELECTION_MODE",
+  "section": "DESTINATION/LOCATION OPTIONS",
+  "kind": "choice",
+  "label": "Location selection mode",
+  "tooltip": "Location selection mode:(default: ACTUAL)",
+  "choices": [
+   {
+    "title": "LEGACY (LIST)",
+    "value": 0,
+    "key": "UI.0584"
+   },
+   {
+    "title": "ACTUAL (MAP)",
+    "value": 1,
+    "key": "UI.0585"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.DESTINATION_SELECTION_MODE",
+  "tooltipKey": "UI.0583",
+  "sectionKey": "UI.0572"
+ },
+ {
+  "global": "ONLINE_QUERY",
+  "section": "DESTINATION/LOCATION OPTIONS",
+  "kind": "choice",
+  "label": "Hospital helipad search",
+  "tooltip": "Hospital Helipad search mode:(default: OFF-LINE)",
+  "choices": [
+   {
+    "title": "OFF-LINE",
+    "value": 0,
+    "key": "UI.0587"
+   },
+   {
+    "title": "ON-LINE (OSM)",
+    "value": 1,
+    "key": "UI.0588"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.ONLINE_QUERY",
+  "tooltipKey": "UI.0586",
+  "sectionKey": "UI.0572"
+ },
+ {
+  "global": "XFERPAPERWORK",
+  "section": "DESTINATION/LOCATION OPTIONS",
+  "kind": "choice",
+  "label": "Patient transfer point",
+  "tooltip": "Patient transfer: Is the patient taken at helipad or hospital building?",
+  "choices": [
+   {
+    "title": "HELIPAD",
+    "value": 0,
+    "key": "UI.0590"
+   },
+   {
+    "title": "HOSPITAL",
+    "value": 1,
+    "key": "UI.0591"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.XFERPAPERWORK",
+  "tooltipKey": "UI.0589",
+  "sectionKey": "UI.0572"
+ },
+ {
+  "global": "PAPERWORK",
+  "section": "DESTINATION/LOCATION OPTIONS",
+  "kind": "choice",
+  "label": "Paperwork at the hospital",
+  "tooltip": "Crew will go to hospital for paperwork?",
+  "choices": [
+   {
+    "title": "YES",
+    "value": 1,
+    "key": "UI.0429"
+   },
+   {
+    "title": "NO",
+    "value": 0,
+    "key": "UI.0430"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.PAPERWORK",
+  "tooltipKey": "UI.0592",
+  "sectionKey": "UI.0572"
+ },
+ {
+  "global": "maptype",
+  "section": "MAP OPTIONS",
+  "kind": "choice",
+  "label": "Default tablet map",
+  "tooltip": "Default tablet map type",
+  "choices": [
+   {
+    "title": "VECTOR",
+    "value": "VECTOR",
+    "key": "UI.0597"
+   },
+   {
+    "title": "TOPOGRAPH",
+    "value": "TOPOGRAPH",
+    "key": "UI.0598"
+   },
+   {
+    "title": "SATELLITE",
+    "value": "SATELLITE",
+    "key": "UI.0599"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.maptype",
+  "tooltipKey": "UI.0596",
+  "sectionKey": "UI.0595"
+ },
+ {
+  "global": "CREWTRK",
+  "section": "MAP OPTIONS",
+  "kind": "choice",
+  "label": "Crew on map",
+  "tooltip": "Display crew operation on map?",
+  "choices": [
+   {
+    "title": "YES",
+    "value": 1,
+    "key": "UI.0429"
+   },
+   {
+    "title": "NO",
+    "value": 0,
+    "key": "UI.0430"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.CREWTRK",
+  "tooltipKey": "UI.0600",
+  "sectionKey": "UI.0595"
+ },
+ {
+  "global": "RESCUETRK",
+  "section": "MAP OPTIONS",
+  "kind": "choice",
+  "label": "Rescue vehicles on map",
+  "tooltip": "Display rescue vehicles/routes on map?",
+  "choices": [
+   {
+    "title": "YES",
+    "value": 1,
+    "key": "UI.0429"
+   },
+   {
+    "title": "NO",
+    "value": 0,
+    "key": "UI.0430"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.RESCUETRK",
+  "tooltipKey": "UI.0601",
+  "sectionKey": "UI.0595"
+ },
+ {
+  "global": "AUTOZOOM",
+  "section": "MAP OPTIONS",
+  "kind": "choice",
+  "label": "Automatic map zoom",
+  "tooltip": "Automatic map zoom on site approach",
+  "choices": [
+   {
+    "title": "ENABLED",
+    "value": 0,
+    "key": "UI.0445"
+   },
+   {
+    "title": "DISABLED",
+    "value": 1,
+    "key": "UI.0446"
+   },
+   {
+    "title": "ENABL.LESS ZOOM",
+    "value": 2,
+    "key": "UI.0603"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.AUTOZOOM",
+  "sectionKey": "UI.0595"
+ },
+ {
+  "global": "VOICEPACK",
+  "section": "AUDIO OPTIONS",
+  "kind": "choice",
+  "label": "Voice pack",
+  "tooltip": "VOICE PACK SELECTION",
+  "choices": [
+   {
+    "title": "DEFAULT",
+    "value": "ANDREW",
+    "key": "UI.0401"
+   },
+   {
+    "title": "REALISTIC*",
+    "value": "KEKKERU",
+    "key": "UI.0608"
+   },
+   {
+    "title": "REALISTIC R.FX*",
+    "value": "KEKRADIO",
+    "key": "UI.0609"
+   },
+   {
+    "title": "ITALIAN*",
+    "value": "ITALIAN",
+    "key": "UI.0610"
+   },
+   {
+    "title": "GERMAN*",
+    "value": "DUSTIN",
+    "key": "UI.0611"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.VOICEPACK",
+  "tooltipKey": "UI.0607",
+  "sectionKey": "UI.0606"
+ },
+ {
+  "global": "SUONERIA",
+  "section": "AUDIO OPTIONS",
+  "kind": "choice",
+  "label": "Dispatch tone",
+  "tooltip": "Customize dispatch tone",
+  "choices": [
+   {
+    "title": "DEFAULT",
+    "value": 0,
+    "key": "UI.0401"
+   },
+   {
+    "title": "OPTION 1",
+    "value": 1,
+    "key": "UI.0618"
+   },
+   {
+    "title": "OPTION 2",
+    "value": 2,
+    "key": "UI.0619"
+   },
+   {
+    "title": "OPTION 3",
+    "value": 3,
+    "key": "UI.0620"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.SUONERIA",
+  "sectionKey": "UI.0606"
+ },
+ {
+  "global": "AUDIO_DECLUT",
+  "section": "AUDIO OPTIONS",
+  "kind": "choice",
+  "label": "Crew audio declutter",
+  "tooltip": "CREW AUDIO DECLUTTER: B-Board/Deboard; C- Callouts; A-Alerts",
+  "choices": [
+   {
+    "title": "All ON",
+    "value": 0,
+    "key": "UI.0622"
+   },
+   {
+    "title": "B OFF",
+    "value": 1,
+    "key": "UI.0623"
+   },
+   {
+    "title": "C/B OFF",
+    "value": 2,
+    "key": "UI.0624"
+   },
+   {
+    "title": "C/B/A OFF",
+    "value": 3,
+    "key": "UI.0625"
+   },
+   {
+    "title": "C/A OFF",
+    "value": 4,
+    "key": "UI.0626"
+   },
+   {
+    "title": "A OFF",
+    "value": 5,
+    "key": "UI.0627"
+   },
+   {
+    "title": "C OFF",
+    "value": 6,
+    "key": "UI.0628"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.AUDIO_DECLUT",
+  "tooltipKey": "UI.0621",
+  "sectionKey": "UI.0606"
+ },
+ {
+  "global": "CREW_CHATTER",
+  "section": "AUDIO OPTIONS",
+  "kind": "choice",
+  "label": "Crew chatter",
+  "tooltip": "CREW CHATTER: FULL = small talk and the most colloquial wording; REDUCED = professional wording, no small talk; MINIMAL = shortest wording only (needs the Mission Companion).",
+  "choices": [
+   {
+    "title": "FULL",
+    "value": 0,
+    "key": "UI.0630"
+   },
+   {
+    "title": "REDUCED",
+    "value": 1,
+    "key": "UI.0631"
+   },
+   {
+    "title": "MINIMAL",
+    "value": 2,
+    "key": "UI.0632"
+   }
+  ],
+  "default": 0,
+  "labelKey": "C.MSet.Opt.CREW_CHATTER",
+  "tooltipKey": "UI.0629",
+  "sectionKey": "UI.0606"
+ },
+ {
+  "global": "CREW_PROFILE",
+  "section": "AUDIO OPTIONS",
+  "kind": "choice",
+  "label": "Crew voices",
+  "tooltip": "Voice crew (Managed by livery)",
+  "choices": [
+   {
+    "title": "1",
+    "value": 1
+   },
+   {
+    "title": "2",
+    "value": 2
+   },
+   {
+    "title": "3",
+    "value": 3
+   },
+   {
+    "title": "4",
+    "value": 4
+   },
+   {
+    "title": "5",
+    "value": 5
+   }
+  ],
+  "default": 1,
+  "labelKey": "C.MSet.Opt.CREW_PROFILE",
+  "sectionKey": "UI.0606"
+ },
+ {
+  "global": "CREW_TIPS",
+  "section": "AUDIO OPTIONS",
+  "kind": "choice",
+  "label": "Crew tips",
+  "tooltip": "CREW TIPS: while flying the crew tells how to use functions of the mission you may not know (saves, presets, profiles, kit weights, snapshots). It is independent from CREW CHATTER (needs the Mission Companion).",
+  "choices": [
+   {
+    "title": "TIPS ON",
+    "value": 0,
+    "key": "UI.0638"
+   },
+   {
+    "title": "TIPS OFF",
+    "value": 1,
+    "key": "UI.0639"
+   }
+  ],
+  "default": 0,
+  "labelKey": "C.MSet.Opt.CREW_TIPS",
+  "tooltipKey": "UI.0637",
+  "sectionKey": "UI.0606"
+ },
+ {
+  "global": "TIPS_LANG",
+  "section": "AUDIO OPTIONS",
+  "kind": "choice",
+  "label": "Crew tips language",
+  "tooltip": "CREW TIPS LANGUAGE: AUTO reads each tip in the language of the interface when its pack and a voice exist, otherwise in the language of the voices. SAME AS VOICE always uses the language of the voices, SAME AS UI the one of the interface, ENGLISH the English pack with an English voice. Nothing is spoken when the voice of the chosen language is not installed (needs the Mission Companion).",
+  "choices": [
+   {
+    "title": "AUTO",
+    "value": 0,
+    "key": "UI.0436"
+   },
+   {
+    "title": "SAME AS VOICE",
+    "value": 1,
+    "key": "UI.3635"
+   },
+   {
+    "title": "SAME AS UI",
+    "value": 2,
+    "key": "UI.3636"
+   },
+   {
+    "title": "ENGLISH",
+    "value": 3,
+    "key": "UI.3637"
+   }
+  ],
+  "default": 0,
+  "labelKey": "C.MSet.Opt.TIPS_LANG",
+  "tooltipKey": "UI.3634",
+  "sectionKey": "UI.0606"
+ },
+ {
+  "global": "SPEECH_COMMANDS",
+  "section": "AUDIO OPTIONS",
+  "kind": "choice",
+  "label": "Speech commands",
+  "tooltip": "SPEECH COMMANDS: the mission accepts the voice commands of the Mission Companion (push to talk) and clicks the mission buttons you name, for example BEGIN HOISTING or LOAD THE PATIENT. A command works only while its button is visible, as if you clicked it. ON by default; the speech option of the Mission Companion has to be on too.",
+  "choices": [
+   {
+    "title": "OFF",
+    "value": "no",
+    "key": "UI.0312"
+   },
+   {
+    "title": "ON (DEFAULT)",
+    "value": "yes",
+    "key": "UI.0641"
+   }
+  ],
+  "default": "yes",
+  "labelKey": "C.MSet.Opt.SPEECH_COMMANDS",
+  "tooltipKey": "UI.0640",
+  "sectionKey": "UI.0606"
+ },
+ {
+  "global": "SPEECH_TIPS",
+  "section": "AUDIO OPTIONS",
+  "kind": "choice",
+  "label": "Speech tips",
+  "tooltip": "SPEECH TIPS: while the voice commands are on and the Mission Companion is connected, the top bar of the tablet shows now and then a line with the phrases you can say at that moment. Useful to learn them, switch it off when you know them.",
+  "choices": [
+   {
+    "title": "HINTS OFF",
+    "value": "no",
+    "key": "UI.3537"
+   },
+   {
+    "title": "HINTS ON (DEFAULT)",
+    "value": "yes",
+    "key": "UI.3538"
+   }
+  ],
+  "default": "yes",
+  "labelKey": "C.MSet.Opt.SPEECH_TIPS",
+  "tooltipKey": "UI.3536",
+  "sectionKey": "UI.0606"
+ },
+ {
+  "global": "HOIST_AUDIO",
+  "section": "AUDIO OPTIONS",
+  "kind": "choice",
+  "label": "Hoist voice guidance",
+  "tooltip": "Rear crew hoist voice guidance (callouts) activation",
+  "choices": [
+   {
+    "title": "AUTO (DISTANCE)",
+    "value": 0,
+    "key": "UI.0647"
+   },
+   {
+    "title": "HOIST SELECTED",
+    "value": 1,
+    "key": "UI.0648"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.HOIST_AUDIO",
+  "sectionKey": "UI.0606"
+ },
+ {
+  "global": "FLIGHT_CONSTRAINTS",
+  "section": "AUDIO OPTIONS",
+  "kind": "choice",
+  "label": "FLIGHT CONSTRAINTS",
+  "tooltip": "FLIGHT CONSTRAINTS: while a patient lies on the stretcher the mission watches the flight against the limits of the pathology: altitude above 3000 ft, vertical load, bank and nose-up pitch. The crew warns you; beyond the limit the patient loses SpO2 or lifescore. OFF by default until tested in the simulator.",
+  "choices": [
+   {
+    "title": "OFF (DEFAULT)",
+    "value": "no",
+    "key": "UI.0510"
+   },
+   {
+    "title": "ON",
+    "value": "yes",
+    "key": "UI.0311"
+   }
+  ],
+  "default": "no",
+  "labelKey": "C.MSet.Opt.FLIGHT_CONSTRAINTS",
+  "tooltipKey": "UI.3859",
+  "sectionKey": "UI.0606"
+ },
+ {
+  "global": "MISSION_GUIDANCE_OVERRIDE",
+  "section": "AUDIO OPTIONS",
+  "kind": "choice",
+  "label": "Hoist guidance override",
+  "tooltip": "Rear crew hoist voice guidance override (default:AUTO)",
+  "choices": [
+   {
+    "title": "AUTO",
+    "value": 0,
+    "key": "UI.0436"
+   },
+   {
+    "title": "ALWAYS ACTIVE",
+    "value": 1,
+    "key": "UI.0650"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.MISSION_GUIDANCE_OVERRIDE",
+  "tooltipKey": "UI.0649",
+  "sectionKey": "UI.0606"
+ },
+ {
+  "global": "RINGONCE",
+  "section": "AUDIO OPTIONS",
+  "kind": "choice",
+  "label": "Next dispatch ringtone",
+  "tooltip": "Ringtone behaviour if NEXT DISPATCH pressed more than once",
+  "choices": [
+   {
+    "title": "PLAY ALWAYS",
+    "value": 0,
+    "key": "UI.0652"
+   },
+   {
+    "title": "PLAY ONCE",
+    "value": 1,
+    "key": "UI.0653"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.RINGONCE",
+  "tooltipKey": "UI.0651",
+  "sectionKey": "UI.0606"
+ },
+ {
+  "global": "LOWFUELTHRSLD",
+  "section": "AVIONICS OPTIONS",
+  "kind": "number",
+  "label": "Low fuel threshold",
+  "tooltip": "Select the threshold to display low fuel in briefing page (will also apply to the technician asking for refueling)(default 40)",
+  "min": 0,
+  "max": 60,
+  "template": "Select the threshold to display low fuel in briefing page: {0}% (will also apply to the technician asking for refueling)(default 40)",
+  "params": [
+   {
+    "global": "LOWFUELTHRSLD",
+    "factor": 1,
+    "digits": 0
+   }
+  ],
+  "valueTemplate": "{0}%",
+  "labelKey": "C.MSet.Opt.LOWFUELTHRSLD",
+  "sectionKey": "UI.0656"
+ },
+ {
+  "global": "NOCONNEXT",
+  "section": "AVIONICS OPTIONS",
+  "kind": "choice",
+  "label": "Flight plan transfer",
+  "tooltip": "Flight Plan transfer TABLET-->HELICOPTER",
+  "choices": [
+   {
+    "title": "AUTO",
+    "value": 0,
+    "key": "UI.0436"
+   },
+   {
+    "title": "MANUAL (route_displ.)",
+    "value": 1,
+    "key": "UI.0659"
+   },
+   {
+    "title": "MANUAL (no route_displ)",
+    "value": 2,
+    "key": "UI.0660"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.NOCONNEXT",
+  "tooltipKey": "UI.0658",
+  "sectionKey": "UI.0656"
+ },
+ {
+  "global": "CARLSPBIT",
+  "section": "AVIONICS OPTIONS",
+  "kind": "choice",
+  "label": "CARLS self test time",
+  "tooltip": "CARLS radio self test time",
+  "choices": [
+   {
+    "title": "SHORT",
+    "value": 3,
+    "key": "UI.0662"
+   },
+   {
+    "title": "REALISTIC",
+    "value": 15,
+    "key": "UI.0325"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.CARLSPBIT",
+  "sectionKey": "UI.0656"
+ },
+ {
+  "global": "CARLS_DF_TUNING_MODE",
+  "section": "AVIONICS OPTIONS",
+  "kind": "choice",
+  "label": "Direction finder tuning",
+  "tooltip": "Direction Finder tuning mode",
+  "choices": [
+   {
+    "title": "DF AUTO",
+    "value": "auto",
+    "key": "UI.0664"
+   },
+   {
+    "title": "MANUAL TUNING",
+    "value": "manual",
+    "key": "UI.0665"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.CARLS_DF_TUNING_MODE",
+  "sectionKey": "UI.0656"
+ },
+ {
+  "global": "TABLET_5G_ENABLED",
+  "section": "AVIONICS OPTIONS",
+  "kind": "choice",
+  "label": "Tablet 5G connection",
+  "tooltip": "Tablet 5G data connection (always available)",
+  "choices": [
+   {
+    "title": "NO",
+    "value": "no",
+    "key": "UI.0430"
+   },
+   {
+    "title": "YES",
+    "value": "yes",
+    "key": "UI.0429"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.TABLET_5G_ENABLED",
+  "sectionKey": "UI.0656"
+ },
+ {
+  "global": "WIFI_AUTO",
+  "section": "AVIONICS OPTIONS",
+  "kind": "choice",
+  "label": "Tablet WiFi connection",
+  "tooltip": "Tablet WIFI connection inside the wifi range (default: MANUAL)",
+  "choices": [
+   {
+    "title": "MANUAL",
+    "value": "no",
+    "key": "UI.0435"
+   },
+   {
+    "title": "AUTOMATIC",
+    "value": "yes",
+    "key": "UI.0523"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.WIFI_AUTO",
+  "sectionKey": "UI.0656"
+ },
+ {
+  "global": "startpage",
+  "section": "MISCELLANEOUS OPTIONS",
+  "kind": "choice",
+  "label": "Startup page",
+  "tooltip": "Select which page you want to display at mission startup",
+  "choices": [
+   {
+    "title": "Homepage (default)",
+    "value": "homepage",
+    "key": "UI.0156"
+   },
+   {
+    "title": "Technical page",
+    "value": "techpage",
+    "key": "UI.0157"
+   },
+   {
+    "title": "Main screen",
+    "value": "mainpage",
+    "key": "UI.0158"
+   }
+  ],
+  "labelKey": "C.MSet.Opt.startpage",
+  "sectionKey": "UI.0669"
+ },
+ {
+  "global": "EASTER_EGGS",
+  "section": "MISCELLANEOUS OPTIONS",
+  "kind": "choice",
+  "label": "Easter eggs",
+  "tooltip": "Easter eggs (1 April and 31 October). AUTO plays each one once per flight session",
+  "choices": [
+   {
+    "title": "ENABLED",
+    "value": "enabled",
+    "key": "UI.0445"
+   },
+   {
+    "title": "DISABLED",
+    "value": "disabled",
+    "key": "UI.0446"
+   },
+   {
+    "title": "AUTO",
+    "value": "auto",
+    "key": "UI.0436"
+   }
+  ],
+  "default": "auto",
+  "labelKey": "C.MSet.Opt.EASTER_EGGS",
+  "sectionKey": "UI.0669"
+ },
+ {
+  "global": "CREW",
+  "section": "MOST USED SETTINGS",
+  "kind": "choice",
+  "label": "Crew members",
+  "choices": [
+   {
+    "title": "3",
+    "value": 3
+   },
+   {
+    "title": "4",
+    "value": 4
+   },
+   {
+    "title": "5",
+    "value": 5
+   }
+  ],
+  "tooltip": "Number of crew members: 3, 4 or 5. Locked during boarding; a livery may impose it.",
+  "labelKey": "C.MSet.Opt.CREW",
+  "sectionKey": "C.MSet.Sec.1"
+ },
+ {
+  "global": "GNDOPS_ROTOR",
+  "section": "MOST USED SETTINGS",
+  "kind": "choice",
+  "label": "Engines for ground operations",
+  "choices": [
+   {
+    "title": "IDLE or OFF",
+    "value": 0,
+    "key": "UI.0438"
+   },
+   {
+    "title": "ONLY OFF",
+    "value": 1,
+    "key": "UI.0439"
+   }
+  ],
+  "tooltip": "Position the engine switches must be in before the crew works around the helicopter: IDLE or OFF, or OFF only.",
+  "labelKey": "C.MSet.Opt.GNDOPS_ROTOR",
+  "sectionKey": "C.MSet.Sec.1"
+ },
+ {
+  "global": "MARSHAL_START_ENABLED",
+  "section": "DESTINATION/LOCATION OPTIONS",
+  "kind": "choice",
+  "label": "Marshal at the start base",
+  "choices": [
+   {
+    "title": "YES",
+    "value": "yes",
+    "key": "UI.0429"
+   },
+   {
+    "title": "NO",
+    "value": "no",
+    "key": "UI.0430"
+   }
+  ],
+  "tooltip": "A marshal guides the helicopter at the start base.",
+  "labelKey": "C.MSet.Opt.MARSHAL_START_ENABLED",
+  "sectionKey": "UI.0572"
+ },
+ {
+  "global": "MARSHAL_HOSPITAL_ENABLED",
+  "section": "DESTINATION/LOCATION OPTIONS",
+  "kind": "choice",
+  "label": "Marshal at the hospital",
+  "choices": [
+   {
+    "title": "YES",
+    "value": "yes",
+    "key": "UI.0429"
+   },
+   {
+    "title": "NO",
+    "value": "no",
+    "key": "UI.0430"
+   }
+  ],
+  "tooltip": "A marshal guides the helicopter at the destination hospital.",
+  "labelKey": "C.MSet.Opt.MARSHAL_HOSPITAL_ENABLED",
+  "sectionKey": "UI.0572"
+ },
+ {
+  "global": "VOLUME_CREW",
+  "section": "AUDIO OPTIONS",
+  "kind": "number",
+  "label": "Crew ICS volume",
+  "min": 0,
+  "max": 100,
+  "tooltip": "Volume of the crew intercom audio.",
+  "labelKey": "C.MSet.Opt.VOLUME_CREW",
+  "sectionKey": "UI.0606"
+ },
+ {
+  "global": "CALLSIGN",
+  "section": "AUDIO OPTIONS",
+  "kind": "text",
+  "label": "Call sign",
+  "tooltip": "The call sign of the helicopter. Empty = the one of the livery.",
+  "labelKey": "C.MSet.Opt.CALLSIGN",
+  "sectionKey": "UI.0606"
+ }
+]

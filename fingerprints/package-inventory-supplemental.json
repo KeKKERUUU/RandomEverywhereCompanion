@@ -1,0 +1,1631 @@
+[
+ {
+  "id": "IT_VEHICLES",
+  "archiveHash": "88f131288bd1eb7f4ebd5ef2d821799b59d12407d9a9ffa2f3425b3ecd10ea6e",
+  "version": "1.1",
+  "archiveDate": "2026-10-14T00:00:00Z",
+  "isCurrent": true,
+  "files": [
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/ContentInfo/68ponyGT_ActionPack_Vehicles_IT/license.txt",
+    "size": 328,
+    "sha256": "5329fc035aab69610640bf43cc6c88d4115515c8e9fb6297d94ff3404cc1aff0",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/ContentInfo/68ponyGT_ActionPack_Vehicles_IT/license.txt"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/ContentInfo/68ponyGT_ActionPack_Vehicles_IT/Thumbnail.jpg",
+    "size": 35148,
+    "sha256": "247ab0aaac50de00fe49506d878437c26bc9d61c12e4a851d02c7063f053c374",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/ContentInfo/68ponyGT_ActionPack_Vehicles_IT/Thumbnail.jpg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/hpgmission/HEMS 68ponyGT IT Nearby Road Rescue.json",
+    "size": 40269,
+    "sha256": "c2c67d81ef804f187490837cf6d5132d87a2434953439d55094eb4d612fe2ef3",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/hpgmission/HEMS 68ponyGT IT Nearby Road Rescue.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/hpgmission/packageObjects.objmeta",
+    "size": 4691,
+    "sha256": "ad158b298b5cf4f9ae2fd173266412b4cb1e884009ccef4266f77a27d59f8a9c",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/hpgmission/packageObjects.objmeta"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/layout.json",
+    "size": 23112,
+    "sha256": "319a3099c8bb895e7219233251abf5f47f54714f28beb9b495a77ef0bf8423fa",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/layout.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/manifest.json",
+    "size": 337,
+    "sha256": "183374020b6422e3e4a969a1e39e91ba2b9d814007a2b5646c804ba55a2cd2a3",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/manifest.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Object VAR States.pdf",
+    "size": 406938,
+    "sha256": "0e9b3c2029035e3b5c0562ffee8453f2b7daf27d697d5901220aa6c5dce56837",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Object VAR States.pdf"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/SimObjects.txt",
+    "size": 67,
+    "sha256": "9e84eb1f571759ac374a01af09d6649fd8f80f52b6c0fe346d5ed3cddc2c068f",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/SimObjects.txt"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/ai.cfg",
+    "size": 1444,
+    "sha256": "5327d3e1ebfa5af25865ab9e26688e626d142f6b6e1b544a31bb7018b9f68bbe",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/ai.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/aircraft.cfg",
+    "size": 2888,
+    "sha256": "828ea537a2ea0223451d2a566fc5d4f3f279cea8da1f92b1c903424ce73f6855",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/aircraft.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/Approach.flt",
+    "size": 3301,
+    "sha256": "c82ac7a5d48538957a06a9834029e1ac5ae8f09f5ec3826d259fabf64220a6e5",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/Approach.flt"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/apron.FLT",
+    "size": 3360,
+    "sha256": "af7d132fe0d32bc385afff8fcaa7439aedb73b409b4b9bb57fe48d8182ee9d64",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/apron.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/cameras.cfg",
+    "size": 24815,
+    "sha256": "0045ad7013905bbbc91f65ce10081d2c60f1b3ba959da7b8cbcef9abf61ef9ff",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/cameras.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/climb.FLT",
+    "size": 3303,
+    "sha256": "5274cc47f655b7437c5ed8cf70afbae2aa46b67415475440d015825daefb68b8",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/climb.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/cockpit.cfg",
+    "size": 4372,
+    "sha256": "1a2dd5c55de9bff3da62555df64c47d6e2572d80e1424aa3f64e1f3b4696f109",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/cockpit.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/Cruise.flt",
+    "size": 3298,
+    "sha256": "41a181a6f142dbf32e1a54361e30ded0f97f506a9f2cda0fcbc625660c4a5cca",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/Cruise.flt"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/engines.cfg",
+    "size": 12746,
+    "sha256": "aacd65b44b859a85613303f8cdada38d1a0d8ffc1dc5d20cd630b62f0a1c9c12",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/engines.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/final.FLT",
+    "size": 3046,
+    "sha256": "b03fa171b0fd5b798a30a2015bb0438f545df49dbeaab7511228b44a7e046cd1",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/final.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/flight_model.cfg",
+    "size": 16014,
+    "sha256": "85dbc59a8c16f417c9526384510d80176d901f230a50f7401cc5cd764eebfeda",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/flight_model.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/gameplay.cfg",
+    "size": 1187,
+    "sha256": "abebd0db3697b6c6cd0e9a4354678d9c5c28cc11df05475efe3765a40e414a65",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/gameplay.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/hangar.flt",
+    "size": 2962,
+    "sha256": "8dc40fcecaa553531a5bd194e9a4a550f216617c11aede7277ca6e6d5bbc4432",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/hangar.flt"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/model/IT_Ambulance1.bin",
+    "size": 5244306,
+    "sha256": "232639f7eb4c2ad323dbfcb453e48c656419fddf98e9d7d567e847e60b5f1828",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/model/IT_Ambulance1.bin"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/model/IT_Ambulance1.gltf",
+    "size": 76056,
+    "sha256": "87ad0f4065e5f7bcae105cb0e0ef785b980e95f3468ede6a61046faf48365552",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/model/IT_Ambulance1.gltf"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/model/IT_Ambulance1.xml",
+    "size": 3742,
+    "sha256": "5cea2a6b42601a26552cc6da8ff3ca9450641a44ec8acdc9df0c0cb20fb47a39",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/model/IT_Ambulance1.xml"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/model/model.CFG",
+    "size": 565,
+    "sha256": "c9b6ca5d317e0a3652e0c6353e60d0f18f663f370a19a655a2efa11030026101",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/model/model.CFG"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/panel/PANEL.CFG",
+    "size": 143,
+    "sha256": "e2457db8625db506d20d48c8fc9f48635e89a94012f8d6abd8076bf284d1005a",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/panel/PANEL.CFG"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/runway.FLT",
+    "size": 3198,
+    "sha256": "cb6f763bd3d9179df61366a2b0bc4463c3fb0cff95710484b93f4c2b5bc6040e",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/runway.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/Sound/sound.xml",
+    "size": 4904,
+    "sha256": "1d015076630afe7db7afc0d679caa562f28300efc57a5635cf9ab0f9e2d5af00",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/Sound/sound.xml"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/Soundai/soundai.xml",
+    "size": 4904,
+    "sha256": "1d015076630afe7db7afc0d679caa562f28300efc57a5635cf9ab0f9e2d5af00",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/Soundai/soundai.xml"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/systems.cfg",
+    "size": 5178,
+    "sha256": "0a301dbfb1f009e3e2a580261f2ec54f296e5112e45c570eeef90219c4b4f7c6",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/systems.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/target_performance.cfg",
+    "size": 1759,
+    "sha256": "55549279915cd7ddd20cbc1a39bda7036c357c2b2af05e66ccd825f5b6480a7b",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/target_performance.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/taxi.FLT",
+    "size": 2947,
+    "sha256": "ec77b64256edc6e4465219636abc922931e33c434d8b579ac1bc9049dcd9c7a2",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/taxi.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/20131022062234234597.PNG.DDS",
+    "size": 77208,
+    "sha256": "8319b6a0dde9b1e28d8201775ed8caf344fe880e6aaeb49062178db02301a4ef",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/20131022062234234597.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/20131022062234234597.PNG.DDS.json",
+    "size": 102,
+    "sha256": "c712deadf296ada3310ac75b1d0d138ed71608e2d89d4db3e15bef3e5c6eeb63",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/20131022062234234597.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/20131022062234234665.PNG.DDS",
+    "size": 273248,
+    "sha256": "79f58f116831cae393c8d1db84cd0b714c1290d8325dc58cbaf24065c0a07d4f",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/20131022062234234665.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/20131022062234234665.PNG.DDS.json",
+    "size": 102,
+    "sha256": "efee72f0067e4e0778ec9f27af48bdc4b23cb18dbdb32d97eb33bf3f9c90cf7a",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/20131022062234234665.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/20131022062234234859.PNG.DDS",
+    "size": 101144,
+    "sha256": "13b8ab402a82326cac9ebe2152463a71b14c5a5c2734d20ac22326ff767f9361",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/20131022062234234859.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/20131022062234234859.PNG.DDS.json",
+    "size": 102,
+    "sha256": "b532871bc58acddb4256b8fa8535017e5ad3cfb8d08da08bd4f6eef98bd38d36",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/20131022062234234859.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/20131028030523217138.PNG.DDS",
+    "size": 101144,
+    "sha256": "13b8ab402a82326cac9ebe2152463a71b14c5a5c2734d20ac22326ff767f9361",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/20131028030523217138.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/20131028030523217138.PNG.DDS.json",
+    "size": 102,
+    "sha256": "f1d452e7ec447fee8b0f7072f0a6315a9f3e81623017577640bd7392f12a2ad0",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/20131028030523217138.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/2013102803052321746.PNG.DDS",
+    "size": 101144,
+    "sha256": "b34fe4f3d0eb900a5b37b930e24e92f92d70273af7b10b16c86ae66a65ceea14",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/2013102803052321746.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/2013102803052321746.PNG.DDS.json",
+    "size": 102,
+    "sha256": "66823c8e2da881226ad8386dfb3a1f738caa33d505738b9434665274b4783fcf",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/2013102803052321746.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/BASECOLOR_BLUE.PNG.DDS",
+    "size": 6992,
+    "sha256": "fb5a949cdf76c9c8453e9a6972cb54c95131a6473088e535683f10c0c9abde44",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/BASECOLOR_BLUE.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/BASECOLOR_BLUE.PNG.DDS.json",
+    "size": 102,
+    "sha256": "2c06bb6941c5b4840ea28478e428f25e31a5e845995b41552e152517be47e3c5",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/BASECOLOR_BLUE.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/EMISSIVE_BLUE.PNG.DDS",
+    "size": 6992,
+    "sha256": "b6fa15ab5cd470e63555d1aa8bdbf76e0aa1212a2fd9c661d0b3e1b5956691e6",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/EMISSIVE_BLUE.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/EMISSIVE_BLUE.PNG.DDS.json",
+    "size": 102,
+    "sha256": "a1c87d1b0513a785c15ae25a6d75b6b989976171ac7c4f093a5511492462a257",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/EMISSIVE_BLUE.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/IT_BODY_FRONTBACKTOP.PNG.DDS",
+    "size": 21335488,
+    "sha256": "9f72c601cc8112d752794d34e97973269d2f3f99c863d7cd224ac187d0b59e4f",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/IT_BODY_FRONTBACKTOP.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/IT_BODY_FRONTBACKTOP.PNG.DDS.json",
+    "size": 119,
+    "sha256": "da1f6a147f77ce67c9a90946e0551a81c0c5669f657b9d10c406e3d4863fb178",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/IT_BODY_FRONTBACKTOP.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/IT_BODY_SIDES.PNG.DDS",
+    "size": 10667808,
+    "sha256": "ca7092ed48bcc605923a3ee38d4ff4ed735fe9242974171d411c159cde3aaae8",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/IT_BODY_SIDES.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/IT_BODY_SIDES.PNG.DDS.json",
+    "size": 102,
+    "sha256": "855e50469cf01ad085e3c6607e03ec0fe0105e56134f846e4a67af6cf820c168",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Ambulance1_LP/texture/IT_BODY_SIDES.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/ai.cfg",
+    "size": 1444,
+    "sha256": "5327d3e1ebfa5af25865ab9e26688e626d142f6b6e1b544a31bb7018b9f68bbe",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/ai.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/aircraft.cfg",
+    "size": 2890,
+    "sha256": "317e1bdcbac3066c30da22b41762dccf42171e33b0cce9da292cd9379753b474",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/aircraft.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/Approach.flt",
+    "size": 3301,
+    "sha256": "c82ac7a5d48538957a06a9834029e1ac5ae8f09f5ec3826d259fabf64220a6e5",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/Approach.flt"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/apron.FLT",
+    "size": 3360,
+    "sha256": "af7d132fe0d32bc385afff8fcaa7439aedb73b409b4b9bb57fe48d8182ee9d64",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/apron.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/cameras.cfg",
+    "size": 24815,
+    "sha256": "0045ad7013905bbbc91f65ce10081d2c60f1b3ba959da7b8cbcef9abf61ef9ff",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/cameras.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/climb.FLT",
+    "size": 3303,
+    "sha256": "5274cc47f655b7437c5ed8cf70afbae2aa46b67415475440d015825daefb68b8",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/climb.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/cockpit.cfg",
+    "size": 4372,
+    "sha256": "1a2dd5c55de9bff3da62555df64c47d6e2572d80e1424aa3f64e1f3b4696f109",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/cockpit.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/Cruise.flt",
+    "size": 3298,
+    "sha256": "41a181a6f142dbf32e1a54361e30ded0f97f506a9f2cda0fcbc625660c4a5cca",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/Cruise.flt"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/engines.cfg",
+    "size": 12746,
+    "sha256": "aacd65b44b859a85613303f8cdada38d1a0d8ffc1dc5d20cd630b62f0a1c9c12",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/engines.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/final.FLT",
+    "size": 3046,
+    "sha256": "b03fa171b0fd5b798a30a2015bb0438f545df49dbeaab7511228b44a7e046cd1",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/final.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/flight_model.cfg",
+    "size": 16014,
+    "sha256": "85dbc59a8c16f417c9526384510d80176d901f230a50f7401cc5cd764eebfeda",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/flight_model.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/gameplay.cfg",
+    "size": 1187,
+    "sha256": "abebd0db3697b6c6cd0e9a4354678d9c5c28cc11df05475efe3765a40e414a65",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/gameplay.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/hangar.flt",
+    "size": 2962,
+    "sha256": "8dc40fcecaa553531a5bd194e9a4a550f216617c11aede7277ca6e6d5bbc4432",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/hangar.flt"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/model/IT-FireTruck-SCANIA.bin",
+    "size": 5888916,
+    "sha256": "f497264117fad5d72d5c78bc30633bd132e4041a0d958842e96c2c923cc9206d",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/model/IT-FireTruck-SCANIA.bin"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/model/IT-FireTruck-SCANIA.gltf",
+    "size": 76861,
+    "sha256": "d2c902f2ba35c0e97fff45f2f852aa013edc9987aa382f9e19b5787dcb7392cd",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/model/IT-FireTruck-SCANIA.gltf"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/model/IT-Firetruck-Scania.xml",
+    "size": 2489,
+    "sha256": "803e7e93fe22a756ca29a9d0a0ff135a05cea53e5c5c0735eda98a10be9958a8",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/model/IT-Firetruck-Scania.xml"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/model/model.CFG",
+    "size": 571,
+    "sha256": "5806d002e9adfdd72b597f5e91cb6bdd10685668ccd297a9252cbe13f1d88a38",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/model/model.CFG"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/panel/PANEL.CFG",
+    "size": 143,
+    "sha256": "e2457db8625db506d20d48c8fc9f48635e89a94012f8d6abd8076bf284d1005a",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/panel/PANEL.CFG"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/runway.FLT",
+    "size": 3198,
+    "sha256": "cb6f763bd3d9179df61366a2b0bc4463c3fb0cff95710484b93f4c2b5bc6040e",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/runway.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/Sound/sound.xml",
+    "size": 4904,
+    "sha256": "1d015076630afe7db7afc0d679caa562f28300efc57a5635cf9ab0f9e2d5af00",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/Sound/sound.xml"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/Soundai/soundai.xml",
+    "size": 4904,
+    "sha256": "1d015076630afe7db7afc0d679caa562f28300efc57a5635cf9ab0f9e2d5af00",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/Soundai/soundai.xml"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/systems.cfg",
+    "size": 5178,
+    "sha256": "0a301dbfb1f009e3e2a580261f2ec54f296e5112e45c570eeef90219c4b4f7c6",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/systems.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/target_performance.cfg",
+    "size": 1759,
+    "sha256": "55549279915cd7ddd20cbc1a39bda7036c357c2b2af05e66ccd825f5b6480a7b",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/target_performance.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/taxi.FLT",
+    "size": 2947,
+    "sha256": "ec77b64256edc6e4465219636abc922931e33c434d8b579ac1bc9049dcd9c7a2",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/taxi.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/20131022061913875302.PNG.DDS",
+    "size": 273248,
+    "sha256": "f9e47e8aaff62fae6c037416f07b5f7b932fe48325d19792c8dcf113da77af58",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/20131022061913875302.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/20131022061913875302.PNG.DDS.json",
+    "size": 102,
+    "sha256": "a5695476bd7e0cd2aabad8410c4cbb1d784fe2b73d035353735e56f88e31a1e5",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/20131022061913875302.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/2013102206191387535.PNG.DDS",
+    "size": 77208,
+    "sha256": "8319b6a0dde9b1e28d8201775ed8caf344fe880e6aaeb49062178db02301a4ef",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/2013102206191387535.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/2013102206191387535.PNG.DDS.json",
+    "size": 102,
+    "sha256": "11dbc1298ce838e7d186eee26541b6e0f54f03078c9b3bd8119d7fe6586e457c",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/2013102206191387535.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/20131022061913875792.PNG.DDS",
+    "size": 273248,
+    "sha256": "79f58f116831cae393c8d1db84cd0b714c1290d8325dc58cbaf24065c0a07d4f",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/20131022061913875792.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/20131022061913875792.PNG.DDS.json",
+    "size": 102,
+    "sha256": "2cc94f6e5ad2306cdc0e31cf25d3333fbaebe31f1906669b008af89619f83329",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/20131022061913875792.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/20131022061913875919.PNG.DDS",
+    "size": 101144,
+    "sha256": "681fecb3da798959e229ae741f4d8916f6297374ce83147b8c7281693b9f735e",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/20131022061913875919.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/20131022061913875919.PNG.DDS.json",
+    "size": 102,
+    "sha256": "81bb507547d4caf9347b9d3b5c81a38bde817046b197c028cc146f67e26b7e11",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/20131022061913875919.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/20131022061913875926.PNG.DDS",
+    "size": 101144,
+    "sha256": "b34fe4f3d0eb900a5b37b930e24e92f92d70273af7b10b16c86ae66a65ceea14",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/20131022061913875926.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/20131022061913875926.PNG.DDS.json",
+    "size": 102,
+    "sha256": "c8ef82a042c8bb8c1916de2edb734f8eabbb884af918dbb0b67c3604bda837b9",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/20131022061913875926.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/68P0NYGT_DE.PNG.DDS",
+    "size": 132888,
+    "sha256": "5a4b41df0c3a8424617271b4aa5f51d5d98371da5044f2ab42068d3401a1d0c7",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/68P0NYGT_DE.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/68P0NYGT_DE.PNG.DDS.json",
+    "size": 102,
+    "sha256": "983bcb60b90aa8a0775c8ffa24b4a8568d8a9e3d2d728af303857d74b24b1783",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/68P0NYGT_DE.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/BASECOLOR_BLUE.PNG.DDS",
+    "size": 6992,
+    "sha256": "fb5a949cdf76c9c8453e9a6972cb54c95131a6473088e535683f10c0c9abde44",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/BASECOLOR_BLUE.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/BASECOLOR_BLUE.PNG.DDS.json",
+    "size": 102,
+    "sha256": "5af2f7ba795bcc55fe4389f331b184e06eb1f74f8d08714cbc17c8868fa9e031",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/BASECOLOR_BLUE.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/BASECOLOR_WHITE.PNG.DDS",
+    "size": 6992,
+    "sha256": "3fa68fac8925553df0d0736f956cd19220571bc2f74cc9bb24cc5e34825d02e0",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/BASECOLOR_WHITE.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/BASECOLOR_WHITE.PNG.DDS.json",
+    "size": 102,
+    "sha256": "f4c4f9642d694d00e4bd126d3a271861b1c88d989a0a7427776ac2fd09b278e3",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/BASECOLOR_WHITE.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/BODY.PNG.DDS",
+    "size": 11184952,
+    "sha256": "479866c3134585e6d390c07ced4bdd8c747561cb2dd811a4a2630390953c26e5",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/BODY.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/BODY.PNG.DDS.json",
+    "size": 102,
+    "sha256": "5cf6a029bf888f174f53e70d93af31a1f50a89432b1091f5f96825c716b4cf71",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/BODY.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/EMISSIVE_BLUE.PNG.DDS",
+    "size": 6992,
+    "sha256": "b6fa15ab5cd470e63555d1aa8bdbf76e0aa1212a2fd9c661d0b3e1b5956691e6",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/EMISSIVE_BLUE.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/EMISSIVE_BLUE.PNG.DDS.json",
+    "size": 102,
+    "sha256": "c0307c9bf2750606085fb50585c1181bb0e2ad5c5119ed43b9524b882725277e",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/EMISSIVE_BLUE.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/EMISSIVE_WHITE.PNG.DDS",
+    "size": 6992,
+    "sha256": "fa41893849006982ed13dd01b03e535d226a5af1364cc9d59b3ed0987fef9db4",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/EMISSIVE_WHITE.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/EMISSIVE_WHITE.PNG.DDS.json",
+    "size": 102,
+    "sha256": "98c7aa1296a734bdce470e478751318822d00cf0a95721e1c684cd2c8b67537c",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_FireTruck1_LP/texture/EMISSIVE_WHITE.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/ai.cfg",
+    "size": 1444,
+    "sha256": "5327d3e1ebfa5af25865ab9e26688e626d142f6b6e1b544a31bb7018b9f68bbe",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/ai.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/aircraft.cfg",
+    "size": 2895,
+    "sha256": "f5655aa6e3ad2676c9f4c5525d33ff2be622b464d9577d204dd4a4be0f66071a",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/aircraft.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/Approach.flt",
+    "size": 3301,
+    "sha256": "c82ac7a5d48538957a06a9834029e1ac5ae8f09f5ec3826d259fabf64220a6e5",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/Approach.flt"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/apron.FLT",
+    "size": 3360,
+    "sha256": "af7d132fe0d32bc385afff8fcaa7439aedb73b409b4b9bb57fe48d8182ee9d64",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/apron.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/cameras.cfg",
+    "size": 24815,
+    "sha256": "0045ad7013905bbbc91f65ce10081d2c60f1b3ba959da7b8cbcef9abf61ef9ff",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/cameras.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/climb.FLT",
+    "size": 3303,
+    "sha256": "5274cc47f655b7437c5ed8cf70afbae2aa46b67415475440d015825daefb68b8",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/climb.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/cockpit.cfg",
+    "size": 4372,
+    "sha256": "1a2dd5c55de9bff3da62555df64c47d6e2572d80e1424aa3f64e1f3b4696f109",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/cockpit.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/Cruise.flt",
+    "size": 3298,
+    "sha256": "41a181a6f142dbf32e1a54361e30ded0f97f506a9f2cda0fcbc625660c4a5cca",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/Cruise.flt"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/engines.cfg",
+    "size": 12746,
+    "sha256": "aacd65b44b859a85613303f8cdada38d1a0d8ffc1dc5d20cd630b62f0a1c9c12",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/engines.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/final.FLT",
+    "size": 3046,
+    "sha256": "b03fa171b0fd5b798a30a2015bb0438f545df49dbeaab7511228b44a7e046cd1",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/final.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/flight_model.cfg",
+    "size": 16014,
+    "sha256": "85dbc59a8c16f417c9526384510d80176d901f230a50f7401cc5cd764eebfeda",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/flight_model.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/gameplay.cfg",
+    "size": 1187,
+    "sha256": "abebd0db3697b6c6cd0e9a4354678d9c5c28cc11df05475efe3765a40e414a65",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/gameplay.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/hangar.flt",
+    "size": 2962,
+    "sha256": "8dc40fcecaa553531a5bd194e9a4a550f216617c11aede7277ca6e6d5bbc4432",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/hangar.flt"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/model/Alfa-Romeo-Giulia-LP.bin",
+    "size": 69785010,
+    "sha256": "c4f781c1e7394e867938f6fb493f0e6617a6f343a9958c1388d08476ab6f16f3",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/model/Alfa-Romeo-Giulia-LP.bin"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/model/Alfa-Romeo-Giulia-LP.gltf",
+    "size": 31790,
+    "sha256": "5f715f8473aa639841785082998d39dd5947bdfb0a3ff8a848268e9b78aa13e5",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/model/Alfa-Romeo-Giulia-LP.gltf"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/model/Alfa-Romeo-Giulia-LP.xml",
+    "size": 2258,
+    "sha256": "168ee59cc9e3c2ee363d9e01f6b824cf6596fed31191d7671c9c01c8b70711c6",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/model/Alfa-Romeo-Giulia-LP.xml"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/model/model.CFG",
+    "size": 572,
+    "sha256": "c0fe499213f7d2398d57b119e02844bf00a4ed5d1aee7592638f8cc35a2387d3",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/model/model.CFG"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/panel/PANEL.CFG",
+    "size": 143,
+    "sha256": "e2457db8625db506d20d48c8fc9f48635e89a94012f8d6abd8076bf284d1005a",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/panel/PANEL.CFG"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/runway.FLT",
+    "size": 3198,
+    "sha256": "cb6f763bd3d9179df61366a2b0bc4463c3fb0cff95710484b93f4c2b5bc6040e",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/runway.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/Sound/sound.xml",
+    "size": 4904,
+    "sha256": "1d015076630afe7db7afc0d679caa562f28300efc57a5635cf9ab0f9e2d5af00",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/Sound/sound.xml"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/Soundai/soundai.xml",
+    "size": 4904,
+    "sha256": "1d015076630afe7db7afc0d679caa562f28300efc57a5635cf9ab0f9e2d5af00",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/Soundai/soundai.xml"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/systems.cfg",
+    "size": 5178,
+    "sha256": "0a301dbfb1f009e3e2a580261f2ec54f296e5112e45c570eeef90219c4b4f7c6",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/systems.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/target_performance.cfg",
+    "size": 1759,
+    "sha256": "55549279915cd7ddd20cbc1a39bda7036c357c2b2af05e66ccd825f5b6480a7b",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/target_performance.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/taxi.FLT",
+    "size": 2947,
+    "sha256": "ec77b64256edc6e4465219636abc922931e33c434d8b579ac1bc9049dcd9c7a2",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/taxi.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/texture/BASECOLOR_BLUE.PNG.DDS",
+    "size": 6992,
+    "sha256": "fb5a949cdf76c9c8453e9a6972cb54c95131a6473088e535683f10c0c9abde44",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/texture/BASECOLOR_BLUE.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/texture/BASECOLOR_BLUE.PNG.DDS.json",
+    "size": 102,
+    "sha256": "3428d1519c6d540703d7c664c17a0a74ee614d5bd4656f9e30b05016c3340953",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/texture/BASECOLOR_BLUE.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/texture/EMISSIVE_BLUE.PNG.DDS",
+    "size": 6992,
+    "sha256": "b6fa15ab5cd470e63555d1aa8bdbf76e0aa1212a2fd9c661d0b3e1b5956691e6",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/texture/EMISSIVE_BLUE.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/texture/EMISSIVE_BLUE.PNG.DDS.json",
+    "size": 102,
+    "sha256": "6c5b6c9e89030b420dffdeb2ddf25586f00fce5a9920d442bc867a00464e7a81",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/texture/EMISSIVE_BLUE.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/texture/POLIZIA1.PNG.DDS",
+    "size": 581792,
+    "sha256": "596a3f15dd4c363064c3a244fc23354203d0fa11303081c8fdfb92ef47ee0e9a",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/texture/POLIZIA1.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/texture/POLIZIA1.PNG.DDS.json",
+    "size": 119,
+    "sha256": "fc2a80d38095e6e09a772e0bdb8d47e592f0a1b118b41e1d75558e49dc6f7139",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police1_LP/texture/POLIZIA1.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/ai.cfg",
+    "size": 1444,
+    "sha256": "5327d3e1ebfa5af25865ab9e26688e626d142f6b6e1b544a31bb7018b9f68bbe",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/ai.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/aircraft.cfg",
+    "size": 2895,
+    "sha256": "792be056dc7662bd116966c55b234cb15f97a4c0a1847713eb6a50576e4f6395",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/aircraft.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/Approach.flt",
+    "size": 3301,
+    "sha256": "c82ac7a5d48538957a06a9834029e1ac5ae8f09f5ec3826d259fabf64220a6e5",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/Approach.flt"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/apron.FLT",
+    "size": 3360,
+    "sha256": "af7d132fe0d32bc385afff8fcaa7439aedb73b409b4b9bb57fe48d8182ee9d64",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/apron.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/cameras.cfg",
+    "size": 24815,
+    "sha256": "0045ad7013905bbbc91f65ce10081d2c60f1b3ba959da7b8cbcef9abf61ef9ff",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/cameras.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/climb.FLT",
+    "size": 3303,
+    "sha256": "5274cc47f655b7437c5ed8cf70afbae2aa46b67415475440d015825daefb68b8",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/climb.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/cockpit.cfg",
+    "size": 4372,
+    "sha256": "1a2dd5c55de9bff3da62555df64c47d6e2572d80e1424aa3f64e1f3b4696f109",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/cockpit.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/Cruise.flt",
+    "size": 3298,
+    "sha256": "41a181a6f142dbf32e1a54361e30ded0f97f506a9f2cda0fcbc625660c4a5cca",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/Cruise.flt"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/engines.cfg",
+    "size": 12746,
+    "sha256": "aacd65b44b859a85613303f8cdada38d1a0d8ffc1dc5d20cd630b62f0a1c9c12",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/engines.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/final.FLT",
+    "size": 3046,
+    "sha256": "b03fa171b0fd5b798a30a2015bb0438f545df49dbeaab7511228b44a7e046cd1",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/final.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/flight_model.cfg",
+    "size": 16014,
+    "sha256": "85dbc59a8c16f417c9526384510d80176d901f230a50f7401cc5cd764eebfeda",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/flight_model.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/gameplay.cfg",
+    "size": 1187,
+    "sha256": "abebd0db3697b6c6cd0e9a4354678d9c5c28cc11df05475efe3765a40e414a65",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/gameplay.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/hangar.flt",
+    "size": 2962,
+    "sha256": "8dc40fcecaa553531a5bd194e9a4a550f216617c11aede7277ca6e6d5bbc4432",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/hangar.flt"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/model/laborghini-huracan-lp.bin",
+    "size": 40815306,
+    "sha256": "4f1fbc0f07ddbd5d0ef82b585886aa3c74136163db58175fbe6ab34229134d1f",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/model/laborghini-huracan-lp.bin"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/model/laborghini-huracan-lp.gltf",
+    "size": 39527,
+    "sha256": "ea5da9ebee07c965ae783852d6c160578fe1c0bcf9c033323c41e776243cd3ab",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/model/laborghini-huracan-lp.gltf"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/model/laborghini-huracan-lp.xml",
+    "size": 2260,
+    "sha256": "99f25d4d5dca0f9a9411ff71ad0dab86bacd1a56ac1361ed36d547cc1866b259",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/model/laborghini-huracan-lp.xml"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/model/model.CFG",
+    "size": 573,
+    "sha256": "55c8af2f9e418114b617c69f64e88a0b02a6db7be61af5239faae4ffb0829145",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/model/model.CFG"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/panel/PANEL.CFG",
+    "size": 143,
+    "sha256": "e2457db8625db506d20d48c8fc9f48635e89a94012f8d6abd8076bf284d1005a",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/panel/PANEL.CFG"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/runway.FLT",
+    "size": 3198,
+    "sha256": "cb6f763bd3d9179df61366a2b0bc4463c3fb0cff95710484b93f4c2b5bc6040e",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/runway.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/Sound/sound.xml",
+    "size": 4904,
+    "sha256": "1d015076630afe7db7afc0d679caa562f28300efc57a5635cf9ab0f9e2d5af00",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/Sound/sound.xml"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/Soundai/soundai.xml",
+    "size": 4904,
+    "sha256": "1d015076630afe7db7afc0d679caa562f28300efc57a5635cf9ab0f9e2d5af00",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/Soundai/soundai.xml"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/systems.cfg",
+    "size": 5178,
+    "sha256": "0a301dbfb1f009e3e2a580261f2ec54f296e5112e45c570eeef90219c4b4f7c6",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/systems.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/target_performance.cfg",
+    "size": 1759,
+    "sha256": "55549279915cd7ddd20cbc1a39bda7036c357c2b2af05e66ccd825f5b6480a7b",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/target_performance.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/taxi.FLT",
+    "size": 2947,
+    "sha256": "ec77b64256edc6e4465219636abc922931e33c434d8b579ac1bc9049dcd9c7a2",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/taxi.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/texture/BASECOLOR_BLUE.PNG.DDS",
+    "size": 6992,
+    "sha256": "fb5a949cdf76c9c8453e9a6972cb54c95131a6473088e535683f10c0c9abde44",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/texture/BASECOLOR_BLUE.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/texture/BASECOLOR_BLUE.PNG.DDS.json",
+    "size": 102,
+    "sha256": "ef9a6d71cc21c3b4f77e8fbfd7983356bc33d63d324d855fb3e432e16e66016f",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/texture/BASECOLOR_BLUE.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/texture/EMISSIVE_BLUE.PNG.DDS",
+    "size": 6992,
+    "sha256": "b6fa15ab5cd470e63555d1aa8bdbf76e0aa1212a2fd9c661d0b3e1b5956691e6",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/texture/EMISSIVE_BLUE.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/texture/EMISSIVE_BLUE.PNG.DDS.json",
+    "size": 102,
+    "sha256": "60728f50afca885bd7fc5151abe698ddcfde555ae47d5fd1903b7383c7b800a9",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/texture/EMISSIVE_BLUE.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/texture/POLIZIA1.PNG.DDS",
+    "size": 581792,
+    "sha256": "596a3f15dd4c363064c3a244fc23354203d0fa11303081c8fdfb92ef47ee0e9a",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/texture/POLIZIA1.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/texture/POLIZIA1.PNG.DDS.json",
+    "size": 119,
+    "sha256": "319dd094ab6bc94906fd3205eaeb88e35875927b1193a4d07fd2729e89ef6f20",
+    "archivePath": "68ponygt-actionpack-vehicles-it-lp/Simobjects/Airplanes/68ponyGT_IT_Police2_LP/texture/POLIZIA1.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/ContentInfo/68ponyGT_ActionPack_Objects_Std/license.txt",
+    "size": 231,
+    "sha256": "dbb5008395090ba3537d15d7afb797354bdb69ec799db5dfcb6c7a5d5a4eadad",
+    "archivePath": "68ponygt-actionpack-std-objects/ContentInfo/68ponyGT_ActionPack_Objects_Std/license.txt"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/ContentInfo/68ponyGT_ActionPack_Objects_Std/Thumbnail.jpg",
+    "size": 35148,
+    "sha256": "247ab0aaac50de00fe49506d878437c26bc9d61c12e4a851d02c7063f053c374",
+    "archivePath": "68ponygt-actionpack-std-objects/ContentInfo/68ponyGT_ActionPack_Objects_Std/Thumbnail.jpg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/hpgmission/packageObjects.objmeta",
+    "size": 16404,
+    "sha256": "9942b571924a6189a21d534fbd5340cf2a0e3c763c6f6ed45efe025f1784e335",
+    "archivePath": "68ponygt-actionpack-std-objects/hpgmission/packageObjects.objmeta"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/layout.json",
+    "size": 15392,
+    "sha256": "d655be507d62615c4d13a358e950d69ce2f74c05a5ba36ca3d67409aac16cef1",
+    "archivePath": "68ponygt-actionpack-std-objects/layout.json"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/manifest.json",
+    "size": 340,
+    "sha256": "98bbe225c187718f4ad520c634f779a3e3a1c8ff1d11202843bd4a8cca10d6fc",
+    "archivePath": "68ponygt-actionpack-std-objects/manifest.json"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Object_VAR_States.pdf",
+    "size": 404907,
+    "sha256": "019457dc9a0cc9cf7f08d3406c513893e2b99972fa7d5d26e20456cd21174c7a",
+    "archivePath": "68ponygt-actionpack-std-objects/Object_VAR_States.pdf"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/ai.cfg",
+    "size": 1444,
+    "sha256": "5327d3e1ebfa5af25865ab9e26688e626d142f6b6e1b544a31bb7018b9f68bbe",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/ai.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/aircraft.cfg",
+    "size": 4059,
+    "sha256": "f48505f8ea22446a15a95d32a446f272525963e9c38ac9dee55f827180c72857",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/aircraft.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/Approach.flt",
+    "size": 3301,
+    "sha256": "c82ac7a5d48538957a06a9834029e1ac5ae8f09f5ec3826d259fabf64220a6e5",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/Approach.flt"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/apron.FLT",
+    "size": 3360,
+    "sha256": "af7d132fe0d32bc385afff8fcaa7439aedb73b409b4b9bb57fe48d8182ee9d64",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/apron.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/cameras.cfg",
+    "size": 24815,
+    "sha256": "0045ad7013905bbbc91f65ce10081d2c60f1b3ba959da7b8cbcef9abf61ef9ff",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/cameras.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/climb.FLT",
+    "size": 3303,
+    "sha256": "5274cc47f655b7437c5ed8cf70afbae2aa46b67415475440d015825daefb68b8",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/climb.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/cockpit.cfg",
+    "size": 4372,
+    "sha256": "1a2dd5c55de9bff3da62555df64c47d6e2572d80e1424aa3f64e1f3b4696f109",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/cockpit.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/Cruise.flt",
+    "size": 3298,
+    "sha256": "41a181a6f142dbf32e1a54361e30ded0f97f506a9f2cda0fcbc625660c4a5cca",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/Cruise.flt"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/engines.cfg",
+    "size": 12746,
+    "sha256": "aacd65b44b859a85613303f8cdada38d1a0d8ffc1dc5d20cd630b62f0a1c9c12",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/engines.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/final.FLT",
+    "size": 3046,
+    "sha256": "b03fa171b0fd5b798a30a2015bb0438f545df49dbeaab7511228b44a7e046cd1",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/final.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/flight_model.cfg",
+    "size": 16014,
+    "sha256": "85dbc59a8c16f417c9526384510d80176d901f230a50f7401cc5cd764eebfeda",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/flight_model.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/gameplay.cfg",
+    "size": 1187,
+    "sha256": "abebd0db3697b6c6cd0e9a4354678d9c5c28cc11df05475efe3765a40e414a65",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/gameplay.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/hangar.flt",
+    "size": 2962,
+    "sha256": "8dc40fcecaa553531a5bd194e9a4a550f216617c11aede7277ca6e6d5bbc4432",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/hangar.flt"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/model.1/FireLight1.bin",
+    "size": 936,
+    "sha256": "2e0e2e1d1fdc4afb7d1e14c39593e165e40d918cfb4cfadea0c3d6a3e3da1a5d",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/model.1/FireLight1.bin"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/model.1/FireLight1.gltf",
+    "size": 3555,
+    "sha256": "f27df1b6532a801ebce04468b0f12d24fe0e72f3bdb7689cd44b0fbaabd8f8ab",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/model.1/FireLight1.gltf"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/model.1/FireLight1.xml",
+    "size": 2146,
+    "sha256": "e5b469ecef668d68b3044607c1b7628fa4061f89155cad9e03a118c45e826468",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/model.1/FireLight1.xml"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/model.1/model.CFG",
+    "size": 563,
+    "sha256": "2593f6cc3567e59475d984974fbfff42b5345696f4ce94baff263552607a3fcf",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/model.1/model.CFG"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/model.100x20/Fire_100x20.gltf",
+    "size": 1192,
+    "sha256": "6df9922b3ecb44f975af5f5797fed2050fd66d236be2e4d1ce17c42e35878f77",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/model.100x20/Fire_100x20.gltf"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/model.100x20/Fire100mX20m.xml",
+    "size": 3254,
+    "sha256": "c5de49529fb2a17d1c6d67b990c09d57d13c5e5fffa1819c95f4e6f5642df843",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/model.100x20/Fire100mX20m.xml"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/model.100x20/model.CFG",
+    "size": 565,
+    "sha256": "15ad91dd74bc47d96a3d8f076a510a9ab25ce64bf779a949f82e5c20f7ba03e2",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/model.100x20/model.CFG"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/model.2/FireLight2.bin",
+    "size": 936,
+    "sha256": "2e0e2e1d1fdc4afb7d1e14c39593e165e40d918cfb4cfadea0c3d6a3e3da1a5d",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/model.2/FireLight2.bin"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/model.2/FireLight2.gltf",
+    "size": 2788,
+    "sha256": "b905e2eea4fc7695a4e084f6fff4f0737ae4737061ce3b9e891360a4cca4bc3d",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/model.2/FireLight2.gltf"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/model.2/FireLight2.xml",
+    "size": 1483,
+    "sha256": "c009f2a36a5adeea80847f593464c762e0527d41cfe0826838985defdfc74b76",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/model.2/FireLight2.xml"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/model.2/model.CFG",
+    "size": 563,
+    "sha256": "c32a3c0c477534de45c1d665193f05ffb46abf81fd133038e356180a519f2d8a",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/model.2/model.CFG"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/panel/PANEL.CFG",
+    "size": 143,
+    "sha256": "e2457db8625db506d20d48c8fc9f48635e89a94012f8d6abd8076bf284d1005a",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/panel/PANEL.CFG"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/runway.FLT",
+    "size": 3198,
+    "sha256": "cb6f763bd3d9179df61366a2b0bc4463c3fb0cff95710484b93f4c2b5bc6040e",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/runway.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/Sound/sound.xml",
+    "size": 4904,
+    "sha256": "1d015076630afe7db7afc0d679caa562f28300efc57a5635cf9ab0f9e2d5af00",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/Sound/sound.xml"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/systems.cfg",
+    "size": 5178,
+    "sha256": "0a301dbfb1f009e3e2a580261f2ec54f296e5112e45c570eeef90219c4b4f7c6",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/systems.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/taxi.FLT",
+    "size": 2947,
+    "sha256": "ec77b64256edc6e4465219636abc922931e33c434d8b579ac1bc9049dcd9c7a2",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_Fire/taxi.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/ai.cfg",
+    "size": 1453,
+    "sha256": "cae9274f6018de70f94b24994daa4f2bd7560023a28bc9c3d8c5cf13e8114e98",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/ai.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/aircraft.cfg",
+    "size": 2405,
+    "sha256": "43828577f50ba89e91cc761c86e3983d77cc37f05e094e90e705e35fca629137",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/aircraft.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/animations.xml",
+    "size": 1163,
+    "sha256": "66c2547dee2c6e2d4c6258480232247b62d7444691d5d176ce1781b0ceecc20d",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/animations.xml"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/Approach.flt",
+    "size": 3301,
+    "sha256": "c82ac7a5d48538957a06a9834029e1ac5ae8f09f5ec3826d259fabf64220a6e5",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/Approach.flt"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/apron.FLT",
+    "size": 3360,
+    "sha256": "af7d132fe0d32bc385afff8fcaa7439aedb73b409b4b9bb57fe48d8182ee9d64",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/apron.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/cameras.cfg",
+    "size": 24840,
+    "sha256": "63a15849b9dec6545aa53d8a9dc717d2bed16b36b03be79486e8e405d581f6b7",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/cameras.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/climb.FLT",
+    "size": 3303,
+    "sha256": "5274cc47f655b7437c5ed8cf70afbae2aa46b67415475440d015825daefb68b8",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/climb.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/cockpit.cfg",
+    "size": 5633,
+    "sha256": "d1e61454e5bc6a8064d29d4e3da13275d7d2b3e14830725df4b4915a6705097e",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/cockpit.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/Cruise.flt",
+    "size": 3298,
+    "sha256": "41a181a6f142dbf32e1a54361e30ded0f97f506a9f2cda0fcbc625660c4a5cca",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/Cruise.flt"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/engines.cfg",
+    "size": 9684,
+    "sha256": "7f651bc067298ca708e7ea683558e86e11bdfcb81101dc5a85114f209c1663e7",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/engines.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/final.FLT",
+    "size": 3046,
+    "sha256": "b03fa171b0fd5b798a30a2015bb0438f545df49dbeaab7511228b44a7e046cd1",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/final.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/flight_model.cfg",
+    "size": 16014,
+    "sha256": "85dbc59a8c16f417c9526384510d80176d901f230a50f7401cc5cd764eebfeda",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/flight_model.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/gameplay.cfg",
+    "size": 1187,
+    "sha256": "abebd0db3697b6c6cd0e9a4354678d9c5c28cc11df05475efe3765a40e414a65",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/gameplay.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/hangar.flt",
+    "size": 2962,
+    "sha256": "8dc40fcecaa553531a5bd194e9a4a550f216617c11aede7277ca6e6d5bbc4432",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/hangar.flt"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/model.CFG",
+    "size": 33,
+    "sha256": "a2032bd9da89229a677dea094ad3f52c60aedd3ad4a0eb67c0f17ee8e4496d0a",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/model.CFG"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare.xml",
+    "size": 2300,
+    "sha256": "f8b1f057b49fdc589e936c4dfecd5c41c6a2a19e2638d654b947124254049b87",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare.xml"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD0.bin",
+    "size": 271592,
+    "sha256": "7e3521344528030290b734b91b1715cf77a7050a4e3c155a1c967d7edf4b21b7",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD0.bin"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD0.gltf",
+    "size": 8643,
+    "sha256": "896b4bfb326986d0b22afe87d1c0a449aa4a85da50529c1dd04f97382387bb03",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD0.gltf"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD1.bin",
+    "size": 271592,
+    "sha256": "7e3521344528030290b734b91b1715cf77a7050a4e3c155a1c967d7edf4b21b7",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD1.bin"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD1.gltf",
+    "size": 8423,
+    "sha256": "465b04dfe42cc76436f0b97b269f6f76428e5a7cbf7326b0c81443f04a3c4f9b",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD1.gltf"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD2.bin",
+    "size": 271592,
+    "sha256": "7e3521344528030290b734b91b1715cf77a7050a4e3c155a1c967d7edf4b21b7",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD2.bin"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD2.gltf",
+    "size": 8431,
+    "sha256": "d52d7f96bdb1f574eccd20bb104d947e09e6d06cc6b518f71b8b1bb97f13ab82",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD2.gltf"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD3.bin",
+    "size": 271592,
+    "sha256": "7e3521344528030290b734b91b1715cf77a7050a4e3c155a1c967d7edf4b21b7",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD3.bin"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD3.gltf",
+    "size": 8454,
+    "sha256": "51deae2fc2bfe226c4a69d7e8894ceb05e5cf3c7e6eea455e243f2b97a6536f2",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD3.gltf"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD4.bin",
+    "size": 271592,
+    "sha256": "7e3521344528030290b734b91b1715cf77a7050a4e3c155a1c967d7edf4b21b7",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD4.bin"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD4.gltf",
+    "size": 8427,
+    "sha256": "dafdfda60eedaecbec1694528e208b32c9cf994f72eaa647005e24e5aacf1997",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD4.gltf"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD5.bin",
+    "size": 271592,
+    "sha256": "7e3521344528030290b734b91b1715cf77a7050a4e3c155a1c967d7edf4b21b7",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD5.bin"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD5.gltf",
+    "size": 8431,
+    "sha256": "783889046b383dac1424e458d04b5f841150dce2d253930c5bbae708df1ad460",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/model/SignalFlare_LOD5.gltf"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/panel/PANEL.CFG",
+    "size": 143,
+    "sha256": "e2457db8625db506d20d48c8fc9f48635e89a94012f8d6abd8076bf284d1005a",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/panel/PANEL.CFG"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/runway.FLT",
+    "size": 3198,
+    "sha256": "cb6f763bd3d9179df61366a2b0bc4463c3fb0cff95710484b93f4c2b5bc6040e",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/runway.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/Sound/sound.xml",
+    "size": 4904,
+    "sha256": "1d015076630afe7db7afc0d679caa562f28300efc57a5635cf9ab0f9e2d5af00",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/Sound/sound.xml"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/Soundai/soundai.xml",
+    "size": 4904,
+    "sha256": "1d015076630afe7db7afc0d679caa562f28300efc57a5635cf9ab0f9e2d5af00",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/Soundai/soundai.xml"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/systems.cfg",
+    "size": 5353,
+    "sha256": "96b1ce26b4f63d04217d6b0439bcc4a437d618779dde8f09b6385ae8f9b1c4bb",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/systems.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/target_performance.cfg",
+    "size": 1759,
+    "sha256": "55549279915cd7ddd20cbc1a39bda7036c357c2b2af05e66ccd825f5b6480a7b",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/target_performance.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/taxi.FLT",
+    "size": 2947,
+    "sha256": "ec77b64256edc6e4465219636abc922931e33c434d8b579ac1bc9049dcd9c7a2",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/taxi.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/texture/BASECOLOR_GLOSS.PNG.DDS",
+    "size": 6992,
+    "sha256": "294fca269fa14fa66cd635ebb2fdb67f66ceddecf3c155383e0b6e2354a9dba5",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/texture/BASECOLOR_GLOSS.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/texture/BASECOLOR_GLOSS.PNG.DDS.json",
+    "size": 102,
+    "sha256": "6bd6a212535339ac4306180cdf4602c0f9b395eeb2fde4e933d08b5652ab71bf",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/texture/BASECOLOR_GLOSS.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/texture/MAT__BASECOLOR1.PNG.DDS",
+    "size": 6992,
+    "sha256": "fa41893849006982ed13dd01b03e535d226a5af1364cc9d59b3ed0987fef9db4",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/texture/MAT__BASECOLOR1.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/texture/MAT__BASECOLOR1.PNG.DDS.json",
+    "size": 102,
+    "sha256": "8ddccbc0ac91d60a9dda32fc5758aee9fa7f076a36a5641ebcaf02fd58f3c7f2",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/texture/MAT__BASECOLOR1.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/texture/MAT__EMISSIVE.PNG.DDS",
+    "size": 699192,
+    "sha256": "08572bd3cf03d0a5f40c3cb01312094ee97717cc467c885c261bcb81eaa82f43",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/texture/MAT__EMISSIVE.PNG.DDS"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/texture/MAT__EMISSIVE.PNG.DDS.json",
+    "size": 102,
+    "sha256": "9969255fdfdf97c75d1fec30be848cdecd6b1f759ebf98c1d08dfe55db70f2cb",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/68ponyGT_SignalFlare/texture/MAT__EMISSIVE.PNG.DDS.json"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/ai.cfg",
+    "size": 1453,
+    "sha256": "cae9274f6018de70f94b24994daa4f2bd7560023a28bc9c3d8c5cf13e8114e98",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/ai.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/aircraft.cfg",
+    "size": 2435,
+    "sha256": "357e33e5ce6622e0381e1eccc4f68e542bf8b18a57705e5012ca25b7ec4a5c99",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/aircraft.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/Approach.flt",
+    "size": 3301,
+    "sha256": "c82ac7a5d48538957a06a9834029e1ac5ae8f09f5ec3826d259fabf64220a6e5",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/Approach.flt"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/apron.FLT",
+    "size": 3360,
+    "sha256": "af7d132fe0d32bc385afff8fcaa7439aedb73b409b4b9bb57fe48d8182ee9d64",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/apron.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/cameras.cfg",
+    "size": 24840,
+    "sha256": "63a15849b9dec6545aa53d8a9dc717d2bed16b36b03be79486e8e405d581f6b7",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/cameras.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/climb.FLT",
+    "size": 3303,
+    "sha256": "5274cc47f655b7437c5ed8cf70afbae2aa46b67415475440d015825daefb68b8",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/climb.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/cockpit.cfg",
+    "size": 5633,
+    "sha256": "d1e61454e5bc6a8064d29d4e3da13275d7d2b3e14830725df4b4915a6705097e",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/cockpit.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/Cruise.flt",
+    "size": 3298,
+    "sha256": "41a181a6f142dbf32e1a54361e30ded0f97f506a9f2cda0fcbc625660c4a5cca",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/Cruise.flt"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/engines.cfg",
+    "size": 9684,
+    "sha256": "7f651bc067298ca708e7ea683558e86e11bdfcb81101dc5a85114f209c1663e7",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/engines.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/final.FLT",
+    "size": 3046,
+    "sha256": "b03fa171b0fd5b798a30a2015bb0438f545df49dbeaab7511228b44a7e046cd1",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/final.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/flight_model.cfg",
+    "size": 16014,
+    "sha256": "85dbc59a8c16f417c9526384510d80176d901f230a50f7401cc5cd764eebfeda",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/flight_model.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/gameplay.cfg",
+    "size": 1187,
+    "sha256": "abebd0db3697b6c6cd0e9a4354678d9c5c28cc11df05475efe3765a40e414a65",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/gameplay.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/hangar.flt",
+    "size": 2962,
+    "sha256": "8dc40fcecaa553531a5bd194e9a4a550f216617c11aede7277ca6e6d5bbc4432",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/hangar.flt"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/model/model.CFG",
+    "size": 29,
+    "sha256": "3defe304fb0b2be5ab40c4d83198efb3428c573a49a3f852ccc078d5a9e6caac",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/model/model.CFG"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/model/Smoke_FX.gltf",
+    "size": 707,
+    "sha256": "b5f316337757f441f29f67758a8715e35b3048badccf18e9d48ec8a58900ed5e",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/model/Smoke_FX.gltf"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/model/Smoke_FX.xml",
+    "size": 4897,
+    "sha256": "f31f1bb9463751c7e29cf93a9fd5f27d0cac33815ea83d9b76bbfef8d512ade8",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/model/Smoke_FX.xml"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/panel/PANEL.CFG",
+    "size": 143,
+    "sha256": "e2457db8625db506d20d48c8fc9f48635e89a94012f8d6abd8076bf284d1005a",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/panel/PANEL.CFG"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/runway.FLT",
+    "size": 3198,
+    "sha256": "cb6f763bd3d9179df61366a2b0bc4463c3fb0cff95710484b93f4c2b5bc6040e",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/runway.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/Sound/sound.xml",
+    "size": 4904,
+    "sha256": "1d015076630afe7db7afc0d679caa562f28300efc57a5635cf9ab0f9e2d5af00",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/Sound/sound.xml"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/Soundai/soundai.xml",
+    "size": 4904,
+    "sha256": "1d015076630afe7db7afc0d679caa562f28300efc57a5635cf9ab0f9e2d5af00",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/Soundai/soundai.xml"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/systems.cfg",
+    "size": 5353,
+    "sha256": "96b1ce26b4f63d04217d6b0439bcc4a437d618779dde8f09b6385ae8f9b1c4bb",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/systems.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/target_performance.cfg",
+    "size": 1759,
+    "sha256": "55549279915cd7ddd20cbc1a39bda7036c357c2b2af05e66ccd825f5b6480a7b",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/target_performance.cfg"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/taxi.FLT",
+    "size": 2947,
+    "sha256": "ec77b64256edc6e4465219636abc922931e33c434d8b579ac1bc9049dcd9c7a2",
+    "archivePath": "68ponygt-actionpack-std-objects/Simobjects/Airplanes/Smoke_FX/taxi.FLT"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/EngineSmoke.spb",
+    "size": 2714,
+    "sha256": "f5bd44e7ecbfeae1ec97c6027df45cfeed7ea99ca98c727344ac229d3c3c01d5",
+    "archivePath": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/EngineSmoke.spb"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/SampleEffectForHeroes.spb",
+    "size": 6719,
+    "sha256": "a05581e90eabfba528ed46843f7976823db1d360e8b5f307df47d9be2bb370b5",
+    "archivePath": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/SampleEffectForHeroes.spb"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Signal_Smoke_Orange.spb",
+    "size": 6698,
+    "sha256": "a18d43b5f799d40ae8160ffd19fd7a8ab55fad51fc2e16ac0a2c086b111b0728",
+    "archivePath": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Signal_Smoke_Orange.spb"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Smoke_FX_Black_LG.spb",
+    "size": 2778,
+    "sha256": "ac296bd7bc698be9d25919fe9f141e8445b41da85cf8c506718a4330645370c5",
+    "archivePath": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Smoke_FX_Black_LG.spb"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Smoke_FX_Black_Med.spb",
+    "size": 2707,
+    "sha256": "6a32593c9ace1ee954a39b3e387b1435407965a890c4558d2f03a82b458de12c",
+    "archivePath": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Smoke_FX_Black_Med.spb"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Smoke_FX_Black_SM.spb",
+    "size": 2661,
+    "sha256": "1aa58a31940501033ad5027e5c9d1d312cc8aac99e3b5b76521bb3b166f81a92",
+    "archivePath": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Smoke_FX_Black_SM.spb"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Smoke_FX_Black_XL.spb",
+    "size": 2706,
+    "sha256": "f7b07bea1cec5d09eb4175b88aafbad103839491d020d1ad358d1992cb1bbbd6",
+    "archivePath": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Smoke_FX_Black_XL.spb"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Smoke_FX_Grey_LG.spb",
+    "size": 2869,
+    "sha256": "ebfa1c476c0ef92b7e124ac896eef7849061c24c1f1dee12d427af6971100909",
+    "archivePath": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Smoke_FX_Grey_LG.spb"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Smoke_FX_Grey_MED.spb",
+    "size": 2798,
+    "sha256": "05ba893a3fff2e060ceb47b5d53ac57015fe9d2f6f2f4da87d6c974edfbd55ae",
+    "archivePath": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Smoke_FX_Grey_MED.spb"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Smoke_FX_Grey_XL.spb",
+    "size": 2797,
+    "sha256": "9de6aa424e290decb9f89d369abd9c84b8ac62956e355b8cb5a87d8f9c323688",
+    "archivePath": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Smoke_FX_Grey_XL.spb"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Smoke_FX_White_SM.spb",
+    "size": 2494,
+    "sha256": "13c94a0da72d0feed6595b4f41e26c91c58ad0c2b5217f24547dd6f9f2b6bc2d",
+    "archivePath": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Smoke_FX_White_SM.spb"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Smoke_Grey_SM.spb",
+    "size": 2749,
+    "sha256": "bfa2b20a40880400bdc0f5c71fb7b290ad0de753c9fd30156767b11846650829",
+    "archivePath": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Smoke_Grey_SM.spb"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Smoke_Test1.spb",
+    "size": 2986,
+    "sha256": "77d1fac47b2d8ba57c5ad92cf8a0a7d9c3ddbd95c1bd37e6e84aaaf9a79244c1",
+    "archivePath": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Smoke_Test1.spb"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Smoke_Test2.spb",
+    "size": 1746,
+    "sha256": "e8b843f8d67fe5a58fa44c3e93cf320856de53efd49e9a9bffda9bb206b65363",
+    "archivePath": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/Smoke_Test2.spb"
+   },
+   {
+    "path": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/VisualEffectLibrary.xml",
+    "size": 633,
+    "sha256": "5238f225d16cd4ca0883c0679a370196b4cd995f8e09bf18b91c9697e78b3d71",
+    "archivePath": "68ponygt-actionpack-std-objects/VisualEffectLibs/68ponyGT/Smoke_FX/VisualEffectLibrary.xml"
+   }
+  ]
+ }
+]

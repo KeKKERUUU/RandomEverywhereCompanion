@@ -1,0 +1,56 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>CompanionRuntime</AssemblyName>
+    <RootNamespace>HPGMissionCompanion</RootNamespace>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <EnableNETAnalyzers>false</EnableNETAnalyzers>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <DebugType>None</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+    <SelfContained>false</SelfContained>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Shared/SpeechMfccDtw.cs" Link="SpeechMfccDtw.cs" />
+    <Compile Include="../Shared/CompanionStoragePaths.cs" Link="CompanionStoragePaths.cs" />
+    <Compile Include="../Shared/BoundedLogBuffer.cs" Link="BoundedLogBuffer.cs" />
+    <Compile Include="../Shared/EncryptionSafeFile.cs" Link="EncryptionSafeFile.cs" />
+    <Compile Include="../Shared/DiagnosticRecovery.cs" Link="DiagnosticRecovery.cs" />
+    <Compile Include="../Shared/DiagnosticTranscript.cs" Link="DiagnosticTranscript.cs" />
+    <PackageReference Include="Whisper.net" Version="1.9.1" />
+    <PackageReference Include="Vosk" Version="0.3.38" />
+    <PackageReference Include="Whisper.net.Runtime" Version="1.9.1" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Speech" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <PackageReference Include="NAudio" Version="2.2.1" />
+    <EmbeddedResource Include="VoicePacks/EN.xml" LogicalName="VoicePacks.EN.xml" />
+    <EmbeddedResource Include="VoicePacks/DE.xml" LogicalName="VoicePacks.DE.xml" />
+    <EmbeddedResource Include="VoicePacks/FR.xml" LogicalName="VoicePacks.FR.xml" />
+    <EmbeddedResource Include="speech-contract.json" LogicalName="speech-contract.json" />
+    <EmbeddedResource Include="Profiles/Recommended.json" LogicalName="profile.Recommended.json" />
+    <EmbeddedResource Include="Assets/squelch-tail/*.wav" LogicalName="%(Filename)%(Extension)" />
+    <Content Include="Native/win-x64/SimConnect.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Never" TargetPath="SimConnect.dll" />
+  </ItemGroup>
+  <Target Name="RequireSimConnectRedistributable" BeforeTargets="BeforeBuild">
+    <Error Condition="!Exists('Native/win-x64/SimConnect.dll')" Text="The approved, unmodified x64 SimConnect redistributable is required for distribution." />
+  </Target>
+  <!-- The installed runtime is a flat list of verified files: the Whisper native libraries are copied beside the program too (WhisperRecognizer loads them from there). -->
+  <Target Name="FlattenWhisperNatives" AfterTargets="Build">
+    <ItemGroup>
+      <_WhisperNative Include="$(OutDir)runtimes/win-x64/*.dll" />
+    </ItemGroup>
+    <Copy SourceFiles="@(_WhisperNative)" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="$(OutDir)whisper.dll" DestinationFiles="$(OutDir)libwhisper.dll" SkipUnchangedFiles="true" Condition="Exists('$(OutDir)whisper.dll')" />
+  </Target>
+</Project>

@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\RandomEverywhereInstaller.Core\RandomEverywhereInstaller.Core.csproj" />
+    <PackageReference Include="SharpCompress" Version="0.49.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="RandomEverywhereInstaller.Tests" />
+    <InternalsVisibleTo Include="RandomEverywhereInstaller.App.Tests" />
+    <EmbeddedResource Include="../../fingerprints/68ponygt-actionpack-std-objects.json" LogicalName="SharedPackageFingerprints.std-objects.json" />
+    <EmbeddedResource Include="../../fingerprints/package-inventory-2026-10-26.zip" LogicalName="PackageInventories.zip" />
+    <EmbeddedResource Include="../../fingerprints/package-inventory-supplemental.json" LogicalName="SupplementalVariants.json" />
+  </ItemGroup>
+</Project>

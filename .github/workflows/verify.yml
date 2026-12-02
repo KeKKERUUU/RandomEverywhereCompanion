@@ -85,7 +85,10 @@ jobs:
           foreach ($file in (Get-Content -Raw (Join-Path $out 'installed-payload-hashes.json') | ConvertFrom-Json)) {
             if ((Get-FileHash (Join-Path $installed $file.Relative)).Hash -ne $file.SHA256) { throw "Installed file mismatch: $($file.Relative)" }
           }
+          $installedLicence = Join-Path $installed 'LICENSE.txt'
+          if ((Get-FileHash $installedLicence).Hash -ne (Get-FileHash LICENSE).Hash) { throw 'Installed licence differs from the repository licence.' }
           New-Item -ItemType Directory -Path $release | Out-Null
+          Copy-Item $installedLicence $release
           Copy-Item $setup $release
           $hash = (Get-FileHash $setup).Hash.ToLowerInvariant()
           "$hash  $installer" | Set-Content (Join-Path $release SHA256SUMS.txt) -Encoding utf8NoBOM

@@ -38,6 +38,7 @@ SetupIconFile=..\..\src\RandomEverywhereInstaller.App\Assets\App\app.ico
 UninstallDisplayIcon={app}\RandomAndEverywhereCompanion.exe
 Compression=lzma2
 SolidCompression=yes
+LicenseFile={#PublishDir}\LICENSE.txt
 WizardStyle=modern
 CloseApplications=yes
 CloseApplicationsFilter=RandomAndEverywhereCompanion.exe

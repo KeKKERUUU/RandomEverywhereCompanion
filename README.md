@@ -43,3 +43,7 @@ Save the Companion log and a mission snapshot from Maintenance. After an interru
 Windows 10 or 11 (64-bit), .NET Framework 4.8, MSFS 2020 or 2024 and the aircraft and packages required by your mission. Downloads require internet access. Aircraft, mission packages, recorded soundpacks and optional voice models are obtained separately.
 
 Developed by Cicers and Andrea Daviero (davierosoft), with contributions from the mission, soundpack and voice-model communities. This independent community project is unaffiliated with HPG, Microsoft, Asobo Studio and Flightsim.to. [Third-party notices](THIRD-PARTY-NOTICES.md)
+
+## Licence
+
+You may use Companion for non-commercial purposes and share the official download link. Republishing the source, installer or a modified copy requires prior written permission from either Cicers (KeKKERUUU) or Andrea Daviero (davierosoft), even if the copy is free. [Full licence](LICENSE)
